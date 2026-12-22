@@ -1,0 +1,28 @@
+{
+  "contract": "electricity-agents-api",
+  "version": "1.0.0",
+  "default_local_url": "http://localhost:8001",
+  "docker_dns_url": "http://agents:8001",
+  "auth_header": "X-Service-Token",
+  "endpoints": {
+    "GET /health": {
+      "description": "Readiness probe returning status and model artifact load state."
+    },
+    "POST /v1/agents/run": {
+      "description": "Orchestrated specialist agent run (forecast_risk, complaint_analysis, outage_analysis, asset_health, field_coordination, assistant_qa).",
+      "request_example": {
+        "request_id": "req-001",
+        "task": "complaint_analysis",
+        "query": "Low voltage near market",
+        "asset_id": "F01",
+        "locale": "en",
+        "as_of": "2026-12-22T10:00:00+05:30"
+      },
+      "response_example_ref": "mock_fixtures/agent_run_complaint.json"
+    },
+    "POST /v1/forecast": {
+      "description": "24h / 7d / 30d demand forecast with P10/P50/P90 quantiles and optional what-if scenario copy.",
+      "response_example_ref": "mock_fixtures/agent_forecast_response.json"
+    }
+  }
+}

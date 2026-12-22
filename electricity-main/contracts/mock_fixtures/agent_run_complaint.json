@@ -1,0 +1,35 @@
+{
+  "request_id": "req-mock-complaint-001",
+  "status": "needs_review",
+  "verified_facts": [
+    {
+      "fact": "Mock fixture: no live Agent service connected yet.",
+      "source": "contracts/mock_fixtures/agent_run_complaint.json",
+      "verification_status": "mock_fixture"
+    }
+  ],
+  "predictions": [],
+  "recommendations": [
+    {
+      "action": "Inspect candidate complaint cluster against village, feeder, and time window before linking.",
+      "requires_human_approval": true,
+      "auto_dispatch": false
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "record",
+      "id": "EV-DEMO-001",
+      "source": "mock inspection fixture",
+      "observed_at": null,
+      "last_verified_at": null,
+      "verification_status": "unverified"
+    }
+  ],
+  "citations": [],
+  "warnings": [
+    "Mock Agent response — connect electricity-agents (:8001) and set USE_MOCK_SERVICES=false for live analysis.",
+    "Evidence incomplete; human review required before confirming outage or issuing consumer updates."
+  ],
+  "requires_review": true
+}

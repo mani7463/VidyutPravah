@@ -1,0 +1,291 @@
+record_type,source_id,source_name,url_or_reference,source_scope,useful_attributes,use_in_this_dataset,raw_data_imported,source_rows
+public_reference,SRC-01,UCI Household Electric Power Consumption,https://archive.ics.uci.edu/dataset/235/individual%2Bhousehold%2Belectric%2Bpower%2Bconsumption,Real; France; minute level,"date,time, global_active_power, global_reactive_power, voltage, global_intensity, sub_metering_1..3",Meter diagnostics schema; not downloaded or merged,NO,N/A - not imported
+public_reference,SRC-02,London Datastore smart meter data,https://data.london.gov.uk/dataset/smartmeter-energy-consumption-data-in-london-households-vqm0d,Real; London; 30-minute kWh,"household_id, timestamp, energy_kwh",Meter usage schema; not downloaded or merged,NO,N/A - not imported
+public_reference,SRC-03,Prayas eMARC India,https://energy.prayaspune.org/our-work/article-and-blog/emarc-insights-from-smart-metering-data,Real; India; minute-level household/appliance data,"timestamp, residential/appliance consumption",Indian demand context; archival; not downloaded,NO,N/A - not imported
+public_reference,SRC-04,Prayas ESMI minute-wise data,https://watchyourpower.org/minute_wise_data.php,Real; India; 2014–2018,"timestamp, voltage, interruption, missing readings",Distinguish observed zero and missing data; not downloaded,NO,N/A - not imported
+public_reference,SRC-05,ETDataset Electricity Transformer Temperature,https://github.com/zhouhaoyi/ETDataset,Research; hourly/15 minute public subsets,"date, six load channels, oil temperature",Transformer thermal and load schema; not downloaded,NO,N/A - not imported
+public_reference,SRC-06,SMART-DS / OEDI distribution models,https://data.openei.org/submissions/2981,Synthetic distribution grids + linked time-series,"network topology, feeder/load profile time series",Topology and aggregation concept; not imported,NO,N/A - not imported
+public_reference,SRC-07,Grid-India PMU hourly demand via Mendeley,https://data.mendeley.com/datasets/y58jknpgs8/1,"India regional grid, 2021–2023 hourly","timestamp, demand, solar, wind",Macro-level context only; not feeder or individual meters,NO,N/A - not imported
+public_reference,SRC-08,All India / IIT Kanpur load profiles,https://data.mendeley.com/datasets/dyd858nvmc/1,India / campus 15-minute source profiles,"time_slot, load_profile",Demand scenario framing; not downloaded,NO,N/A - not imported
+public_reference,SRC-09,Kaggle smart meter exploratory notebook,https://www.kaggle.com/code/pythonafroz/eda-on-smart-meter-electricity-consumption,Secondary notebook referencing smart-meter Indian two-city data,Consumption data mentioned; actual raw schema not independently verified,Discovery reference only; no rows used,NO,N/A - not imported
+public_reference,SRC-10,Konda Reddy Fort map reference,https://mapcarta.com/W617360757,Public area reference,"Konda Reddy Fort public-area reference 15.83379, 78.04866",Approximate zone anchor; not actual asset or home GPS,NO,N/A - not imported
+public_reference,SRC-11,Kallur locality map reference,https://mapcarta.com/N6950767827,Public area reference,"15.79974,78.03169",Zone anchor; coordinates synthetic offsets,NO,N/A - not imported
+public_reference,SRC-12,B Camp locality map reference,https://mapcarta.com/N7006041001,Public area reference,"15.80186,78.04172",Zone anchor; coordinates synthetic offsets,NO,N/A - not imported
+public_reference,SRC-13,Nandyal Road GPREC public report,https://www.gprec.ac.in/ISTE/2025/GPREC-ISTE-STUDENTS-CHAPTER.pdf#page=164,Public campus-area coordinate,"15.774119,78.055836",Zone anchor; not actual utility/site mapping,NO,N/A - not imported
+public_reference,SRC-14,User PS and prior CSV ZIP,ps(2).pdf; Kurnool_Electricity_Distribution_CSV_Tables(2).zip,Supplied reference; fictional prior dataset,"Existing service IDs, dummy names/phones, test cases",Preserve compatible identifiers; rebuild all topology and history,NO,N/A - not imported
+source_table_inventory,TBL-01,substations,CSV/substations.csv,core,Columns of substations,"Four demo zones; public area anchors, not actual substations.",YES - original synthetic table retained,4
+source_table_inventory,TBL-02,feeders,CSV/feeders.csv,core,Columns of feeders,"12 distinct scaled-demo effective feeder ratings, not utility nameplates.",YES - original synthetic table retained,12
+source_table_inventory,TBL-03,transformers,CSV/transformers.csv,core,Columns of transformers,"16 distribution transformers, 25 assigned consumers each.",YES - original synthetic table retained,16
+source_table_inventory,TBL-04,consumers,CSV/consumers.csv,core,Columns of consumers,"400 synthetic service IDs; service_number is meter ID. Blank passwords, fake phone strings.",YES - original synthetic table retained,400
+source_table_inventory,TBL-05,feeder_transformer_links,CSV/feeder_transformer_links.csv,core,Columns of feeder_transformer_links,Primary mappings plus hypothetical alternate scenarios only; no actual switching topology.,YES - original synthetic table retained,48
+source_table_inventory,TBL-06,employees,CSV/employees.csv,core,Columns of employees,"32 fictional employees, eight per zone; no replacement staff fields.",YES - original synthetic table retained,32
+source_table_inventory,TBL-07,administrators,CSV/administrators.csv,core,Columns of administrators,One demo administrator; password blank; do not authenticate using phone.,YES - original synthetic table retained,1
+source_table_inventory,TBL-08,tasks,CSV/tasks.csv,core,Columns of tasks,Empty transactional task template; assign via authorized workflow.,YES - original synthetic table retained,0
+source_table_inventory,TBL-09,weather_calendar,CSV/weather_calendar.csv,network,Columns of weather_calendar,"Daily synthetic weather/calendar by substation, not actual local weather.",YES - original synthetic table retained,1460
+source_table_inventory,TBL-10,events,CSV/events.csv,core,Columns of events,80 synthetic fault/outage/voltage/meter cases; mock verification is not real confirmation.,YES - original synthetic table retained,80
+source_table_inventory,TBL-11,maintenance,CSV/maintenance.csv,core,Columns of maintenance,24 scoped maintenance records including 12 historical and 12 future draft plans.,YES - original synthetic table retained,24
+source_table_inventory,TBL-12,complaints,CSV/complaints.csv,core,Columns of complaints,96 reports for multilingual clustering; candidate links are not proof.,YES - original synthetic table retained,96
+source_table_inventory,TBL-13,usage_daily,CSV/usage_daily.csv,usage,Columns of usage_daily,"12 full calendar months, daily kWh for each meter; join consumers and weather for features.",YES - original synthetic table retained,146000
+source_table_inventory,TBL-14,transformer_daily,CSV/transformer_daily.csv,network,Columns of transformer_daily,"Daily synthetic DT loads, energy, peak and thermal proxy calculated from same hourly underlying household load. Oil temperature uncalibrated.",YES - original synthetic table retained,5840
+source_table_inventory,TBL-15,feeder_hourly,CSV/feeder_hourly.csv,network,Columns of feeder_hourly,"Hourly coincident feeder power, synthetic; sums primary DT loads; 3% modeled loss from consumer loads.",YES - original synthetic table retained,105120
+source_table_inventory,TBL-16,meter_30min_demo,CSV/meter_30min_demo.csv,core,Columns of meter_30min_demo,"96 held-out records, 2 residential meters × 48 half-hour intervals. One normal; one stuck register then missing communication. Labels test-only.",YES - original synthetic table retained,96
+source_table_inventory,TBL-17,ps_f12_scenario,CSV/ps_f12_scenario.csv,core,Columns of ps_f12_scenario,PS exact F12 twist separate from 400-meter demo network.,YES - original synthetic table retained,1
+source_table_inventory,TBL-18,ps_f12_complaints,CSV/ps_f12_complaints.csv,core,Columns of ps_f12_complaints,26 multilingual scenario complaints across two villages with same landmark.,YES - original synthetic table retained,26
+source_table_inventory,TBL-19,evaluation_cases,CSV/evaluation_cases.csv,core,Columns of evaluation_cases,"25 inherited PS test cases, adjusted table references, no claims of execution.",YES - original synthetic table retained,25
+source_table_inventory,TBL-20,research_sources,CSV/research_sources.csv,core,Columns of research_sources,Reviewed public source pages; schemas and geography references only. No real readings copied.,YES - original synthetic table retained,14
+source_table_inventory,TBL-21,validation,CSV/validation.csv,core,Columns of validation,"Executed structural checks on generated data, not AI model test results.",YES - original synthetic table retained,42
+source_table_inventory,TBL-22,readme,CSV/readme.csv,core,Columns of readme,"Data dictionary, assumptions and file inventory.",YES - original synthetic table retained,38
+dataset_note,NOTE-01,Purpose,README.txt,Dataset documentation,Describes: Purpose,"Synthetic Kurnool hackathon data. No actual utility records, network locations, meter diagnoses or contacts.",false,0
+dataset_note,NOTE-02,Topology,README.txt,Dataset documentation,Describes: Topology,4 substations × 3 feeders × 4 transformers per substation; 25 meters per DT. Each substation has 100 meters and 8 employees. Primary distribution of DT across its 3 feeders: 2/1/1.,false,0
+dataset_note,NOTE-03,PS deviation,README.txt,Dataset documentation,Describes: PS deviation,User requested 16 transformers; PS suggests 20–30. Demo meets user count; expand only if judges require strict compliance.,false,0
+dataset_note,NOTE-04,Period,README.txt,Dataset documentation,Describes: Period,"2025-12-01 through 2026-11-30: 365 daily records per service and 8,760 hourly records per feeder; separate 2026-12-01 half-hour meter demonstration. All timestamps IST.",false,0
+dataset_note,NOTE-05,Geolocation,README.txt,Dataset documentation,Describes: Geolocation,"Approximate public area references; substation/DT/consumer coordinates are synthetic cluster offsets. Not real GPS of actual customers or assets, not real service boundaries.",false,0
+dataset_note,NOTE-06,Capacity,README.txt,Dataset documentation,Describes: Capacity,"All ratings scaled to the 400-meter demo. Feeder rated_capacity_kva is an effective illustrative network limit, NOT actual 11-kV feeder nameplate. Transformer rating is mock. Alternate links are what-if candidates, not verified physical ties.",false,0
+dataset_note,NOTE-07,Energy model,README.txt,Dataset documentation,Describes: Energy model,Each synthetic meter has daily usage from a normalized hourly load profile. DT loads aggregate coincident meter load / 0.97 for 3% synthetic distribution loss. Feeder power sums DT loads. kVA = kW / 0.92 assumed PF.,false,0
+dataset_note,NOTE-08,Weather & diagnostics,README.txt,Dataset documentation,Describes: Weather & diagnostics,"Synthetic temperature, rainfall, local-event flags. Transformer oil temperature is illustrative proxy, not calibrated thermal model. No future observed weather.",false,0
+dataset_note,NOTE-09,Risk bands,README.txt,Dataset documentation,Describes: Risk bands,"Mock LOW <70%, MEDIUM 70–<90%, HIGH ≥90%. Actual limits require authorized utility validation. No automatic switching.",false,0
+dataset_note,NOTE-10,Passwords and contacts,README.txt,Dataset documentation,Describes: Passwords and contacts,All password cells are blank. Existing fake 000… phone strings and fictitious staff/admin numbers; cannot send OTP or authenticate with phone. Use Supabase Auth in app; never store plaintext passwords.,false,0
+dataset_note,NOTE-11,Historical evidence,README.txt,Dataset documentation,Describes: Historical evidence,"80 mock event cases, 96 multilingual complaints, 24 maintenance records. Candidate event links are unconfirmed. Restoration only mock authorized matching evidence. Task template empty. No replacement staff records.",false,0
+dataset_note,NOTE-12,Fault demo,README.txt,Dataset documentation,Describes: Fault demo,"2 households × 48 intervals; second meter stuck register 14:00–19:30, offline 20:00–21:30. Missing telemetry blank, not zero. Held-out expected labels are NOT model features; never infer theft or confirmed physical fault.",false,0
+dataset_note,NOTE-13,F12,README.txt,Dataset documentation,Describes: F12,"Original PS F-12 scenario 1,850 consumers, 4 DT, 82% vs 108% independent of core KUR-F12; separate fixtures. Do not train on it or count in inventory.",false,0
+dataset_note,NOTE-14,Import order,README.txt,Dataset documentation,Describes: Import order,"substations, feeders, transformers, consumers, links, employees, administrators, usage_daily, weather_calendar, transformer_daily, feeder_hourly, events, maintenance, complaints, meter_30min_demo, tasks. F12/tests/reference/validation stay demo/support.",false,0
+dataset_note,NOTE-15,ML evaluation,README.txt,Dataset documentation,Describes: ML evaluation,"Use chronological splits, exclude expected_fault_label and PS fixtures from training. AI results/tests must be run independently.",false,0
+dataset_note,NOTE-16,Source usage,README.txt,Dataset documentation,Describes: Source usage,"Public source pages reviewed for attributes only, not bulk raw downloads. Synthetic seed rebuilt with deterministic random seed 20261222.",false,0
+dataset_note,NOTE-17,Excel vs CSV,README.txt,Dataset documentation,Describes: Excel vs CSV,"Excel columns are typed; dates in Excel display IST wall time; CSV timestamp includes +05:30. CSV headers are first row; XLSX likewise. Blank passwords import as NULL, never usable credentials.",false,0
+dataset_note,NOTE-18,substations,README.txt,Dataset documentation,Describes: substations,"4 rows. Four demo zones; public area anchors, not actual substations.",false,0
+dataset_note,NOTE-19,feeders,README.txt,Dataset documentation,Describes: feeders,"12 rows. 12 distinct scaled-demo effective feeder ratings, not utility nameplates.",false,0
+dataset_note,NOTE-20,transformers,README.txt,Dataset documentation,Describes: transformers,"16 rows. 16 distribution transformers, 25 assigned consumers each.",false,0
+dataset_note,NOTE-21,consumers,README.txt,Dataset documentation,Describes: consumers,"400 rows. 400 synthetic service IDs; service_number is meter ID. Blank passwords, fake phone strings.",false,0
+dataset_note,NOTE-22,feeder_transformer_links,README.txt,Dataset documentation,Describes: feeder_transformer_links,48 rows. Primary mappings plus hypothetical alternate scenarios only; no actual switching topology.,false,0
+dataset_note,NOTE-23,employees,README.txt,Dataset documentation,Describes: employees,"32 rows. 32 fictional employees, eight per zone; no replacement staff fields.",false,0
+dataset_note,NOTE-24,administrators,README.txt,Dataset documentation,Describes: administrators,1 rows. One demo administrator; password blank; do not authenticate using phone.,false,0
+dataset_note,NOTE-25,tasks,README.txt,Dataset documentation,Describes: tasks,0 rows. Empty transactional task template; assign via authorized workflow.,false,0
+dataset_note,NOTE-26,weather_calendar,README.txt,Dataset documentation,Describes: weather_calendar,"1,460 rows. Daily synthetic weather/calendar by substation, not actual local weather.",false,0
+dataset_note,NOTE-27,events,README.txt,Dataset documentation,Describes: events,80 rows. 80 synthetic fault/outage/voltage/meter cases; mock verification is not real confirmation.,false,0
+dataset_note,NOTE-28,maintenance,README.txt,Dataset documentation,Describes: maintenance,24 rows. 24 scoped maintenance records including 12 historical and 12 future draft plans.,false,0
+dataset_note,NOTE-29,complaints,README.txt,Dataset documentation,Describes: complaints,96 rows. 96 reports for multilingual clustering; candidate links are not proof.,false,0
+dataset_note,NOTE-30,usage_daily,README.txt,Dataset documentation,Describes: usage_daily,"146,000 rows. 12 full calendar months, daily kWh for each meter; join consumers and weather for features.",false,0
+dataset_note,NOTE-31,transformer_daily,README.txt,Dataset documentation,Describes: transformer_daily,"5,840 rows. Daily synthetic DT loads, energy, peak and thermal proxy calculated from same hourly underlying household load. Oil temperature uncalibrated.",false,0
+dataset_note,NOTE-32,feeder_hourly,README.txt,Dataset documentation,Describes: feeder_hourly,"105,120 rows. Hourly coincident feeder power, synthetic; sums primary DT loads; 3% modeled loss from consumer loads.",false,0
+dataset_note,NOTE-33,meter_30min_demo,README.txt,Dataset documentation,Describes: meter_30min_demo,"96 rows. 96 held-out records, 2 residential meters × 48 half-hour intervals. One normal; one stuck register then missing communication. Labels test-only.",false,0
+dataset_note,NOTE-34,ps_f12_scenario,README.txt,Dataset documentation,Describes: ps_f12_scenario,1 rows. PS exact F12 twist separate from 400-meter demo network.,false,0
+dataset_note,NOTE-35,ps_f12_complaints,README.txt,Dataset documentation,Describes: ps_f12_complaints,26 rows. 26 multilingual scenario complaints across two villages with same landmark.,false,0
+dataset_note,NOTE-36,evaluation_cases,README.txt,Dataset documentation,Describes: evaluation_cases,"25 rows. 25 inherited PS test cases, adjusted table references, no claims of execution.",false,0
+dataset_note,NOTE-37,research_sources,README.txt,Dataset documentation,Describes: research_sources,14 rows. Reviewed public source pages; schemas and geography references only. No real readings copied.,false,0
+dataset_note,NOTE-38,validation,README.txt,Dataset documentation,Describes: validation,"42 rows. Executed structural checks on generated data, not AI model test results.",false,0
+empty_table_schema,SCH-01,tasks,CSV/tasks.csv,Synthetic demonstration scope,"task_id, substation_id, issue, latitude, longitude, consumer_mobile, status, assigned_employee_id, service_number, asset_id, priority, created_at_ist, approved_by",Empty transactional task template; 0 rows and 13 columns. Schema listed here; no task records invented.,YES - empty source schema retained,0
+dataset_note,CHG-001,change_log,README.txt,Dataset documentation,Describes: change_log,"Integer-like fields written as integers (e.g. 3.0 -> 3); counts: customers.mobile_number=400, customers.outage_event=96, incidents_complaints_evidence.affected_consumer_count=65, incidents_complaints_evidence.duration_minutes=32, network_assets.active_feeders=4, network_assets.active_transformers=4, network_assets.baseline_consumer_count=12, network_assets.consumer_count=20, network_assets.installation_year=16, source_catalog.source_rows=23, telemetry.local_event_flag=1460, telemetry.peak_hour_ist=5840",false,0
+dataset_note,CHG-002,change_log,README.txt,Dataset documentation,Describes: change_log,Added is_synthetic=YES to the 8 data files (all content is synthetic or simulated).,false,0
+dataset_note,CHG-003,change_log,README.txt,Dataset documentation,Describes: change_log,"Added chronological split column (train <=2026-08-11, val 2026-08-12..2026-10-04, test 2026-10-05..2026-11-30) to customer_daily_usage, feeder_hourly_reading, transformer_daily_reading, weather_calendar_record; meter interval demo rows are held_out.",false,0
+dataset_note,CHG-004,change_log,README.txt,Dataset documentation,Describes: change_log,Added blank_reason to customers.csv and incidents_complaints_evidence.csv explaining intentional blanks (offline meter reads; event-level or unverified events). No values were invented.,false,0
+dataset_note,CHG-005,change_log,README.txt,Dataset documentation,Describes: change_log,"Consistency checks passed with zero violations: kVA=kW/PF, utilisation=kVA/rated capacity, risk bands, customer/transformer/feeder/substation counts and hierarchy, complaint->event feeder match, event->asset hierarchy.",false,0
+dataset_note,CHG-006,change_log,README.txt,Dataset documentation,Describes: change_log,"Known limitations (unchanged): only 9 distinct complaint texts across 96 complaints; CRITICAL risk band is never used although utilisation reaches about 144%; evidence rows remain pointers, not independent proof.",false,0
+dataset_note,CHG-007,change_log,README.txt,Dataset documentation,Describes: change_log,No rows were removed or reordered in any data file; file count remains 9.,false,0
+dataset_note,DICT:customers.source_file,data_dictionary,README.txt,"customer_daily_usage, customer_master, customer_meter_interval_demo",type=text,Column source_file in customers.csv,false,0
+dataset_note,DICT:customers.source_table,data_dictionary,README.txt,"customer_daily_usage, customer_master, customer_meter_interval_demo",type=text,Column source_table in customers.csv,false,0
+dataset_note,DICT:customers.source_record_id,data_dictionary,README.txt,"customer_daily_usage, customer_master, customer_meter_interval_demo",type=text,Column source_record_id in customers.csv,false,0
+dataset_note,DICT:customers.service_number,data_dictionary,README.txt,"customer_daily_usage, customer_master, customer_meter_interval_demo",type=text,Column service_number in customers.csv,false,0
+dataset_note,DICT:customers.name,data_dictionary,README.txt,customer_master,type=text,Column name in customers.csv,false,0
+dataset_note,DICT:customers.mobile_number,data_dictionary,README.txt,customer_master,type=text,Column mobile_number in customers.csv,false,0
+dataset_note,DICT:customers.latitude,data_dictionary,README.txt,customer_master,type=number,Column latitude in customers.csv,false,0
+dataset_note,DICT:customers.longitude,data_dictionary,README.txt,customer_master,type=number,Column longitude in customers.csv,false,0
+dataset_note,DICT:customers.substation_id,data_dictionary,README.txt,customer_master,type=text,Column substation_id in customers.csv,false,0
+dataset_note,DICT:customers.transformer_id,data_dictionary,README.txt,"customer_master, customer_meter_interval_demo",type=text,Column transformer_id in customers.csv,false,0
+dataset_note,DICT:customers.baseline_feeder_id,data_dictionary,README.txt,customer_master,type=text,Column baseline_feeder_id in customers.csv,false,0
+dataset_note,DICT:customers.area,data_dictionary,README.txt,customer_master,type=text,Column area in customers.csv,false,0
+dataset_note,DICT:customers.consumer_category,data_dictionary,README.txt,customer_master,type=text,Column consumer_category in customers.csv,false,0
+dataset_note,DICT:customers.connection_phase,data_dictionary,README.txt,customer_master,type=text,Column connection_phase in customers.csv,false,0
+dataset_note,DICT:customers.sanctioned_load_kw,data_dictionary,README.txt,customer_master,type=number,Column sanctioned_load_kw in customers.csv,false,0
+dataset_note,DICT:customers.connection_status,data_dictionary,README.txt,customer_master,type=text,Column connection_status in customers.csv,false,0
+dataset_note,DICT:customers.data_status,data_dictionary,README.txt,"customer_master, customer_meter_interval_demo",type=text,Column data_status in customers.csv,false,0
+dataset_note,DICT:customers.date,data_dictionary,README.txt,customer_daily_usage,type=text,Column date in customers.csv,false,0
+dataset_note,DICT:customers.energy_kwh,data_dictionary,README.txt,customer_daily_usage,type=number,Column energy_kwh in customers.csv,false,0
+dataset_note,DICT:customers.timestamp_ist,data_dictionary,README.txt,customer_meter_interval_demo,type=text,Column timestamp_ist in customers.csv,false,0
+dataset_note,DICT:customers.voltage_v,data_dictionary,README.txt,customer_meter_interval_demo,type=number,Column voltage_v in customers.csv,false,0
+dataset_note,DICT:customers.current_a,data_dictionary,README.txt,customer_meter_interval_demo,type=number,Column current_a in customers.csv,false,0
+dataset_note,DICT:customers.active_power_kw,data_dictionary,README.txt,customer_meter_interval_demo,type=number,Column active_power_kw in customers.csv,false,0
+dataset_note,DICT:customers.power_factor,data_dictionary,README.txt,customer_meter_interval_demo,type=number,Column power_factor in customers.csv,false,0
+dataset_note,DICT:customers.interval_energy_kwh,data_dictionary,README.txt,customer_meter_interval_demo,type=number,Column interval_energy_kwh in customers.csv,false,0
+dataset_note,DICT:customers.register_kwh,data_dictionary,README.txt,customer_meter_interval_demo,type=number,Column register_kwh in customers.csv,false,0
+dataset_note,DICT:customers.communication_status,data_dictionary,README.txt,customer_meter_interval_demo,type=text,Column communication_status in customers.csv,false,0
+dataset_note,DICT:customers.diagnostic_code,data_dictionary,README.txt,customer_meter_interval_demo,type=text,Column diagnostic_code in customers.csv,false,0
+dataset_note,DICT:customers.outage_event,data_dictionary,README.txt,customer_meter_interval_demo,type=integer,Column outage_event in customers.csv,false,0
+dataset_note,DICT:customers.quality_flag,data_dictionary,README.txt,customer_meter_interval_demo,type=text,Column quality_flag in customers.csv,false,0
+dataset_note,DICT:customers.expected_fault_label,data_dictionary,README.txt,customer_meter_interval_demo,type=text,Column expected_fault_label in customers.csv,false,0
+dataset_note,DICT:customers.is_synthetic,data_dictionary,README.txt,"customer_daily_usage, customer_master, customer_meter_interval_demo",type=text,Column is_synthetic in customers.csv,false,0
+dataset_note,DICT:customers.split,data_dictionary,README.txt,"customer_daily_usage, customer_meter_interval_demo",type=text,Column split in customers.csv,false,0
+dataset_note,DICT:customers.blank_reason,data_dictionary,README.txt,customer_meter_interval_demo,type=text,Column blank_reason in customers.csv,false,0
+dataset_note,DICT:staff.source_file,data_dictionary,README.txt,staff_member,type=text,Column source_file in staff.csv,false,0
+dataset_note,DICT:staff.source_table,data_dictionary,README.txt,staff_member,type=text,Column source_table in staff.csv,false,0
+dataset_note,DICT:staff.source_record_id,data_dictionary,README.txt,staff_member,type=text,Column source_record_id in staff.csv,false,0
+dataset_note,DICT:staff.employee_id,data_dictionary,README.txt,staff_member,type=text,Column employee_id in staff.csv,false,0
+dataset_note,DICT:staff.name,data_dictionary,README.txt,staff_member,type=text,Column name in staff.csv,false,0
+dataset_note,DICT:staff.phone,data_dictionary,README.txt,staff_member,type=text,Column phone in staff.csv,false,0
+dataset_note,DICT:staff.substation_id,data_dictionary,README.txt,staff_member,type=text,Column substation_id in staff.csv,false,0
+dataset_note,DICT:staff.role,data_dictionary,README.txt,staff_member,type=text,Column role in staff.csv,false,0
+dataset_note,DICT:staff.qualification_level,data_dictionary,README.txt,staff_member,type=text,Column qualification_level in staff.csv,false,0
+dataset_note,DICT:staff.availability_status,data_dictionary,README.txt,staff_member,type=text,Column availability_status in staff.csv,false,0
+dataset_note,DICT:staff.shift,data_dictionary,README.txt,staff_member,type=text,Column shift in staff.csv,false,0
+dataset_note,DICT:staff.data_status,data_dictionary,README.txt,staff_member,type=text,Column data_status in staff.csv,false,0
+dataset_note,DICT:staff.is_synthetic,data_dictionary,README.txt,staff_member,type=text,Column is_synthetic in staff.csv,false,0
+dataset_note,DICT:administrators.source_file,data_dictionary,README.txt,administrator,type=text,Column source_file in administrators.csv,false,0
+dataset_note,DICT:administrators.source_table,data_dictionary,README.txt,administrator,type=text,Column source_table in administrators.csv,false,0
+dataset_note,DICT:administrators.source_record_id,data_dictionary,README.txt,administrator,type=text,Column source_record_id in administrators.csv,false,0
+dataset_note,DICT:administrators.admin_id,data_dictionary,README.txt,administrator,type=text,Column admin_id in administrators.csv,false,0
+dataset_note,DICT:administrators.name,data_dictionary,README.txt,administrator,type=text,Column name in administrators.csv,false,0
+dataset_note,DICT:administrators.phone,data_dictionary,README.txt,administrator,type=text,Column phone in administrators.csv,false,0
+dataset_note,DICT:administrators.role,data_dictionary,README.txt,administrator,type=text,Column role in administrators.csv,false,0
+dataset_note,DICT:administrators.account_status,data_dictionary,README.txt,administrator,type=text,Column account_status in administrators.csv,false,0
+dataset_note,DICT:administrators.data_status,data_dictionary,README.txt,administrator,type=text,Column data_status in administrators.csv,false,0
+dataset_note,DICT:administrators.is_synthetic,data_dictionary,README.txt,administrator,type=text,Column is_synthetic in administrators.csv,false,0
+dataset_note,DICT:network_assets.source_file,data_dictionary,README.txt,"feeder, feeder_transformer_link, substation, transformer",type=text,Column source_file in network_assets.csv,false,0
+dataset_note,DICT:network_assets.source_table,data_dictionary,README.txt,"feeder, feeder_transformer_link, substation, transformer",type=text,Column source_table in network_assets.csv,false,0
+dataset_note,DICT:network_assets.source_record_id,data_dictionary,README.txt,"feeder, feeder_transformer_link, substation, transformer",type=text,Column source_record_id in network_assets.csv,false,0
+dataset_note,DICT:network_assets.substation_id,data_dictionary,README.txt,"feeder, feeder_transformer_link, substation, transformer",type=text,Column substation_id in network_assets.csv,false,0
+dataset_note,DICT:network_assets.substation_area,data_dictionary,README.txt,substation,type=text,Column substation_area in network_assets.csv,false,0
+dataset_note,DICT:network_assets.latitude,data_dictionary,README.txt,"substation, transformer",type=number,Column latitude in network_assets.csv,false,0
+dataset_note,DICT:network_assets.longitude,data_dictionary,README.txt,"substation, transformer",type=number,Column longitude in network_assets.csv,false,0
+dataset_note,DICT:network_assets.active_feeders,data_dictionary,README.txt,substation,type=integer,Column active_feeders in network_assets.csv,false,0
+dataset_note,DICT:network_assets.active_transformers,data_dictionary,README.txt,substation,type=integer,Column active_transformers in network_assets.csv,false,0
+dataset_note,DICT:network_assets.consumer_count,data_dictionary,README.txt,"substation, transformer",type=integer,Column consumer_count in network_assets.csv,false,0
+dataset_note,DICT:network_assets.supply_voltage,data_dictionary,README.txt,substation,type=text,Column supply_voltage in network_assets.csv,false,0
+dataset_note,DICT:network_assets.status,data_dictionary,README.txt,"feeder, substation, transformer",type=text,Column status in network_assets.csv,false,0
+dataset_note,DICT:network_assets.data_status,data_dictionary,README.txt,"feeder, substation, transformer",type=text,Column data_status in network_assets.csv,false,0
+dataset_note,DICT:network_assets.feeder_id,data_dictionary,README.txt,"feeder, feeder_transformer_link",type=text,Column feeder_id in network_assets.csv,false,0
+dataset_note,DICT:network_assets.feeder_name,data_dictionary,README.txt,feeder,type=text,Column feeder_name in network_assets.csv,false,0
+dataset_note,DICT:network_assets.rated_capacity_kva,data_dictionary,README.txt,"feeder, transformer",type=number,Column rated_capacity_kva in network_assets.csv,false,0
+dataset_note,DICT:network_assets.nominal_voltage_kv,data_dictionary,README.txt,feeder,type=number,Column nominal_voltage_kv in network_assets.csv,false,0
+dataset_note,DICT:network_assets.baseline_consumer_count,data_dictionary,README.txt,feeder,type=integer,Column baseline_consumer_count in network_assets.csv,false,0
+dataset_note,DICT:network_assets.transformer_id,data_dictionary,README.txt,"feeder_transformer_link, transformer",type=text,Column transformer_id in network_assets.csv,false,0
+dataset_note,DICT:network_assets.primary_feeder_id,data_dictionary,README.txt,transformer,type=text,Column primary_feeder_id in network_assets.csv,false,0
+dataset_note,DICT:network_assets.secondary_voltage_kv,data_dictionary,README.txt,transformer,type=number,Column secondary_voltage_kv in network_assets.csv,false,0
+dataset_note,DICT:network_assets.installation_year,data_dictionary,README.txt,transformer,type=integer,Column installation_year in network_assets.csv,false,0
+dataset_note,DICT:network_assets.link_type,data_dictionary,README.txt,feeder_transformer_link,type=text,Column link_type in network_assets.csv,false,0
+dataset_note,DICT:network_assets.is_active,data_dictionary,README.txt,feeder_transformer_link,type=text,Column is_active in network_assets.csv,false,0
+dataset_note,DICT:network_assets.approval_status,data_dictionary,README.txt,feeder_transformer_link,type=text,Column approval_status in network_assets.csv,false,0
+dataset_note,DICT:network_assets.is_synthetic,data_dictionary,README.txt,"feeder, feeder_transformer_link, substation, transformer",type=text,Column is_synthetic in network_assets.csv,false,0
+dataset_note,DICT:telemetry.source_file,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading, weather_calendar_record",type=text,Column source_file in telemetry.csv,false,0
+dataset_note,DICT:telemetry.source_table,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading, weather_calendar_record",type=text,Column source_table in telemetry.csv,false,0
+dataset_note,DICT:telemetry.source_record_id,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading, weather_calendar_record",type=text,Column source_record_id in telemetry.csv,false,0
+dataset_note,DICT:telemetry.timestamp_ist,data_dictionary,README.txt,feeder_hourly_reading,type=text,Column timestamp_ist in telemetry.csv,false,0
+dataset_note,DICT:telemetry.feeder_id,data_dictionary,README.txt,feeder_hourly_reading,type=text,Column feeder_id in telemetry.csv,false,0
+dataset_note,DICT:telemetry.load_kw,data_dictionary,README.txt,feeder_hourly_reading,type=number,Column load_kw in telemetry.csv,false,0
+dataset_note,DICT:telemetry.load_kva,data_dictionary,README.txt,feeder_hourly_reading,type=number,Column load_kva in telemetry.csv,false,0
+dataset_note,DICT:telemetry.energy_kwh,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading",type=number,Column energy_kwh in telemetry.csv,false,0
+dataset_note,DICT:telemetry.assumed_power_factor,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading",type=number,Column assumed_power_factor in telemetry.csv,false,0
+dataset_note,DICT:telemetry.utilisation_pct,data_dictionary,README.txt,feeder_hourly_reading,type=number,Column utilisation_pct in telemetry.csv,false,0
+dataset_note,DICT:telemetry.risk_band,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading",type=text,Column risk_band in telemetry.csv,false,0
+dataset_note,DICT:telemetry.date,data_dictionary,README.txt,"transformer_daily_reading, weather_calendar_record",type=text,Column date in telemetry.csv,false,0
+dataset_note,DICT:telemetry.transformer_id,data_dictionary,README.txt,transformer_daily_reading,type=text,Column transformer_id in telemetry.csv,false,0
+dataset_note,DICT:telemetry.peak_kw,data_dictionary,README.txt,transformer_daily_reading,type=number,Column peak_kw in telemetry.csv,false,0
+dataset_note,DICT:telemetry.peak_kva,data_dictionary,README.txt,transformer_daily_reading,type=number,Column peak_kva in telemetry.csv,false,0
+dataset_note,DICT:telemetry.peak_hour_ist,data_dictionary,README.txt,transformer_daily_reading,type=integer,Column peak_hour_ist in telemetry.csv,false,0
+dataset_note,DICT:telemetry.peak_utilisation_pct,data_dictionary,README.txt,transformer_daily_reading,type=number,Column peak_utilisation_pct in telemetry.csv,false,0
+dataset_note,DICT:telemetry.estimated_oil_temperature_c,data_dictionary,README.txt,transformer_daily_reading,type=number,Column estimated_oil_temperature_c in telemetry.csv,false,0
+dataset_note,DICT:telemetry.secondary_voltage_v,data_dictionary,README.txt,transformer_daily_reading,type=number,Column secondary_voltage_v in telemetry.csv,false,0
+dataset_note,DICT:telemetry.data_status,data_dictionary,README.txt,"transformer_daily_reading, weather_calendar_record",type=text,Column data_status in telemetry.csv,false,0
+dataset_note,DICT:telemetry.substation_id,data_dictionary,README.txt,weather_calendar_record,type=text,Column substation_id in telemetry.csv,false,0
+dataset_note,DICT:telemetry.temperature_c,data_dictionary,README.txt,weather_calendar_record,type=number,Column temperature_c in telemetry.csv,false,0
+dataset_note,DICT:telemetry.rainfall_mm,data_dictionary,README.txt,weather_calendar_record,type=number,Column rainfall_mm in telemetry.csv,false,0
+dataset_note,DICT:telemetry.local_event_flag,data_dictionary,README.txt,weather_calendar_record,type=integer,Column local_event_flag in telemetry.csv,false,0
+dataset_note,DICT:telemetry.day_type,data_dictionary,README.txt,weather_calendar_record,type=text,Column day_type in telemetry.csv,false,0
+dataset_note,DICT:telemetry.is_synthetic,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading, weather_calendar_record",type=text,Column is_synthetic in telemetry.csv,false,0
+dataset_note,DICT:telemetry.split,data_dictionary,README.txt,"feeder_hourly_reading, transformer_daily_reading, weather_calendar_record",type=text,Column split in telemetry.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.source_file,data_dictionary,README.txt,"consumer_complaint, evidence_reference, outage_fault_event",type=text,Column source_file in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.source_table,data_dictionary,README.txt,"consumer_complaint, evidence_reference, outage_fault_event",type=text,Column source_table in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.source_record_id,data_dictionary,README.txt,"consumer_complaint, evidence_reference, outage_fault_event",type=text,Column source_record_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.event_id,data_dictionary,README.txt,outage_fault_event,type=text,Column event_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.reported_at_ist,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column reported_at_ist in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.substation_id,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column substation_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.feeder_id,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column feeder_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.transformer_id,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column transformer_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.service_number,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column service_number in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.area,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column area in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.event_type,data_dictionary,README.txt,outage_fault_event,type=text,Column event_type in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.affected_consumer_count,data_dictionary,README.txt,outage_fault_event,type=integer,Column affected_consumer_count in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.duration_minutes,data_dictionary,README.txt,outage_fault_event,type=integer,Column duration_minutes in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.outage_confirmation,data_dictionary,README.txt,outage_fault_event,type=text,Column outage_confirmation in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.restoration_status,data_dictionary,README.txt,outage_fault_event,type=text,Column restoration_status in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.verified_by_employee_id,data_dictionary,README.txt,outage_fault_event,type=text,Column verified_by_employee_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.last_verified_at_ist,data_dictionary,README.txt,outage_fault_event,type=text,Column last_verified_at_ist in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.verification_state,data_dictionary,README.txt,outage_fault_event,type=text,Column verification_state in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.field_note,data_dictionary,README.txt,outage_fault_event,type=text,Column field_note in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.data_status,data_dictionary,README.txt,"consumer_complaint, outage_fault_event",type=text,Column data_status in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.complaint_id,data_dictionary,README.txt,consumer_complaint,type=text,Column complaint_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.latitude,data_dictionary,README.txt,consumer_complaint,type=number,Column latitude in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.longitude,data_dictionary,README.txt,consumer_complaint,type=number,Column longitude in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.landmark,data_dictionary,README.txt,consumer_complaint,type=text,Column landmark in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.category,data_dictionary,README.txt,consumer_complaint,type=text,Column category in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.language,data_dictionary,README.txt,consumer_complaint,type=text,Column language in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.complaint_text,data_dictionary,README.txt,consumer_complaint,type=text,Column complaint_text in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.priority,data_dictionary,README.txt,consumer_complaint,type=text,Column priority in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.status,data_dictionary,README.txt,consumer_complaint,type=text,Column status in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.candidate_event_id,data_dictionary,README.txt,consumer_complaint,type=text,Column candidate_event_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.link_status,data_dictionary,README.txt,consumer_complaint,type=text,Column link_status in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.evidence_id,data_dictionary,README.txt,evidence_reference,type=text,Column evidence_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.evidence_type,data_dictionary,README.txt,evidence_reference,type=text,Column evidence_type in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.evidence_status,data_dictionary,README.txt,evidence_reference,type=text,Column evidence_status in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.linked_asset_id,data_dictionary,README.txt,evidence_reference,type=text,Column linked_asset_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.linked_event_id,data_dictionary,README.txt,evidence_reference,type=text,Column linked_event_id in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.evidence_note,data_dictionary,README.txt,evidence_reference,type=text,Column evidence_note in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.is_synthetic,data_dictionary,README.txt,"consumer_complaint, evidence_reference, outage_fault_event",type=text,Column is_synthetic in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:incidents_complaints_evidence.blank_reason,data_dictionary,README.txt,outage_fault_event,type=text,Column blank_reason in incidents_complaints_evidence.csv,false,0
+dataset_note,DICT:maintenance_operations.source_file,data_dictionary,README.txt,maintenance_record,type=text,Column source_file in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.source_table,data_dictionary,README.txt,maintenance_record,type=text,Column source_table in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.source_record_id,data_dictionary,README.txt,maintenance_record,type=text,Column source_record_id in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.maintenance_id,data_dictionary,README.txt,maintenance_record,type=text,Column maintenance_id in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.substation_id,data_dictionary,README.txt,maintenance_record,type=text,Column substation_id in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.transformer_id,data_dictionary,README.txt,maintenance_record,type=text,Column transformer_id in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.feeder_id,data_dictionary,README.txt,maintenance_record,type=text,Column feeder_id in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.start_at_ist,data_dictionary,README.txt,maintenance_record,type=text,Column start_at_ist in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.end_at_ist,data_dictionary,README.txt,maintenance_record,type=text,Column end_at_ist in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.coverage_area,data_dictionary,README.txt,maintenance_record,type=text,Column coverage_area in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.maintenance_type,data_dictionary,README.txt,maintenance_record,type=text,Column maintenance_type in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.status,data_dictionary,README.txt,maintenance_record,type=text,Column status in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.linked_event_id,data_dictionary,README.txt,maintenance_record,type=text,Column linked_event_id in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.data_status,data_dictionary,README.txt,maintenance_record,type=text,Column data_status in maintenance_operations.csv,false,0
+dataset_note,DICT:maintenance_operations.is_synthetic,data_dictionary,README.txt,maintenance_record,type=text,Column is_synthetic in maintenance_operations.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.source_file,data_dictionary,README.txt,"evaluation_test_case, held_out_problem_scenario, held_out_scenario_complaint, structural_validation_check",type=text,Column source_file in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.source_table,data_dictionary,README.txt,"evaluation_test_case, held_out_problem_scenario, held_out_scenario_complaint, structural_validation_check",type=text,Column source_table in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.source_record_id,data_dictionary,README.txt,"evaluation_test_case, held_out_problem_scenario, held_out_scenario_complaint, structural_validation_check",type=text,Column source_record_id in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.scenario_id,data_dictionary,README.txt,"held_out_problem_scenario, held_out_scenario_complaint",type=text,Column scenario_id in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.feeder_id,data_dictionary,README.txt,held_out_problem_scenario,type=text,Column feeder_id in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.consumer_population,data_dictionary,README.txt,held_out_problem_scenario,type=number,Column consumer_population in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.transformers,data_dictionary,README.txt,held_out_problem_scenario,type=number,Column transformers in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.usual_peak_pct,data_dictionary,README.txt,held_out_problem_scenario,type=number,Column usual_peak_pct in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.forecast_peak_pct,data_dictionary,README.txt,held_out_problem_scenario,type=number,Column forecast_peak_pct in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.repeated_alert_asset,data_dictionary,README.txt,held_out_problem_scenario,type=text,Column repeated_alert_asset in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.maintenance_asset,data_dictionary,README.txt,held_out_problem_scenario,type=text,Column maintenance_asset in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.field_note_asset,data_dictionary,README.txt,held_out_problem_scenario,type=text,Column field_note_asset in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.complaint_count,data_dictionary,README.txt,held_out_problem_scenario,type=number,Column complaint_count in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.data_status,data_dictionary,README.txt,"held_out_problem_scenario, held_out_scenario_complaint",type=text,Column data_status in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.scope_note,data_dictionary,README.txt,held_out_problem_scenario,type=text,Column scope_note in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.scenario_complaint_id,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column scenario_complaint_id in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.village,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column village in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.reported_transformer_id,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column reported_transformer_id in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.landmark,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column landmark in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.language,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column language in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.complaint_text,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column complaint_text in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.verification_status,data_dictionary,README.txt,held_out_scenario_complaint,type=text,Column verification_status in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.test_id,data_dictionary,README.txt,evaluation_test_case,type=text,Column test_id in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.category,data_dictionary,README.txt,evaluation_test_case,type=text,Column category in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.test_name,data_dictionary,README.txt,evaluation_test_case,type=text,Column test_name in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.input_table,data_dictionary,README.txt,evaluation_test_case,type=text,Column input_table in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.expected_outcome,data_dictionary,README.txt,evaluation_test_case,type=text,Column expected_outcome in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.actual_outcome,data_dictionary,README.txt,derived column (see change log),type=text,Column actual_outcome in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.result,data_dictionary,README.txt,"evaluation_test_case, structural_validation_check",type=text,Column result in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.evidence_ids,data_dictionary,README.txt,derived column (see change log),type=text,Column evidence_ids in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.check,data_dictionary,README.txt,structural_validation_check,type=text,Column check in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.actual,data_dictionary,README.txt,structural_validation_check,type=text,Column actual in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.expected,data_dictionary,README.txt,structural_validation_check,type=text,Column expected in scenarios_rules_tests.csv,false,0
+dataset_note,DICT:scenarios_rules_tests.is_synthetic,data_dictionary,README.txt,"evaluation_test_case, held_out_problem_scenario, held_out_scenario_complaint, structural_validation_check",type=text,Column is_synthetic in scenarios_rules_tests.csv,false,0
+dataset_note,CHG-V5-001,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added meter_master records and deterministic meter IDs derived from service_number; original customer rows retained.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-002,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added staff_area_assignment and staff_asset_coverage proposal rows; assignments are synthetic and require supervisor confirmation.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-003,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added explicit network_connection rows from existing candidate feeder-transformer links; no candidate link is approved for switching.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-004,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added baseline rolling-mean ML prediction rows for demonstration only; not a trained or validated production model.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-005,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added demo alert rows only for baseline predicted utilisation >=75%; alerts are not operational alarms.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-006,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added contingency assessment placeholders; topology/protection checks remain unassessed and approval pending.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-007,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Added maintenance task draft templates for transformers without an existing maintenance row; not scheduled work.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-008,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,"Added user account placeholder without username, password or credential material; no login is provisioned.",Provenance and interpretation,NO,0
+dataset_note,CHG-V5-009,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,Nulls in consolidated files may mean not applicable to that record_type; do not blanket-fill.,Provenance and interpretation,NO,0
+dataset_note,CHG-V5-010,Backend readiness v5 change log,INTERNAL_SYNTHETIC_REFERENCE,Dataset change documentation,"All added records are synthetic, derived or planning placeholders; no real utility measurements or independent verification were introduced.",Provenance and interpretation,NO,0

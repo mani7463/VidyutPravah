@@ -1,0 +1,5 @@
+﻿substation_id,substation_area,latitude,longitude,active_feeders,active_transformers,consumer_count,supply_voltage,status,data_status
+KUR-SS-01,Old Town zone,15.8319,78.0498,3,4,100,33/11 kV (demo),ACTIVE,SYNTHETIC
+KUR-SS-02,Kallur zone,15.79974,78.03169,3,4,100,33/11 kV (demo),ACTIVE,SYNTHETIC
+KUR-SS-03,B Camp zone,15.80186,78.04172,3,4,100,33/11 kV (demo),ACTIVE,SYNTHETIC
+KUR-SS-04,Nandyal Road zone,15.774119,78.055836,3,4,100,33/11 kV (demo),ACTIVE,SYNTHETIC

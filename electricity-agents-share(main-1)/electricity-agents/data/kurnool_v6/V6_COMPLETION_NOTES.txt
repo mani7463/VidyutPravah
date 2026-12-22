@@ -1,0 +1,30 @@
+KURNOOL SMART ELECTRICITY DISTRIBUTION DATASET - V6
+====================================================
+
+Nine CSV files are preserved from V5. Existing non-empty values and rows
+were retained. All blank cells and common null-like values (blank, NaN,
+None, Null, N/A, NA, Unknown, and '-') were replaced.
+
+IMPORTANT:
+1. Values generated to fill missing fields are synthetic demonstration
+   values. They are not verified utility records, measured meter readings,
+   confirmed outages, approved network connections, or actual staff data.
+2. Some CSVs combine multiple record types in a wide table. A column may
+   not logically apply to every row type. The empty cell was populated to
+   satisfy the requested zero-blank format, but this does not make that
+   column operationally meaningful for every record.
+3. Generated IDs are populated values but must be reconciled against the
+   master tables before production use. Do not assume every generated
+   foreign key refers to an existing physical asset.
+4. Numeric synthetic defaults are for software testing only. Do not use
+   them for grid operation, switching, transfer approval, or safety decisions.
+5. The administrator password_hash value is a provisioning instruction,
+   not a real credential. Provision credentials securely.
+6. The supplied problem statement requires forecasts for feeder/transformer
+   loads, risk bands, complaints in Telugu/English/Romanised Telugu,
+   evidence-based incident grouping, field action recommendations, and
+   authorised human approval. This V6 archive is a populated demo dataset,
+   not proof that those models or workflows are validated.
+
+See Kurnool_v6_Data_Quality_Audit.csv (provided separately) for per-file
+row counts, column counts, number of cells filled, and remaining blanks.

@@ -1,0 +1,89 @@
+event_id,event_date,area,substation_no,transformer_no,feeder_no,event_type,weather_condition,consumers_affected,duration_minutes,root_cause_status,restoration_status,data_status
+EVT-0001,2026-10-01,Kodumur,KUR-SS-03,KUR-F06-T03,KUR-F06,Line fault,Windy,124,288,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0002,2026-10-10,Yemmiganur Road Area,KUR-SS-02,KUR-F03-T03,KUR-F03,Line fault,Windy,30,255,Suspected,Restored,SYNTHETIC
+EVT-0003,2026-10-18,Dinnedevarapadu,KUR-SS-02,KUR-F04-T02,KUR-F04,Line fault,Rain,9,148,Under investigation,Under investigation,SYNTHETIC
+EVT-0004,2026-11-14,Ashok Nagar,KUR-SS-04,KUR-F08-T03,KUR-F08,Line fault,Rain,89,132,Suspected,Under investigation,SYNTHETIC
+EVT-0005,2026-10-02,Orvakal,KUR-SS-03,KUR-F06-T01,KUR-F06,Weather-related interruption suspected,Thunderstorm,130,343,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0006,2026-10-29,Gudur,KUR-SS-01,KUR-F02-T03,KUR-F02,Equipment fault,Rain,40,294,Suspected,Restored,SYNTHETIC
+EVT-0007,2026-11-09,Nannur,KUR-SS-04,KUR-F07-T03,KUR-F07,Planned maintenance,Hot,24,357,Confirmed,Restored,SYNTHETIC
+EVT-0008,2026-10-23,Dinnedevarapadu,KUR-SS-01,KUR-F02-T02,KUR-F02,Equipment fault,Hot,43,19,Confirmed,Under investigation,SYNTHETIC
+EVT-0009,2026-10-29,Yemmiganur Road Area,KUR-SS-02,KUR-F04-T03,KUR-F04,Overload/overheating suspected,Windy,9,18,Under investigation,Under investigation,SYNTHETIC
+EVT-0010,2026-10-23,Panchalingala,KUR-SS-01,KUR-F01-T01,KUR-F01,Overload/overheating suspected,Normal,78,23,Under investigation,Under investigation,SYNTHETIC
+EVT-0011,2026-11-26,Venkataramana Colony,KUR-SS-03,KUR-F05-T02,KUR-F05,Equipment fault,Hot,29,283,Confirmed,Restored,SYNTHETIC
+EVT-0012,2026-09-25,Gudur,KUR-SS-04,KUR-F07-T02,KUR-F07,Weather-related interruption suspected,Thunderstorm,106,55,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0013,2026-10-29,Dinnedevarapadu,KUR-SS-04,KUR-F07-T01,KUR-F07,Line fault,Thunderstorm,180,56,Under investigation,Under investigation,SYNTHETIC
+EVT-0014,2026-09-05,C Camp,KUR-SS-01,KUR-F01-T03,KUR-F01,Line fault,Normal,126,43,Under investigation,Restored,SYNTHETIC
+EVT-0015,2026-11-29,Bank Colony,KUR-SS-01,KUR-F02-T03,KUR-F02,Overload/overheating suspected,Thunderstorm,149,63,Under investigation,Restored,SYNTHETIC
+EVT-0016,2026-09-30,Yemmiganur Road Area,KUR-SS-02,KUR-F03-T01,KUR-F03,Planned maintenance,Thunderstorm,16,53,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0017,2026-11-09,Venkataramana Colony,KUR-SS-04,KUR-F07-T01,KUR-F07,Weather-related interruption suspected,Thunderstorm,9,121,Under investigation,Restored,SYNTHETIC
+EVT-0018,2026-10-21,Dinnedevarapadu,KUR-SS-01,KUR-F01-T03,KUR-F01,Line fault,Normal,104,291,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0019,2026-09-18,Nannur,KUR-SS-04,KUR-F08-T02,KUR-F08,Equipment fault,Thunderstorm,18,65,Suspected,Restored,SYNTHETIC
+EVT-0020,2026-09-10,C Camp,KUR-SS-02,KUR-F04-T02,KUR-F04,Weather-related interruption suspected,Thunderstorm,12,339,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0021,2026-11-02,C Camp,KUR-SS-02,KUR-F03-T02,KUR-F03,Line fault,Windy,52,314,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0022,2026-09-11,Dinnedevarapadu,KUR-SS-04,KUR-F07-T02,KUR-F07,Line fault,Hot,26,152,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0023,2026-11-21,Orvakal,KUR-SS-01,KUR-F02-T02,KUR-F02,Equipment fault,Thunderstorm,32,61,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0024,2026-10-27,Budhwarpet,KUR-SS-02,KUR-F04-T03,KUR-F04,Equipment fault,Rain,27,110,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0025,2026-11-11,Budhwarpet,KUR-SS-03,KUR-F06-T03,KUR-F06,Weather-related interruption suspected,Hot,27,196,Under investigation,Restored,SYNTHETIC
+EVT-0026,2026-11-16,C Camp,KUR-SS-04,KUR-F07-T02,KUR-F07,Equipment fault,Hot,79,226,Suspected,Restored,SYNTHETIC
+EVT-0027,2026-11-11,Venkataramana Colony,KUR-SS-02,KUR-F03-T02,KUR-F03,Weather-related interruption suspected,Windy,48,86,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0028,2026-10-05,Venkataramana Colony,KUR-SS-03,KUR-F06-T01,KUR-F06,Overload/overheating suspected,Windy,75,230,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0029,2026-09-10,Dinnedevarapadu,KUR-SS-02,KUR-F04-T03,KUR-F04,Line fault,Windy,157,330,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0030,2026-09-14,C Camp,KUR-SS-01,KUR-F02-T02,KUR-F02,Line fault,Thunderstorm,163,209,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0031,2026-10-13,Ashok Nagar,KUR-SS-03,KUR-F05-T02,KUR-F05,Equipment fault,Thunderstorm,87,323,Under investigation,Restored,SYNTHETIC
+EVT-0032,2026-11-01,C Camp,KUR-SS-02,KUR-F04-T02,KUR-F04,Overload/overheating suspected,Thunderstorm,79,339,Suspected,Under investigation,SYNTHETIC
+EVT-0033,2026-10-02,C Camp,KUR-SS-02,KUR-F04-T02,KUR-F04,Line fault,Thunderstorm,34,303,Confirmed,Under investigation,SYNTHETIC
+EVT-0034,2026-11-09,Ulindakonda,KUR-SS-01,KUR-F02-T03,KUR-F02,Equipment fault,Hot,123,122,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0035,2026-11-28,Bank Colony,KUR-SS-01,KUR-F01-T03,KUR-F01,Equipment fault,Windy,40,339,Suspected,Restored,SYNTHETIC
+EVT-0036,2026-10-03,Bank Colony,KUR-SS-04,KUR-F08-T01,KUR-F08,Overload/overheating suspected,Windy,23,244,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0037,2026-11-14,Bank Colony,KUR-SS-03,KUR-F05-T01,KUR-F05,Weather-related interruption suspected,Normal,14,199,Under investigation,Under investigation,SYNTHETIC
+EVT-0038,2026-11-16,Budhwarpet,KUR-SS-04,KUR-F07-T03,KUR-F07,Planned maintenance,Rain,173,355,Suspected,Restored,SYNTHETIC
+EVT-0039,2026-11-22,C Camp,KUR-SS-04,KUR-F07-T02,KUR-F07,Overload/overheating suspected,Thunderstorm,115,69,Confirmed,Restored,SYNTHETIC
+EVT-0040,2026-10-04,Nannur,KUR-SS-02,KUR-F03-T02,KUR-F03,Weather-related interruption suspected,Normal,153,309,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0041,2026-10-18,Nannur,KUR-SS-03,KUR-F05-T01,KUR-F05,Line fault,Rain,93,27,Suspected,Restored,SYNTHETIC
+EVT-0042,2026-10-08,Joharapuram,KUR-SS-03,KUR-F05-T02,KUR-F05,Planned maintenance,Hot,41,193,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0043,2026-10-29,Gudur,KUR-SS-02,KUR-F03-T01,KUR-F03,Weather-related interruption suspected,Windy,29,239,Under investigation,Under investigation,SYNTHETIC
+EVT-0044,2026-10-28,N R Peta,KUR-SS-02,KUR-F04-T02,KUR-F04,Overload/overheating suspected,Hot,10,190,Under investigation,Restored,SYNTHETIC
+EVT-0045,2026-11-26,Dinnedevarapadu,KUR-SS-01,KUR-F02-T03,KUR-F02,Planned maintenance,Normal,49,297,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0046,2026-11-11,Dinnedevarapadu,KUR-SS-03,KUR-F05-T02,KUR-F05,Planned maintenance,Windy,166,109,Confirmed,Under investigation,SYNTHETIC
+EVT-0047,2026-11-24,Kallur,KUR-SS-03,KUR-F05-T02,KUR-F05,Line fault,Windy,156,234,Suspected,Restored,SYNTHETIC
+EVT-0048,2026-09-28,Joharapuram,KUR-SS-02,KUR-F03-T01,KUR-F03,Line fault,Normal,31,289,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0049,2026-10-12,Panchalingala,KUR-SS-02,KUR-F03-T01,KUR-F03,Line fault,Windy,140,342,Suspected,Under investigation,SYNTHETIC
+EVT-0050,2026-10-20,Budhwarpet,KUR-SS-04,KUR-F07-T02,KUR-F07,Line fault,Thunderstorm,95,249,Under investigation,Restored,SYNTHETIC
+EVT-0051,2026-11-26,Joharapuram,KUR-SS-04,KUR-F08-T02,KUR-F08,Equipment fault,Rain,85,75,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0052,2026-09-15,Ashok Nagar,KUR-SS-01,KUR-F02-T03,KUR-F02,Line fault,Normal,104,229,Under investigation,Restored,SYNTHETIC
+EVT-0053,2026-11-13,Yemmiganur Road Area,KUR-SS-03,KUR-F05-T01,KUR-F05,Line fault,Normal,170,103,Under investigation,Restored,SYNTHETIC
+EVT-0054,2026-11-02,Orvakal,KUR-SS-02,KUR-F04-T01,KUR-F04,Overload/overheating suspected,Windy,163,42,Suspected,Restored,SYNTHETIC
+EVT-0055,2026-11-02,C Camp,KUR-SS-01,KUR-F02-T02,KUR-F02,Overload/overheating suspected,Normal,134,349,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0056,2026-11-27,Old Town,KUR-SS-03,KUR-F06-T01,KUR-F06,Line fault,Windy,47,57,Under investigation,Restored,SYNTHETIC
+EVT-0057,2026-09-29,Dinnedevarapadu,KUR-SS-02,KUR-F04-T01,KUR-F04,Overload/overheating suspected,Normal,78,101,Suspected,Under investigation,SYNTHETIC
+EVT-0058,2026-11-03,Budhwarpet,KUR-SS-03,KUR-F06-T03,KUR-F06,Weather-related interruption suspected,Thunderstorm,144,202,Under investigation,Restored,SYNTHETIC
+EVT-0059,2026-10-27,Bank Colony,KUR-SS-03,KUR-F06-T03,KUR-F06,Overload/overheating suspected,Hot,172,141,Suspected,Restored,SYNTHETIC
+EVT-0060,2026-10-28,Joharapuram,KUR-SS-02,KUR-F03-T03,KUR-F03,Line fault,Windy,35,136,Confirmed,Under investigation,SYNTHETIC
+EVT-0061,2026-11-15,Bank Colony,KUR-SS-04,KUR-F08-T02,KUR-F08,Line fault,Rain,162,86,Confirmed,Restored,SYNTHETIC
+EVT-0062,2026-09-08,Panchalingala,KUR-SS-04,KUR-F07-T01,KUR-F07,Line fault,Normal,142,101,Suspected,Under investigation,SYNTHETIC
+EVT-0063,2026-10-08,Nannur,KUR-SS-02,KUR-F04-T01,KUR-F04,Weather-related interruption suspected,Hot,39,225,Confirmed,Restored - verification pending,SYNTHETIC
+EVT-0064,2026-11-23,Ashok Nagar,KUR-SS-01,KUR-F02-T02,KUR-F02,Equipment fault,Rain,42,179,Confirmed,Under investigation,SYNTHETIC
+EVT-0065,2026-10-21,Panchalingala,KUR-SS-03,KUR-F06-T01,KUR-F06,Overload/overheating suspected,Windy,101,246,Confirmed,Under investigation,SYNTHETIC
+EVT-0066,2026-09-12,Panchalingala,KUR-SS-03,KUR-F05-T01,KUR-F05,Weather-related interruption suspected,Thunderstorm,121,264,Suspected,Under investigation,SYNTHETIC
+EVT-0067,2026-09-01,Old Town,KUR-SS-04,KUR-F08-T03,KUR-F08,Overload/overheating suspected,Thunderstorm,21,288,Suspected,Restored,SYNTHETIC
+EVT-0068,2026-10-25,Orvakal,KUR-SS-02,KUR-F03-T01,KUR-F03,Line fault,Thunderstorm,91,295,Under investigation,Restored,SYNTHETIC
+EVT-0069,2026-11-12,N R Peta,KUR-SS-03,KUR-F06-T01,KUR-F06,Equipment fault,Hot,30,335,Suspected,Restored,SYNTHETIC
+EVT-0070,2026-09-16,Kurnool Urban,KUR-SS-01,KUR-F02-T03,KUR-F02,Line fault,Windy,56,82,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0071,2026-09-21,Gudur,KUR-SS-02,KUR-F03-T03,KUR-F03,Overload/overheating suspected,Thunderstorm,26,205,Under investigation,Under investigation,SYNTHETIC
+EVT-0072,2026-09-22,Kodumur,KUR-SS-01,KUR-F01-T02,KUR-F01,Line fault,Rain,114,350,Confirmed,Under investigation,SYNTHETIC
+EVT-0073,2026-09-13,Joharapuram,KUR-SS-01,KUR-F01-T01,KUR-F01,Overload/overheating suspected,Rain,156,130,Under investigation,Under investigation,SYNTHETIC
+EVT-0074,2026-10-27,Orvakal,KUR-SS-01,KUR-F01-T01,KUR-F01,Overload/overheating suspected,Hot,113,82,Suspected,Restored,SYNTHETIC
+EVT-0075,2026-09-30,Budhwarpet,KUR-SS-03,KUR-F05-T01,KUR-F05,Overload/overheating suspected,Hot,85,203,Suspected,Restored,SYNTHETIC
+EVT-0076,2026-10-19,Ashok Nagar,KUR-SS-01,KUR-F02-T02,KUR-F02,Weather-related interruption suspected,Hot,140,303,Confirmed,Under investigation,SYNTHETIC
+EVT-0077,2026-11-23,Kallur,KUR-SS-01,KUR-F02-T03,KUR-F02,Line fault,Rain,110,330,Under investigation,Restored - verification pending,SYNTHETIC
+EVT-0078,2026-09-28,Ashok Nagar,KUR-SS-01,KUR-F01-T03,KUR-F01,Equipment fault,Hot,155,211,Suspected,Restored - verification pending,SYNTHETIC
+EVT-0079,2026-10-11,Joharapuram,KUR-SS-01,KUR-F02-T02,KUR-F02,Line fault,Rain,146,322,Under investigation,Under investigation,SYNTHETIC
+EVT-0080,2026-11-17,Kurnool Urban,KUR-SS-02,KUR-F04-T01,KUR-F04,Equipment fault,Thunderstorm,57,280,Under investigation,Under investigation,SYNTHETIC
+EVT-0081,2026-12-22,Old Town,KUR-SS-01,KUR-F01-T01,KUR-F01,Line fault,Clear,3,,Under investigation,Restored - verification pending,SYNTHETIC RECENT SCENARIO
+EVT-0082,2026-12-21,Orvakal,KUR-SS-01,KUR-F02-T02,KUR-F02,Low voltage suspected,Clear,4,,Under investigation,Under investigation,SYNTHETIC RECENT SCENARIO
+EVT-0083,2026-12-20,Dinnedevarapadu,KUR-SS-02,KUR-F03-T03,KUR-F03,Line fault,Clear,5,,Under investigation,Under investigation,SYNTHETIC RECENT SCENARIO
+EVT-0084,2026-12-19,Bank Colony,KUR-SS-02,KUR-F04-T01,KUR-F04,Low voltage suspected,Clear,6,,Under investigation,Restored - verification pending,SYNTHETIC RECENT SCENARIO
+EVT-0085,2026-12-18,Venkataramana Colony,KUR-SS-03,KUR-F05-T02,KUR-F05,Line fault,Clear,7,,Under investigation,Under investigation,SYNTHETIC RECENT SCENARIO
+EVT-0086,2026-12-22,Budhwarpet,KUR-SS-03,KUR-F06-T03,KUR-F06,Low voltage suspected,Clear,8,,Under investigation,Under investigation,SYNTHETIC RECENT SCENARIO
+EVT-0087,2026-12-21,Ulindakonda,KUR-SS-04,KUR-F07-T01,KUR-F07,Line fault,Clear,9,,Under investigation,Restored - verification pending,SYNTHETIC RECENT SCENARIO
+EVT-0088,2026-12-20,Kodumur,KUR-SS-04,KUR-F08-T02,KUR-F08,Low voltage suspected,Clear,10,,Under investigation,Under investigation,SYNTHETIC RECENT SCENARIO

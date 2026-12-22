@@ -1,0 +1,188 @@
+{
+  "trained_at_utc": "2026-12-22T16:36:44.547793+00:00",
+  "duration_ms": 6851.86,
+  "dataset_dir": "/Users/ganeshkatika/.gemini/antigravity/scratch/electricity-agents/data/kurnool_v6",
+  "excluded_from_training": [
+    "PS-F12 held-out scenario fixtures",
+    "customer_meter_interval_demo (96 rows; expected_fault_label never used as feature)",
+    "synthetic outage_fault_event labels (no supervised outage classifier trained)"
+  ],
+  "disclaimer": "SYNTHETIC DEMONSTRATION: Trained on Kurnool V6 synthetic 365-day dataset. Risk bands (LOW <70%, MEDIUM 70-<90%, HIGH >=90%) are mock thresholds.",
+  "models": {
+    "v6_feeder_demand": {
+      "model_name": "v6_feeder_demand",
+      "algorithm": "HistGradientBoostingRegressor (mean + P10/P90 quantiles)",
+      "dataset": "data/kurnool_v6/telemetry.csv (feeder_hourly_reading, 12 feeders, 365 days)",
+      "target": "load_kva (apparent power kVA)",
+      "split_counts": {
+        "train": 71136,
+        "val": 15552,
+        "test": 16416
+      },
+      "feature_names": [
+        "hour_sin",
+        "hour_cos",
+        "dow_sin",
+        "dow_cos",
+        "doy_sin",
+        "doy_cos",
+        "is_weekend",
+        "is_local_event",
+        "temperature_c",
+        "rainfall_mm",
+        "feeder_idx",
+        "rated_capacity_kva",
+        "lag_1h_kva",
+        "lag_24h_kva",
+        "lag_168h_kva",
+        "rolling_mean_24h_kva",
+        "rolling_mean_168h_kva"
+      ],
+      "val_metrics": {
+        "mae": 0.44,
+        "rmse": 0.6368,
+        "r2": 0.995,
+        "mape_pct": 4.059
+      },
+      "test_metrics": {
+        "mae": 0.4289,
+        "rmse": 0.6473,
+        "r2": 0.9946,
+        "mape_pct": 4.419
+      },
+      "baseline_7d_same_hour_test_metrics": {
+        "mae": 0.6828,
+        "rmse": 1.0533,
+        "r2": 0.9858,
+        "mape_pct": 5.914
+      },
+      "p10_p90_coverage_pct": 76.18,
+      "beats_baseline_mae": true,
+      "mae_improvement_pct": 37.19
+    },
+    "v6_transformer_demand": {
+      "model_name": "v6_transformer_demand",
+      "algorithm": "Residual HistGradientBoostingRegressor (mean + P10/P90) + GradientBoostingClassifier (HIGH >=90%)",
+      "dataset": "data/kurnool_v6/telemetry.csv (transformer_daily_reading, 16 DTs, 365 days)",
+      "target": "peak_kva (rolling_7d + residual) & HIGH risk (>=90% kVA)",
+      "split_counts": {
+        "train": 3952,
+        "val": 864,
+        "test": 912
+      },
+      "feature_names": [
+        "dow_sin",
+        "dow_cos",
+        "doy_sin",
+        "doy_cos",
+        "is_weekend",
+        "temperature_c",
+        "rainfall_mm",
+        "is_local_event",
+        "tx_idx",
+        "rated_capacity_kva",
+        "installation_year",
+        "prev_peak_kva",
+        "lag_7d_peak_kva",
+        "rolling_mean_7d_kva",
+        "rolling_max_7d_util",
+        "prev_oil_temp_c",
+        "prev_secondary_voltage_v"
+      ],
+      "val_metrics": {
+        "mae": 0.5708,
+        "rmse": 0.7257,
+        "r2": 0.8299,
+        "mape_pct": 2.667
+      },
+      "test_metrics": {
+        "mae": 0.65,
+        "rmse": 0.8106,
+        "r2": 0.7902,
+        "mape_pct": 3.119
+      },
+      "baseline_7d_test_metrics": {
+        "mae": 0.993,
+        "rmse": 1.2783,
+        "r2": 0.4782,
+        "mape_pct": 4.72
+      },
+      "p10_p90_coverage_pct": 63.38,
+      "overload_classifier_test_metrics": {
+        "positive_rate_train_pct": 6.02,
+        "positive_rate_test_pct": 3.29,
+        "roc_auc": 0.9926,
+        "brier_score": 0.0105,
+        "f1_at_0_35": 0.8197,
+        "precision_at_0_35": 0.8065,
+        "recall_at_0_35": 0.8333
+      }
+    },
+    "v6_asset_anomaly": {
+      "model_name": "v6_asset_anomaly",
+      "algorithm": "StandardScaler + IsolationForest (fit on train split only)",
+      "dataset": "data/kurnool_v6/telemetry.csv (transformer_daily_reading)",
+      "split_counts": {
+        "train": 4064,
+        "test": 912
+      },
+      "feature_names": [
+        "peak_utilisation_pct",
+        "peak_kva_ratio",
+        "estimated_oil_temperature_c",
+        "secondary_voltage_v",
+        "temperature_c"
+      ],
+      "test_metrics": {
+        "flagged_rate_pct": 0.44,
+        "mean_score_high_util_days": 0.564,
+        "mean_score_normal_days": 0.1617,
+        "separation_delta": 0.4023
+      },
+      "note": "Statistical outliers only; NOT proof of equipment failure or theft."
+    },
+    "v6_consumer_consumption": {
+      "model_name": "v6_consumer_consumption",
+      "algorithm": "HistGradientBoostingRegressor + IsolationForest (400 consumers x 365 days)",
+      "dataset": "data/kurnool_v6/customers.csv (customer_daily_usage; meter_30min_demo held out)",
+      "target": "energy_kwh (daily household/commercial consumption)",
+      "split_counts": {
+        "train": 98800,
+        "val": 21600,
+        "test": 22800
+      },
+      "feature_names": [
+        "dow_sin",
+        "dow_cos",
+        "doy_sin",
+        "doy_cos",
+        "is_weekend",
+        "category_code",
+        "sanctioned_load_kw",
+        "lag_1d_kwh",
+        "lag_7d_kwh",
+        "rolling_mean_7d_kwh"
+      ],
+      "val_metrics": {
+        "mae": 1.086,
+        "rmse": 1.443,
+        "r2": 0.8751,
+        "mape_pct": 12.64
+      },
+      "test_metrics": {
+        "mae": 1.0476,
+        "rmse": 1.3758,
+        "r2": 0.8827,
+        "mape_pct": 12.597
+      },
+      "baseline_7d_test_metrics": {
+        "mae": 1.1028,
+        "rmse": 1.4893,
+        "r2": 0.8625,
+        "mape_pct": 13.067
+      },
+      "test_anomaly_rate_pct": 2.26,
+      "theft_allegation_blocked": true
+    }
+  }
+}

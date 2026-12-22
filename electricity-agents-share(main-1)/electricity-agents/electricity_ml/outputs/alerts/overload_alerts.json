@@ -1,0 +1,2148 @@
+{
+  "disclaimer": "SIMULATED DEMONSTRATION: Results are generated from the provided synthetic Kurnool prototype dataset (cutoff 2026-12-22 IST) and are NOT verified real electricity-department measurements or operational switching instructions.",
+  "model_name": "OverloadIntelligenceEngine",
+  "model_version": "1.0.0",
+  "thresholds_pol01": {
+    "LOW": "< 70%",
+    "MEDIUM": "70% to < 90%",
+    "HIGH": ">= 90%"
+  },
+  "total_transformers": 24,
+  "risk_distribution": {
+    "LOW": 24
+  },
+  "alerts": [
+    {
+      "alert_id": "OVL-20261223-KUR-F05-T03",
+      "asset_id": "KUR-F05-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 276.7,
+        "predicted_utilisation_pct": 69.17,
+        "ensemble_std_kva": 3.6,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F05-T03-2026-12-22",
+        "EV-TRF-KUR-F05-T03",
+        "EV-LA-ALT-00083",
+        "EV-LA-ALT-00077",
+        "EV-LA-ALT-00074",
+        "EV-MAIN-0022",
+        "EV-MAIN-0031",
+        "EV-MAIN-0060"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F05-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 276.70 kVA against rated capacity 400 kVA (69.17% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -2.14% vs prior 7 days. 17 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-11-09 at 96.71%). 5 maintenance record(s) found (3 delayed); latest: Preventive maintenance (Delayed). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F05",
+      "asset_condition": "Fair",
+      "installation_year": 2020,
+      "recent_7d_trend_pct": -2.14,
+      "dt_days_ge_90_last_30d": 1,
+      "dt_historical_max_utilisation_pct": 108.85,
+      "historical_load_alerts_total": 17,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00083",
+          "observed_at_ist": "2026-11-09T19:00:00+05:30",
+          "utilisation_pct": 96.71,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00083"
+        },
+        {
+          "alert_id": "ALT-00077",
+          "observed_at_ist": "2026-10-06T19:00:00+05:30",
+          "utilisation_pct": 95.44,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00077"
+        },
+        {
+          "alert_id": "ALT-00074",
+          "observed_at_ist": "2026-09-24T19:00:00+05:30",
+          "utilisation_pct": 100.29,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00074"
+        },
+        {
+          "alert_id": "ALT-00069",
+          "observed_at_ist": "2026-09-22T19:00:00+05:30",
+          "utilisation_pct": 96.73,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00069"
+        },
+        {
+          "alert_id": "ALT-00068",
+          "observed_at_ist": "2026-09-21T19:00:00+05:30",
+          "utilisation_pct": 108.85,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00068"
+        }
+      ],
+      "maintenance_records_total": 5,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0022",
+          "date": "2026-11-26T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0022"
+        },
+        {
+          "maintenance_id": "MAIN-0031",
+          "date": "2026-11-24T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0031"
+        },
+        {
+          "maintenance_id": "MAIN-0060",
+          "date": "2026-11-18T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0060"
+        },
+        {
+          "maintenance_id": "MAIN-0038",
+          "date": "2026-10-04T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0038"
+        },
+        {
+          "maintenance_id": "MAIN-0035",
+          "date": "2026-09-09T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Planned",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0035"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F02-T03",
+      "asset_id": "KUR-F02-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 172.93,
+        "predicted_utilisation_pct": 69.17,
+        "ensemble_std_kva": 2.98,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F02-T03-2026-12-22",
+        "EV-TRF-KUR-F02-T03",
+        "EV-LA-ALT-00084",
+        "EV-LA-ALT-00073",
+        "EV-LA-ALT-00067",
+        "EV-MAIN-0036",
+        "EV-MAIN-0048",
+        "EV-MAIN-0015",
+        "EV-INS-003"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F02-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 172.93 kVA against rated capacity 250 kVA (69.17% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (-0.62% vs prior 7 days). 9 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-11-11 at 95.34%). 3 maintenance record(s) found (0 delayed); latest: Oil/condition check (Planned). 1 field inspection record(s) found; latest: Mock restoration confirmed (Simulated matching restoration report).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F02",
+      "asset_condition": "Fair",
+      "installation_year": 2022,
+      "recent_7d_trend_pct": -0.62,
+      "dt_days_ge_90_last_30d": 1,
+      "dt_historical_max_utilisation_pct": 98.71,
+      "historical_load_alerts_total": 9,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00084",
+          "observed_at_ist": "2026-11-11T19:00:00+05:30",
+          "utilisation_pct": 95.34,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00084"
+        },
+        {
+          "alert_id": "ALT-00073",
+          "observed_at_ist": "2026-09-24T18:00:00+05:30",
+          "utilisation_pct": 95.14,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00073"
+        },
+        {
+          "alert_id": "ALT-00067",
+          "observed_at_ist": "2026-09-21T18:00:00+05:30",
+          "utilisation_pct": 95.64,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00067"
+        },
+        {
+          "alert_id": "ALT-00059",
+          "observed_at_ist": "2026-09-13T19:00:00+05:30",
+          "utilisation_pct": 98.46,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00059"
+        },
+        {
+          "alert_id": "ALT-00057",
+          "observed_at_ist": "2026-09-11T19:00:00+05:30",
+          "utilisation_pct": 98.67,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00057"
+        }
+      ],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0036",
+          "date": "2026-11-22T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Planned",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0036"
+        },
+        {
+          "maintenance_id": "MAIN-0048",
+          "date": "2026-11-10T00:00:00",
+          "type": "Inspection",
+          "status": "Completed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0048"
+        },
+        {
+          "maintenance_id": "MAIN-0015",
+          "date": "2026-10-30T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0015"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-003",
+          "recorded_at_ist": "2026-10-29T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-003"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F01-T03",
+      "asset_id": "KUR-F01-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 271.67,
+        "predicted_utilisation_pct": 67.92,
+        "ensemble_std_kva": 3.1,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F01-T03-2026-12-22",
+        "EV-TRF-KUR-F01-T03",
+        "EV-LA-ALT-00072",
+        "EV-LA-ALT-00064",
+        "EV-LA-ALT-00019",
+        "EV-MAIN-0029",
+        "EV-MAIN-0039",
+        "EV-MAIN-0047",
+        "EV-INS-001"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F01-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 271.67 kVA against rated capacity 400 kVA (67.92% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand rose +5.77% vs prior 7 days. 4 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-09-24 at 100.08%). 6 maintenance record(s) found (1 delayed); latest: Preventive maintenance (Completed). 1 field inspection record(s) found; latest: Mock restoration confirmed (Simulated matching restoration report).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F01",
+      "asset_condition": "Fair",
+      "installation_year": 2019,
+      "recent_7d_trend_pct": 5.77,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 100.08,
+      "historical_load_alerts_total": 4,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00072",
+          "observed_at_ist": "2026-09-24T19:00:00+05:30",
+          "utilisation_pct": 100.08,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00072"
+        },
+        {
+          "alert_id": "ALT-00064",
+          "observed_at_ist": "2026-09-20T19:00:00+05:30",
+          "utilisation_pct": 96.08,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00064"
+        },
+        {
+          "alert_id": "ALT-00019",
+          "observed_at_ist": "2026-07-03T19:00:00+05:30",
+          "utilisation_pct": 96.97,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00019"
+        },
+        {
+          "alert_id": "ALT-00003",
+          "observed_at_ist": "2026-06-25T19:00:00+05:30",
+          "utilisation_pct": 96.95,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00003"
+        }
+      ],
+      "maintenance_records_total": 6,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0029",
+          "date": "2026-11-17T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Completed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0029"
+        },
+        {
+          "maintenance_id": "MAIN-0039",
+          "date": "2026-11-13T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0039"
+        },
+        {
+          "maintenance_id": "MAIN-0047",
+          "date": "2026-10-29T00:00:00",
+          "type": "Repair",
+          "status": "Delayed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0047"
+        },
+        {
+          "maintenance_id": "MAIN-0033",
+          "date": "2026-10-06T00:00:00",
+          "type": "Inspection",
+          "status": "Completed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0033"
+        },
+        {
+          "maintenance_id": "MAIN-0006",
+          "date": "2026-09-17T00:00:00",
+          "type": "Inspection",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0006"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-001",
+          "recorded_at_ist": "2026-09-05T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-001"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F04-T02",
+      "asset_id": "KUR-F04-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 264.51,
+        "predicted_utilisation_pct": 66.13,
+        "ensemble_std_kva": 10.18,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F04-T02-2026-12-22",
+        "EV-TRF-KUR-F04-T02",
+        "EV-LA-ALT-00088",
+        "EV-LA-ALT-00086",
+        "EV-LA-ALT-00082",
+        "EV-MAIN-0045",
+        "EV-MAIN-0011",
+        "EV-MAIN-0034",
+        "EV-INS-007"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F04-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 264.51 kVA against rated capacity 400 kVA (66.13% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand rose +8.67% vs prior 7 days. 19 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-11-20 at 98.14%). 4 maintenance record(s) found (2 delayed); latest: Repair (Completed). 1 field inspection record(s) found; latest: Mock restoration confirmed (Simulated matching restoration report).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F04",
+      "asset_condition": "Good",
+      "installation_year": 2018,
+      "recent_7d_trend_pct": 8.67,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 112.9,
+      "historical_load_alerts_total": 19,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00088",
+          "observed_at_ist": "2026-11-20T19:00:00+05:30",
+          "utilisation_pct": 98.14,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00088"
+        },
+        {
+          "alert_id": "ALT-00086",
+          "observed_at_ist": "2026-11-19T18:00:00+05:30",
+          "utilisation_pct": 103.14,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00086"
+        },
+        {
+          "alert_id": "ALT-00082",
+          "observed_at_ist": "2026-11-06T19:00:00+05:30",
+          "utilisation_pct": 100.77,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00082"
+        },
+        {
+          "alert_id": "ALT-00081",
+          "observed_at_ist": "2026-11-05T18:00:00+05:30",
+          "utilisation_pct": 101.92,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00081"
+        },
+        {
+          "alert_id": "ALT-00080",
+          "observed_at_ist": "2026-10-20T18:00:00+05:30",
+          "utilisation_pct": 102.24,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00080"
+        }
+      ],
+      "maintenance_records_total": 4,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0045",
+          "date": "2026-11-27T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0045"
+        },
+        {
+          "maintenance_id": "MAIN-0011",
+          "date": "2026-09-11T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0011"
+        },
+        {
+          "maintenance_id": "MAIN-0034",
+          "date": "2026-09-08T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0034"
+        },
+        {
+          "maintenance_id": "MAIN-0054",
+          "date": "2026-09-08T00:00:00",
+          "type": "Repair",
+          "status": "Delayed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0054"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-007",
+          "recorded_at_ist": "2026-10-28T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-007"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F08-T02",
+      "asset_id": "KUR-F08-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 263.2,
+        "predicted_utilisation_pct": 65.8,
+        "ensemble_std_kva": 4.53,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F08-T02-2026-12-22",
+        "EV-TRF-KUR-F08-T02",
+        "EV-LA-ALT-00078",
+        "EV-LA-ALT-00066",
+        "EV-LA-ALT-00031",
+        "EV-MAIN-0068",
+        "EV-MAIN-0044",
+        "EV-MAIN-0010",
+        "EV-INS-016",
+        "EV-INS-015"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F08-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 263.20 kVA against rated capacity 400 kVA (65.80% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -8.41% vs prior 7 days. 5 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-10-17 at 96.77%). 3 maintenance record(s) found (1 delayed); latest: Inspection (Planned). 2 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F08",
+      "asset_condition": "Good",
+      "installation_year": 2014,
+      "recent_7d_trend_pct": -8.41,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 102.46,
+      "historical_load_alerts_total": 5,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00078",
+          "observed_at_ist": "2026-10-17T19:00:00+05:30",
+          "utilisation_pct": 96.77,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00078"
+        },
+        {
+          "alert_id": "ALT-00066",
+          "observed_at_ist": "2026-09-20T19:00:00+05:30",
+          "utilisation_pct": 102.46,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00066"
+        },
+        {
+          "alert_id": "ALT-00031",
+          "observed_at_ist": "2026-07-18T19:00:00+05:30",
+          "utilisation_pct": 95.77,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00031"
+        },
+        {
+          "alert_id": "ALT-00022",
+          "observed_at_ist": "2026-07-03T19:00:00+05:30",
+          "utilisation_pct": 98.29,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00022"
+        },
+        {
+          "alert_id": "ALT-00009",
+          "observed_at_ist": "2026-06-25T19:00:00+05:30",
+          "utilisation_pct": 98.0,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00009"
+        }
+      ],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0068",
+          "date": "2026-12-30T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0068"
+        },
+        {
+          "maintenance_id": "MAIN-0044",
+          "date": "2026-11-01T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0044"
+        },
+        {
+          "maintenance_id": "MAIN-0010",
+          "date": "2026-10-01T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Planned",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0010"
+        }
+      ],
+      "inspection_records_total": 2,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-016",
+          "recorded_at_ist": "2026-12-21T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-016"
+        },
+        {
+          "inspection_id": "INS-015",
+          "recorded_at_ist": "2026-09-18T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-015"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F08-T03",
+      "asset_id": "KUR-F08-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 164.46,
+        "predicted_utilisation_pct": 65.78,
+        "ensemble_std_kva": 2.54,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F08-T03-2026-12-22",
+        "EV-TRF-KUR-F08-T03",
+        "EV-LA-ALT-00087",
+        "EV-LA-ALT-00071",
+        "EV-LA-ALT-00061",
+        "EV-MAIN-0013",
+        "EV-MAIN-0005",
+        "EV-MAIN-0003"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F08-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 164.46 kVA against rated capacity 250 kVA (65.78% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -7.94% vs prior 7 days. 13 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-11-19 at 95.30%). 4 maintenance record(s) found (0 delayed); latest: Preventive maintenance (Planned). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F08",
+      "asset_condition": "Fair",
+      "installation_year": 2023,
+      "recent_7d_trend_pct": -7.94,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 100.05,
+      "historical_load_alerts_total": 13,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00087",
+          "observed_at_ist": "2026-11-19T19:00:00+05:30",
+          "utilisation_pct": 95.3,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00087"
+        },
+        {
+          "alert_id": "ALT-00071",
+          "observed_at_ist": "2026-09-23T19:00:00+05:30",
+          "utilisation_pct": 95.87,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00071"
+        },
+        {
+          "alert_id": "ALT-00061",
+          "observed_at_ist": "2026-09-17T18:00:00+05:30",
+          "utilisation_pct": 97.42,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00061"
+        },
+        {
+          "alert_id": "ALT-00056",
+          "observed_at_ist": "2026-09-10T19:00:00+05:30",
+          "utilisation_pct": 95.18,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00056"
+        },
+        {
+          "alert_id": "ALT-00041",
+          "observed_at_ist": "2026-09-01T19:00:00+05:30",
+          "utilisation_pct": 100.05,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00041"
+        }
+      ],
+      "maintenance_records_total": 4,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0013",
+          "date": "2026-11-21T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Planned",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0013"
+        },
+        {
+          "maintenance_id": "MAIN-0005",
+          "date": "2026-11-19T00:00:00",
+          "type": "Inspection",
+          "status": "Completed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0005"
+        },
+        {
+          "maintenance_id": "MAIN-0003",
+          "date": "2026-11-12T00:00:00",
+          "type": "Repair",
+          "status": "Planned",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0003"
+        },
+        {
+          "maintenance_id": "MAIN-0043",
+          "date": "2026-09-09T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Planned",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0043"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F02-T02",
+      "asset_id": "KUR-F02-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 260.21,
+        "predicted_utilisation_pct": 65.05,
+        "ensemble_std_kva": 4.13,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F02-T02-2026-12-22",
+        "EV-TRF-KUR-F02-T02",
+        "EV-LA-ALT-00060",
+        "EV-LA-ALT-00053",
+        "EV-LA-ALT-00048",
+        "EV-MAIN-0062",
+        "EV-MAIN-0007",
+        "EV-MAIN-0051",
+        "EV-INS-004"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F02-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 260.21 kVA against rated capacity 400 kVA (65.05% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (-0.66% vs prior 7 days). 5 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-09-15 at 98.03%). 3 maintenance record(s) found (0 delayed); latest: Inspection (Planned). 1 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F02",
+      "asset_condition": "Fair",
+      "installation_year": 2017,
+      "recent_7d_trend_pct": -0.66,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 98.99,
+      "historical_load_alerts_total": 5,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00060",
+          "observed_at_ist": "2026-09-15T19:00:00+05:30",
+          "utilisation_pct": 98.03,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00060"
+        },
+        {
+          "alert_id": "ALT-00053",
+          "observed_at_ist": "2026-09-09T18:00:00+05:30",
+          "utilisation_pct": 97.44,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00053"
+        },
+        {
+          "alert_id": "ALT-00048",
+          "observed_at_ist": "2026-09-05T19:00:00+05:30",
+          "utilisation_pct": 96.78,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00048"
+        },
+        {
+          "alert_id": "ALT-00033",
+          "observed_at_ist": "2026-07-23T19:00:00+05:30",
+          "utilisation_pct": 95.31,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00033"
+        },
+        {
+          "alert_id": "ALT-00020",
+          "observed_at_ist": "2026-07-03T19:00:00+05:30",
+          "utilisation_pct": 98.99,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00020"
+        }
+      ],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0062",
+          "date": "2026-12-24T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0062"
+        },
+        {
+          "maintenance_id": "MAIN-0007",
+          "date": "2026-11-18T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0007"
+        },
+        {
+          "maintenance_id": "MAIN-0051",
+          "date": "2026-09-05T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Planned",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0051"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-004",
+          "recorded_at_ist": "2026-12-22T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-004"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F04-T03",
+      "asset_id": "KUR-F04-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 160.32,
+        "predicted_utilisation_pct": 64.13,
+        "ensemble_std_kva": 2.55,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F04-T03-2026-12-22",
+        "EV-TRF-KUR-F04-T03",
+        "EV-LA-ALT-00030",
+        "EV-LA-ALT-00018",
+        "EV-LA-ALT-00005",
+        "EV-MAIN-0026"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F04-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 160.32 kVA against rated capacity 250 kVA (64.13% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -3.40% vs prior 7 days. 3 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-07-18 at 95.51%). 1 maintenance record(s) found (0 delayed); latest: Repair (Completed). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F04",
+      "asset_condition": "Good",
+      "installation_year": 2023,
+      "recent_7d_trend_pct": -3.4,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 98.9,
+      "historical_load_alerts_total": 3,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00030",
+          "observed_at_ist": "2026-07-18T18:00:00+05:30",
+          "utilisation_pct": 95.51,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00030"
+        },
+        {
+          "alert_id": "ALT-00018",
+          "observed_at_ist": "2026-06-30T19:00:00+05:30",
+          "utilisation_pct": 98.44,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00018"
+        },
+        {
+          "alert_id": "ALT-00005",
+          "observed_at_ist": "2026-06-25T20:00:00+05:30",
+          "utilisation_pct": 98.9,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00005"
+        }
+      ],
+      "maintenance_records_total": 1,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0026",
+          "date": "2026-09-29T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0026"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F07-T03",
+      "asset_id": "KUR-F07-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 249.25,
+        "predicted_utilisation_pct": 62.31,
+        "ensemble_std_kva": 4.89,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F07-T03-2026-12-22",
+        "EV-TRF-KUR-F07-T03",
+        "EV-LA-ALT-00070",
+        "EV-LA-ALT-00055",
+        "EV-LA-ALT-00008",
+        "EV-MAIN-0046",
+        "EV-INS-013"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F07-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 249.25 kVA against rated capacity 400 kVA (62.31% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -5.68% vs prior 7 days. 3 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-09-22 at 97.21%). 1 maintenance record(s) found (0 delayed); latest: Inspection (Completed). 1 field inspection record(s) found; latest: Mock restoration confirmed (Simulated matching restoration report).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F07",
+      "asset_condition": "Fair",
+      "installation_year": 2018,
+      "recent_7d_trend_pct": -5.68,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 97.21,
+      "historical_load_alerts_total": 3,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00070",
+          "observed_at_ist": "2026-09-22T19:00:00+05:30",
+          "utilisation_pct": 97.21,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00070"
+        },
+        {
+          "alert_id": "ALT-00055",
+          "observed_at_ist": "2026-09-10T18:00:00+05:30",
+          "utilisation_pct": 95.55,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00055"
+        },
+        {
+          "alert_id": "ALT-00008",
+          "observed_at_ist": "2026-06-25T19:00:00+05:30",
+          "utilisation_pct": 95.17,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00008"
+        }
+      ],
+      "maintenance_records_total": 1,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0046",
+          "date": "2026-11-22T00:00:00",
+          "type": "Inspection",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0046"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-013",
+          "recorded_at_ist": "2026-11-09T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-013"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F08-T01",
+      "asset_id": "KUR-F08-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 194.36,
+        "predicted_utilisation_pct": 61.7,
+        "ensemble_std_kva": 2.73,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F08-T01-2026-12-22",
+        "EV-TRF-KUR-F08-T01",
+        "EV-LA-ALT-00046",
+        "EV-LA-ALT-00016",
+        "EV-MAIN-0056",
+        "EV-MAIN-0009",
+        "EV-MAIN-0024"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F08-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 194.36 kVA against rated capacity 315 kVA (61.70% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -2.50% vs prior 7 days. 2 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-09-03 at 95.30%). 3 maintenance record(s) found (1 delayed); latest: Preventive maintenance (Delayed). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F08",
+      "asset_condition": "Needs inspection",
+      "installation_year": 2016,
+      "recent_7d_trend_pct": -2.5,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 95.6,
+      "historical_load_alerts_total": 2,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00046",
+          "observed_at_ist": "2026-09-03T19:00:00+05:30",
+          "utilisation_pct": 95.3,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00046"
+        },
+        {
+          "alert_id": "ALT-00016",
+          "observed_at_ist": "2026-06-28T19:00:00+05:30",
+          "utilisation_pct": 95.6,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00016"
+        }
+      ],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0056",
+          "date": "2026-11-08T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0056"
+        },
+        {
+          "maintenance_id": "MAIN-0009",
+          "date": "2026-10-28T00:00:00",
+          "type": "Repair",
+          "status": "Planned",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0009"
+        },
+        {
+          "maintenance_id": "MAIN-0024",
+          "date": "2026-09-02T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0024"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F05-T02",
+      "asset_id": "KUR-F05-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 190.24,
+        "predicted_utilisation_pct": 60.39,
+        "ensemble_std_kva": 3.99,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F05-T02-2026-12-22",
+        "EV-TRF-KUR-F05-T02",
+        "EV-LA-ALT-00044",
+        "EV-LA-ALT-00011",
+        "EV-MAIN-0065",
+        "EV-MAIN-0020",
+        "EV-INS-010",
+        "EV-INS-009"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F05-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 190.24 kVA against rated capacity 315 kVA (60.39% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -5.61% vs prior 7 days. 2 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-09-03 at 97.68%). 2 maintenance record(s) found (0 delayed); latest: Inspection (Planned). 2 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F05",
+      "asset_condition": "Good",
+      "installation_year": 2021,
+      "recent_7d_trend_pct": -5.61,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 97.68,
+      "historical_load_alerts_total": 2,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00044",
+          "observed_at_ist": "2026-09-03T19:00:00+05:30",
+          "utilisation_pct": 97.68,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00044"
+        },
+        {
+          "alert_id": "ALT-00011",
+          "observed_at_ist": "2026-06-27T19:00:00+05:30",
+          "utilisation_pct": 96.92,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00011"
+        }
+      ],
+      "maintenance_records_total": 2,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0065",
+          "date": "2026-12-27T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0065"
+        },
+        {
+          "maintenance_id": "MAIN-0020",
+          "date": "2026-11-18T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0020"
+        }
+      ],
+      "inspection_records_total": 2,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-010",
+          "recorded_at_ist": "2026-12-19T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-010"
+        },
+        {
+          "inspection_id": "INS-009",
+          "recorded_at_ist": "2026-11-26T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-009"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F03-T03",
+      "asset_id": "KUR-F03-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 240.08,
+        "predicted_utilisation_pct": 60.02,
+        "ensemble_std_kva": 3.7,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F03-T03-2026-12-22",
+        "EV-TRF-KUR-F03-T03",
+        "EV-MAIN-0063",
+        "EV-MAIN-0032",
+        "EV-MAIN-0041",
+        "EV-INS-006",
+        "EV-INS-005"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F03-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 240.08 kVA against rated capacity 400 kVA (60.02% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (+0.36% vs prior 7 days). No historical overload alerts exist for this transformer in Load_Alerts.csv. 4 maintenance record(s) found (1 delayed); latest: Inspection (Planned). 2 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F03",
+      "asset_condition": "Good",
+      "installation_year": 2014,
+      "recent_7d_trend_pct": 0.36,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 91.93,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 4,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0063",
+          "date": "2026-12-25T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0063"
+        },
+        {
+          "maintenance_id": "MAIN-0032",
+          "date": "2026-10-25T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0032"
+        },
+        {
+          "maintenance_id": "MAIN-0041",
+          "date": "2026-09-20T00:00:00",
+          "type": "Repair",
+          "status": "Completed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0041"
+        },
+        {
+          "maintenance_id": "MAIN-0021",
+          "date": "2026-09-13T00:00:00",
+          "type": "Repair",
+          "status": "Delayed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0021"
+        }
+      ],
+      "inspection_records_total": 2,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-006",
+          "recorded_at_ist": "2026-12-21T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-006"
+        },
+        {
+          "inspection_id": "INS-005",
+          "recorded_at_ist": "2026-10-10T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-005"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F01-T01",
+      "asset_id": "KUR-F01-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 147.39,
+        "predicted_utilisation_pct": 58.96,
+        "ensemble_std_kva": 2.37,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F01-T01-2026-12-22",
+        "EV-TRF-KUR-F01-T01",
+        "EV-LA-ALT-00002",
+        "EV-MAIN-0061",
+        "EV-MAIN-0018",
+        "EV-MAIN-0059",
+        "EV-INS-002"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F01-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 147.39 kVA against rated capacity 250 kVA (58.96% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand rose +4.22% vs prior 7 days. 1 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-06-25 at 95.87%). 4 maintenance record(s) found (1 delayed); latest: Inspection (Planned). 1 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F01",
+      "asset_condition": "Good",
+      "installation_year": 2013,
+      "recent_7d_trend_pct": 4.22,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 95.87,
+      "historical_load_alerts_total": 1,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00002",
+          "observed_at_ist": "2026-06-25T19:00:00+05:30",
+          "utilisation_pct": 95.87,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00002"
+        }
+      ],
+      "maintenance_records_total": 4,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0061",
+          "date": "2026-12-23T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0061"
+        },
+        {
+          "maintenance_id": "MAIN-0018",
+          "date": "2026-10-07T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0018"
+        },
+        {
+          "maintenance_id": "MAIN-0059",
+          "date": "2026-09-23T00:00:00",
+          "type": "Inspection",
+          "status": "Completed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0059"
+        },
+        {
+          "maintenance_id": "MAIN-0008",
+          "date": "2026-09-15T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0008"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-002",
+          "recorded_at_ist": "2026-12-22T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-002"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F05-T01",
+      "asset_id": "KUR-F05-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 146.61,
+        "predicted_utilisation_pct": 58.64,
+        "ensemble_std_kva": 2.55,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F05-T01-2026-12-22",
+        "EV-TRF-KUR-F05-T01",
+        "EV-LA-ALT-00006",
+        "EV-MAIN-0055"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F05-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 146.61 kVA against rated capacity 250 kVA (58.64% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -9.69% vs prior 7 days. 1 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-06-25 at 95.02%). 1 maintenance record(s) found (1 delayed); latest: Preventive maintenance (Delayed). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F05",
+      "asset_condition": "Good",
+      "installation_year": 2020,
+      "recent_7d_trend_pct": -9.69,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 95.02,
+      "historical_load_alerts_total": 1,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00006",
+          "observed_at_ist": "2026-06-25T19:00:00+05:30",
+          "utilisation_pct": 95.02,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00006"
+        }
+      ],
+      "maintenance_records_total": 1,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0055",
+          "date": "2026-09-16T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0055"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F07-T02",
+      "asset_id": "KUR-F07-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 184.69,
+        "predicted_utilisation_pct": 58.63,
+        "ensemble_std_kva": 4.08,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F07-T02-2026-12-22",
+        "EV-TRF-KUR-F07-T02",
+        "EV-MAIN-0028"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F07-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 184.69 kVA against rated capacity 315 kVA (58.63% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (-1.47% vs prior 7 days). No historical overload alerts exist for this transformer in Load_Alerts.csv. 1 maintenance record(s) found (1 delayed); latest: Inspection (Delayed). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F07",
+      "asset_condition": "Needs inspection",
+      "installation_year": 2017,
+      "recent_7d_trend_pct": -1.47,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 91.15,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 1,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0028",
+          "date": "2026-11-21T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0028"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F06-T03",
+      "asset_id": "KUR-F06-T03",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 144.75,
+        "predicted_utilisation_pct": 57.9,
+        "ensemble_std_kva": 2.54,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F06-T03-2026-12-22",
+        "EV-TRF-KUR-F06-T03",
+        "EV-MAIN-0066",
+        "EV-MAIN-0037",
+        "EV-INS-012",
+        "EV-INS-011"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F06-T03|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 144.75 kVA against rated capacity 250 kVA (57.90% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (+0.07% vs prior 7 days). No historical overload alerts exist for this transformer in Load_Alerts.csv. 2 maintenance record(s) found (1 delayed); latest: Inspection (Planned). 2 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F06",
+      "asset_condition": "Needs inspection",
+      "installation_year": 2013,
+      "recent_7d_trend_pct": 0.07,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 93.08,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 2,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0066",
+          "date": "2026-12-28T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0066"
+        },
+        {
+          "maintenance_id": "MAIN-0037",
+          "date": "2026-10-26T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Delayed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0037"
+        }
+      ],
+      "inspection_records_total": 2,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-012",
+          "recorded_at_ist": "2026-12-22T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-012"
+        },
+        {
+          "inspection_id": "INS-011",
+          "recorded_at_ist": "2026-11-11T15:00:00+05:30",
+          "inspection_status": "Mock restoration confirmed",
+          "finding": "Simulated matching restoration report",
+          "supervisor_approval_status": "Mock supervisor approved",
+          "evidence_id": "EV-INS-011"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F01-T02",
+      "asset_id": "KUR-F01-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 179.78,
+        "predicted_utilisation_pct": 57.07,
+        "ensemble_std_kva": 3.18,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F01-T02-2026-12-22",
+        "EV-TRF-KUR-F01-T02",
+        "EV-LA-ALT-00052",
+        "EV-LA-ALT-00014",
+        "EV-MAIN-0014",
+        "EV-MAIN-0027"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F01-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 179.78 kVA against rated capacity 315 kVA (57.07% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -7.25% vs prior 7 days. 2 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-09-07 at 97.27%). 2 maintenance record(s) found (0 delayed); latest: Repair (Planned). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F01",
+      "asset_condition": "Good",
+      "installation_year": 2021,
+      "recent_7d_trend_pct": -7.25,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 100.35,
+      "historical_load_alerts_total": 2,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00052",
+          "observed_at_ist": "2026-09-07T19:00:00+05:30",
+          "utilisation_pct": 97.27,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00052"
+        },
+        {
+          "alert_id": "ALT-00014",
+          "observed_at_ist": "2026-06-28T19:00:00+05:30",
+          "utilisation_pct": 100.35,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00014"
+        }
+      ],
+      "maintenance_records_total": 2,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0014",
+          "date": "2026-11-22T00:00:00",
+          "type": "Repair",
+          "status": "Planned",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0014"
+        },
+        {
+          "maintenance_id": "MAIN-0027",
+          "date": "2026-09-04T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0027"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F02-T01",
+      "asset_id": "KUR-F02-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 179.41,
+        "predicted_utilisation_pct": 56.96,
+        "ensemble_std_kva": 3.24,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F02-T01-2026-12-22",
+        "EV-TRF-KUR-F02-T01",
+        "EV-LA-ALT-00085",
+        "EV-LA-ALT-00043",
+        "EV-MAIN-0030",
+        "EV-MAIN-0025"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F02-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 179.41 kVA against rated capacity 315 kVA (56.96% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -7.37% vs prior 7 days. 2 historical simulated HIGH load alert(s) exist in Load_Alerts.csv (most recent: 2026-11-16 at 96.55%). 2 maintenance record(s) found (1 delayed); latest: Preventive maintenance (Completed). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F02",
+      "asset_condition": "Fair",
+      "installation_year": 2017,
+      "recent_7d_trend_pct": -7.37,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 97.27,
+      "historical_load_alerts_total": 2,
+      "historical_load_alerts_sample": [
+        {
+          "alert_id": "ALT-00085",
+          "observed_at_ist": "2026-11-16T19:00:00+05:30",
+          "utilisation_pct": 96.55,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00085"
+        },
+        {
+          "alert_id": "ALT-00043",
+          "observed_at_ist": "2026-09-03T19:00:00+05:30",
+          "utilisation_pct": 97.27,
+          "risk_label": "HIGH",
+          "verification_status": "SIMULATED",
+          "evidence_id": "EV-LA-ALT-00043"
+        }
+      ],
+      "maintenance_records_total": 2,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0030",
+          "date": "2026-11-29T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0030"
+        },
+        {
+          "maintenance_id": "MAIN-0025",
+          "date": "2026-11-07T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0025"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F03-T02",
+      "asset_id": "KUR-F03-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 175.76,
+        "predicted_utilisation_pct": 55.8,
+        "ensemble_std_kva": 2.64,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F03-T02-2026-12-22",
+        "EV-TRF-KUR-F03-T02"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F03-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 175.76 kVA against rated capacity 315 kVA (55.80% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (-0.62% vs prior 7 days). No historical overload alerts exist for this transformer in Load_Alerts.csv. No maintenance records found in Maintenance.csv for this transformer. No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F03",
+      "asset_condition": "Needs inspection",
+      "installation_year": 2020,
+      "recent_7d_trend_pct": -0.62,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 91.79,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 0,
+      "maintenance_records": [],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F06-T02",
+      "asset_id": "KUR-F06-T02",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 400.0,
+        "predicted_peak_kva": 222.92,
+        "predicted_utilisation_pct": 55.73,
+        "ensemble_std_kva": 4.72,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F06-T02-2026-12-22",
+        "EV-TRF-KUR-F06-T02",
+        "EV-MAIN-0019",
+        "EV-MAIN-0042",
+        "EV-MAIN-0023"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F06-T02|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 222.92 kVA against rated capacity 400 kVA (55.73% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (-0.76% vs prior 7 days). No historical overload alerts exist for this transformer in Load_Alerts.csv. 3 maintenance record(s) found (0 delayed); latest: Inspection (Planned). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F06",
+      "asset_condition": "Needs inspection",
+      "installation_year": 2018,
+      "recent_7d_trend_pct": -0.76,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 90.43,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0019",
+          "date": "2026-11-27T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0019"
+        },
+        {
+          "maintenance_id": "MAIN-0042",
+          "date": "2026-11-02T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Completed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0042"
+        },
+        {
+          "maintenance_id": "MAIN-0023",
+          "date": "2026-10-14T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Completed",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0023"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F04-T01",
+      "asset_id": "KUR-F04-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 174.5,
+        "predicted_utilisation_pct": 55.4,
+        "ensemble_std_kva": 2.72,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F04-T01-2026-12-22",
+        "EV-TRF-KUR-F04-T01",
+        "EV-MAIN-0064",
+        "EV-MAIN-0049",
+        "EV-MAIN-0002",
+        "EV-INS-008"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F04-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 174.50 kVA against rated capacity 315 kVA (55.40% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand is stable (-0.86% vs prior 7 days). No historical overload alerts exist for this transformer in Load_Alerts.csv. 3 maintenance record(s) found (1 delayed); latest: Inspection (Planned). 1 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F04",
+      "asset_condition": "Needs inspection",
+      "installation_year": 2013,
+      "recent_7d_trend_pct": -0.86,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 92.37,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0064",
+          "date": "2026-12-26T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0064"
+        },
+        {
+          "maintenance_id": "MAIN-0049",
+          "date": "2026-11-29T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Planned",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0049"
+        },
+        {
+          "maintenance_id": "MAIN-0002",
+          "date": "2026-09-22T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0002"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-008",
+          "recorded_at_ist": "2026-12-20T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-008"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F07-T01",
+      "asset_id": "KUR-F07-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 125.5,
+        "predicted_utilisation_pct": 50.2,
+        "ensemble_std_kva": 3.2,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F07-T01-2026-12-22",
+        "EV-TRF-KUR-F07-T01",
+        "EV-MAIN-0067",
+        "EV-MAIN-0001",
+        "EV-MAIN-0004",
+        "EV-INS-014"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F07-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 125.50 kVA against rated capacity 250 kVA (50.20% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -13.56% vs prior 7 days. No historical overload alerts exist for this transformer in Load_Alerts.csv. 3 maintenance record(s) found (1 delayed); latest: Inspection (Planned). 1 field inspection record(s) found; latest: Inspection requested / unverified (No physical inspection completed).",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F07",
+      "asset_condition": "Good",
+      "installation_year": 2022,
+      "recent_7d_trend_pct": -13.56,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 88.44,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 3,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0067",
+          "date": "2026-12-29T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "No completed inspection; awaiting approval",
+          "evidence_id": "EV-MAIN-0067"
+        },
+        {
+          "maintenance_id": "MAIN-0001",
+          "date": "2026-10-13T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Completed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0001"
+        },
+        {
+          "maintenance_id": "MAIN-0004",
+          "date": "2026-09-22T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0004"
+        }
+      ],
+      "inspection_records_total": 1,
+      "inspection_records": [
+        {
+          "inspection_id": "INS-014",
+          "recorded_at_ist": "2026-12-22T15:00:00+05:30",
+          "inspection_status": "Inspection requested / unverified",
+          "finding": "No physical inspection completed",
+          "supervisor_approval_status": "Pending",
+          "evidence_id": "EV-INS-014"
+        }
+      ]
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F06-T01",
+      "asset_id": "KUR-F06-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 315.0,
+        "predicted_peak_kva": 156.23,
+        "predicted_utilisation_pct": 49.6,
+        "ensemble_std_kva": 3.0,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F06-T01-2026-12-22",
+        "EV-TRF-KUR-F06-T01",
+        "EV-MAIN-0058",
+        "EV-MAIN-0053",
+        "EV-MAIN-0016"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F06-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 156.23 kVA against rated capacity 315 kVA (49.60% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -7.40% vs prior 7 days. No historical overload alerts exist for this transformer in Load_Alerts.csv. 8 maintenance record(s) found (3 delayed); latest: Inspection (Planned). No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F06",
+      "asset_condition": "Fair",
+      "installation_year": 2021,
+      "recent_7d_trend_pct": -7.4,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 86.81,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 8,
+      "maintenance_records": [
+        {
+          "maintenance_id": "MAIN-0058",
+          "date": "2026-11-19T00:00:00",
+          "type": "Inspection",
+          "status": "Planned",
+          "findings": "Heating signs - follow-up required",
+          "evidence_id": "EV-MAIN-0058"
+        },
+        {
+          "maintenance_id": "MAIN-0053",
+          "date": "2026-11-08T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Planned",
+          "findings": "No issue observed",
+          "evidence_id": "EV-MAIN-0053"
+        },
+        {
+          "maintenance_id": "MAIN-0016",
+          "date": "2026-11-08T00:00:00",
+          "type": "Preventive maintenance",
+          "status": "Completed",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0016"
+        },
+        {
+          "maintenance_id": "MAIN-0012",
+          "date": "2026-10-23T00:00:00",
+          "type": "Oil/condition check",
+          "status": "Planned",
+          "findings": "Condition requires review",
+          "evidence_id": "EV-MAIN-0012"
+        },
+        {
+          "maintenance_id": "MAIN-0052",
+          "date": "2026-10-20T00:00:00",
+          "type": "Inspection",
+          "status": "Delayed",
+          "findings": "Connection checked",
+          "evidence_id": "EV-MAIN-0052"
+        }
+      ],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    },
+    {
+      "alert_id": "OVL-20261223-KUR-F03-T01",
+      "asset_id": "KUR-F03-T01",
+      "prediction_timestamp": "2026-12-23T00:00:00+05:30",
+      "prediction_result": {
+        "rated_capacity_kva": 250.0,
+        "predicted_peak_kva": 123.46,
+        "predicted_utilisation_pct": 49.38,
+        "ensemble_std_kva": 2.55,
+        "measurement_unit": "kVA",
+        "calculated_risk_vs_verified_event": "CALCULATED MODEL RISK \u2014 NOT a verified historical or live overload event"
+      },
+      "risk_level": "LOW",
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-DT-KUR-F03-T01-2026-12-22",
+        "EV-TRF-KUR-F03-T01"
+      ],
+      "original_source_table": "DT_Telemetry_Daily.csv; Transformers.csv; Load_Alerts.csv; Maintenance.csv; Field_Inspection_Records.csv",
+      "original_source_record_id": "KUR-F03-T01|2026-12-22",
+      "evidence_date": "2026-12-22",
+      "verification_status": "MODEL INFERENCE",
+      "explanation": "Predicted peak loading is 123.46 kVA against rated capacity 250 kVA (49.38% utilisation; unit verified kVA/kVA). Forecast utilisation is below the simulated 70% LOW threshold (POL01). Recent 7-day average peak demand declined -7.38% vs prior 7 days. No historical overload alerts exist for this transformer in Load_Alerts.csv. No maintenance records found in Maintenance.csv for this transformer. No field inspection records found in Field_Inspection_Records.csv for this transformer.",
+      "recommended_investigation": "Continue routine telemetry monitoring. No immediate overload action indicated by the simulated forecast.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Derived from synthetic DT telemetry and Model 2 forecasts (assumed PF=0.92). Prototype POL01 thresholds are not utility-approved operating limits. Load_Alerts.csv coverage ends 2026-11-20; recent days are checked via DT_Telemetry_Daily.csv.",
+      "feeder_id": "KUR-F03",
+      "asset_condition": "Good",
+      "installation_year": 2013,
+      "recent_7d_trend_pct": -7.38,
+      "dt_days_ge_90_last_30d": 0,
+      "dt_historical_max_utilisation_pct": 83.16,
+      "historical_load_alerts_total": 0,
+      "historical_load_alerts_sample": [],
+      "maintenance_records_total": 0,
+      "maintenance_records": [],
+      "inspection_records_total": 0,
+      "inspection_records": []
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+complaint_id,complaint_date,customer_id,meter_no,area,transformer_no,feeder_no,complaint_category,language,complaint_text,landmark,severity_reported,status,linked_event_id,data_status
+CMP-00001,2026-10-08,CUST-0097,KUR-MTR-000097,N R Peta,KUR-F02-T03,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00002,2026-10-01,CUST-0254,KUR-MTR-000254,Kallur,KUR-F06-T01,KUR-F06,Line damage,English,A wire is hanging near the road. Please check.,Temple,High,Open,,SYNTHETIC
+CMP-00003,2026-10-11,CUST-0271,KUR-MTR-000271,Budhwarpet,KUR-F06-T01,KUR-F06,No electricity,Telugu,Maa street lo current ledhu.,Market,Medium,Resolved,,SYNTHETIC
+CMP-00004,2026-09-10,CUST-0350,KUR-MTR-000350,N R Peta,KUR-F08-T03,KUR-F08,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Open,EVT-0028,SYNTHETIC
+CMP-00005,2026-11-04,CUST-0021,KUR-MTR-000021,Nannur,KUR-F01-T02,KUR-F01,No electricity,Telugu,Maa street lo current ledhu.,Bus stop,High,Resolved,,SYNTHETIC
+CMP-00006,2026-11-08,CUST-0206,KUR-MTR-000206,Ashok Nagar,KUR-F05-T03,KUR-F05,No electricity,Romanised Telugu,Maa street lo current ledhu.,School,High,Assigned,EVT-0040,SYNTHETIC
+CMP-00007,2026-09-20,CUST-0041,KUR-MTR-000041,Kallur,KUR-F01-T02,KUR-F01,Transformer concern,English,There is a burning smell near the transformer.,School,Medium,Resolved,,SYNTHETIC
+CMP-00008,2026-11-27,CUST-0301,KUR-MTR-000301,Nannur,KUR-F07-T02,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00009,2026-10-01,CUST-0358,KUR-MTR-000358,Ulindakonda,KUR-F08-T03,KUR-F08,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Open,,SYNTHETIC
+CMP-00010,2026-11-18,CUST-0223,KUR-MTR-000223,Old Town,KUR-F05-T03,KUR-F05,No electricity,Telugu,Maa street lo current ledhu.,School,Low,Under investigation,,SYNTHETIC
+CMP-00011,2026-09-16,CUST-0337,KUR-MTR-000337,Dinnedevarapadu,KUR-F08-T02,KUR-F08,Meter/billing,English,My electricity bill is unusually high.,Main road,High,Assigned,,SYNTHETIC
+CMP-00012,2026-11-03,CUST-0360,KUR-MTR-000360,Panchalingala,KUR-F07-T01,KUR-F07,No electricity,English,There is no power in our street.,Bus stop,High,Under investigation,EVT-0017,SYNTHETIC
+CMP-00013,2026-09-16,CUST-0384,KUR-MTR-000384,Kallur,KUR-F07-T03,KUR-F07,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Main road,Medium,Resolved,,SYNTHETIC
+CMP-00014,2026-10-04,CUST-0140,KUR-MTR-000140,Orvakal,KUR-F03-T02,KUR-F03,Transformer concern,English,There is a burning smell near the transformer.,Near water tank,High,Open,,SYNTHETIC
+CMP-00015,2026-10-17,CUST-0255,KUR-MTR-000255,Ashok Nagar,KUR-F06-T02,KUR-F06,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Medium,Assigned,,SYNTHETIC
+CMP-00016,2026-09-14,CUST-0189,KUR-MTR-000189,Budhwarpet,KUR-F03-T01,KUR-F03,Low voltage,Telugu,Voltage chala takkuvaga undhi.,School,High,Open,EVT-0066,SYNTHETIC
+CMP-00017,2026-10-02,CUST-0002,KUR-MTR-000002,Panchalingala,KUR-F01-T01,KUR-F01,No electricity,English,There is no power in our street.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00018,2026-11-10,CUST-0077,KUR-MTR-000077,Kallur,KUR-F02-T02,KUR-F02,Low voltage,English,The fan is running slowly and lights are dim.,Near water tank,High,Resolved,EVT-0032,SYNTHETIC
+CMP-00019,2026-10-05,CUST-0214,KUR-MTR-000214,Kodumur,KUR-F06-T03,KUR-F06,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00020,2026-09-07,CUST-0062,KUR-MTR-000062,Orvakal,KUR-F01-T03,KUR-F01,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Low,Open,,SYNTHETIC
+CMP-00021,2026-10-07,CUST-0206,KUR-MTR-000206,Ashok Nagar,KUR-F05-T03,KUR-F05,No electricity,Telugu,Maa street lo current ledhu.,Bus stop,Medium,Open,,SYNTHETIC
+CMP-00022,2026-10-08,CUST-0005,KUR-MTR-000005,Gudur,KUR-F01-T02,KUR-F01,Power fluctuation,English,Electricity keeps switching on and off.,School,Medium,Assigned,,SYNTHETIC
+CMP-00023,2026-11-09,CUST-0303,KUR-MTR-000303,Ashok Nagar,KUR-F07-T03,KUR-F07,Line damage,English,A wire is hanging near the road. Please check.,Market,Low,Open,,SYNTHETIC
+CMP-00024,2026-11-09,CUST-0210,KUR-MTR-000210,Bank Colony,KUR-F06-T02,KUR-F06,No electricity,English,There is no power in our street.,Bus stop,High,Open,,SYNTHETIC
+CMP-00025,2026-10-19,CUST-0001,KUR-MTR-000001,Old Town,KUR-F01-T01,KUR-F01,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Near water tank,High,Under investigation,,SYNTHETIC
+CMP-00026,2026-10-01,CUST-0054,KUR-MTR-000054,Panchalingala,KUR-F02-T01,KUR-F02,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Temple,Medium,Open,,SYNTHETIC
+CMP-00027,2026-09-12,CUST-0073,KUR-MTR-000073,Bank Colony,KUR-F02-T01,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00028,2026-09-11,CUST-0359,KUR-MTR-000359,Kallur,KUR-F08-T03,KUR-F08,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,Low,Assigned,,SYNTHETIC
+CMP-00029,2026-11-12,CUST-0202,KUR-MTR-000202,Budhwarpet,KUR-F05-T02,KUR-F05,No electricity,Romanised Telugu,Maa street lo current ledhu.,Main road,Medium,Assigned,EVT-0034,SYNTHETIC
+CMP-00030,2026-11-29,CUST-0162,KUR-MTR-000162,Ashok Nagar,KUR-F03-T01,KUR-F03,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Near water tank,Medium,Under investigation,,SYNTHETIC
+CMP-00031,2026-09-10,CUST-0232,KUR-MTR-000232,Gudur,KUR-F06-T03,KUR-F06,Power fluctuation,English,Electricity keeps switching on and off.,Market,Low,Open,EVT-0022,SYNTHETIC
+CMP-00032,2026-10-23,CUST-0231,KUR-MTR-000231,Budhwarpet,KUR-F06-T03,KUR-F06,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00033,2026-10-10,CUST-0395,KUR-MTR-000395,Nannur,KUR-F08-T03,KUR-F08,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Temple,Medium,Open,EVT-0039,SYNTHETIC
+CMP-00034,2026-09-06,CUST-0361,KUR-MTR-000361,Kallur,KUR-F07-T01,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Market,Medium,Assigned,,SYNTHETIC
+CMP-00035,2026-10-16,CUST-0047,KUR-MTR-000047,Ashok Nagar,KUR-F01-T01,KUR-F01,Meter/billing,English,My electricity bill is unusually high.,Temple,High,Open,,SYNTHETIC
+CMP-00036,2026-09-23,CUST-0347,KUR-MTR-000347,N R Peta,KUR-F07-T02,KUR-F07,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Main road,Medium,Resolved,,SYNTHETIC
+CMP-00037,2026-10-30,CUST-0282,KUR-MTR-000282,Nannur,KUR-F05-T02,KUR-F05,Low voltage,English,The fan is running slowly and lights are dim.,Main road,Low,Open,EVT-0029,SYNTHETIC
+CMP-00038,2026-10-18,CUST-0067,KUR-MTR-000067,Budhwarpet,KUR-F01-T02,KUR-F01,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Near water tank,High,Open,,SYNTHETIC
+CMP-00039,2026-09-03,CUST-0133,KUR-MTR-000133,Ulindakonda,KUR-F04-T03,KUR-F04,Restoration delay,English,Power has not returned after the reported outage.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00040,2026-09-16,CUST-0066,KUR-MTR-000066,Panchalingala,KUR-F01-T02,KUR-F01,No electricity,Telugu,Maa street lo current ledhu.,Main road,Medium,Open,EVT-0074,SYNTHETIC
+CMP-00041,2026-10-21,CUST-0222,KUR-MTR-000222,N R Peta,KUR-F05-T03,KUR-F05,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Temple,Low,Resolved,,SYNTHETIC
+CMP-00042,2026-10-16,CUST-0350,KUR-MTR-000350,N R Peta,KUR-F08-T03,KUR-F08,Line damage,English,A wire is hanging near the road. Please check.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00043,2026-09-05,CUST-0144,KUR-MTR-000144,Budhwarpet,KUR-F03-T01,KUR-F03,Line damage,English,A wire is hanging near the road. Please check.,School,High,Assigned,,SYNTHETIC
+CMP-00044,2026-10-23,CUST-0332,KUR-MTR-000332,Kodumur,KUR-F08-T03,KUR-F08,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,Medium,Open,EVT-0050,SYNTHETIC
+CMP-00045,2026-11-22,CUST-0071,KUR-MTR-000071,Bank Colony,KUR-F02-T03,KUR-F02,Line damage,English,A wire is hanging near the road. Please check.,School,Low,Open,,SYNTHETIC
+CMP-00046,2026-10-16,CUST-0196,KUR-MTR-000196,Kallur,KUR-F04-T03,KUR-F04,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Temple,High,Resolved,,SYNTHETIC
+CMP-00047,2026-10-12,CUST-0177,KUR-MTR-000177,Kallur,KUR-F04-T03,KUR-F04,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,Medium,Assigned,,SYNTHETIC
+CMP-00048,2026-09-29,CUST-0014,KUR-MTR-000014,Bank Colony,KUR-F02-T02,KUR-F02,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Main road,Medium,Open,,SYNTHETIC
+CMP-00049,2026-11-14,CUST-0242,KUR-MTR-000242,Joharapuram,KUR-F05-T03,KUR-F05,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Low,Open,,SYNTHETIC
+CMP-00050,2026-10-05,CUST-0127,KUR-MTR-000127,Yemmiganur Road Area,KUR-F03-T01,KUR-F03,Meter/billing,English,My electricity bill is unusually high.,School,High,Open,,SYNTHETIC
+CMP-00051,2026-10-20,CUST-0392,KUR-MTR-000392,Orvakal,KUR-F08-T02,KUR-F08,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Bus stop,Low,Assigned,EVT-0041,SYNTHETIC
+CMP-00052,2026-11-15,CUST-0378,KUR-MTR-000378,N R Peta,KUR-F08-T01,KUR-F08,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00053,2026-11-12,CUST-0291,KUR-MTR-000291,Venkataramana Colony,KUR-F06-T02,KUR-F06,Transformer concern,English,There is a burning smell near the transformer.,Market,Medium,Under investigation,,SYNTHETIC
+CMP-00054,2026-09-12,CUST-0090,KUR-MTR-000090,Bank Colony,KUR-F02-T01,KUR-F02,Line damage,English,A wire is hanging near the road. Please check.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00055,2026-09-01,CUST-0011,KUR-MTR-000011,N R Peta,KUR-F02-T01,KUR-F02,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00056,2026-09-23,CUST-0067,KUR-MTR-000067,Budhwarpet,KUR-F01-T02,KUR-F01,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Bus stop,Low,Open,EVT-0019,SYNTHETIC
+CMP-00057,2026-10-17,CUST-0397,KUR-MTR-000397,Panchalingala,KUR-F08-T01,KUR-F08,No electricity,Romanised Telugu,Maa street lo current ledhu.,Main road,Medium,Resolved,,SYNTHETIC
+CMP-00058,2026-09-18,CUST-0173,KUR-MTR-000173,Kodumur,KUR-F04-T01,KUR-F04,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Market,High,Resolved,,SYNTHETIC
+CMP-00059,2026-09-23,CUST-0250,KUR-MTR-000250,Ashok Nagar,KUR-F06-T03,KUR-F06,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,High,Under investigation,,SYNTHETIC
+CMP-00060,2026-09-23,CUST-0115,KUR-MTR-000115,Bank Colony,KUR-F04-T03,KUR-F04,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00061,2026-09-01,CUST-0066,KUR-MTR-000066,Panchalingala,KUR-F01-T02,KUR-F01,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00062,2026-09-24,CUST-0395,KUR-MTR-000395,Nannur,KUR-F08-T03,KUR-F08,Transformer concern,English,There is a burning smell near the transformer.,School,Medium,Assigned,,SYNTHETIC
+CMP-00063,2026-11-03,CUST-0328,KUR-MTR-000328,Budhwarpet,KUR-F07-T02,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,Market,Medium,Open,,SYNTHETIC
+CMP-00064,2026-09-22,CUST-0122,KUR-MTR-000122,Kallur,KUR-F03-T02,KUR-F03,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00065,2026-11-28,CUST-0136,KUR-MTR-000136,Budhwarpet,KUR-F04-T01,KUR-F04,Low voltage,English,The fan is running slowly and lights are dim.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00066,2026-10-20,CUST-0369,KUR-MTR-000369,Ulindakonda,KUR-F07-T01,KUR-F07,No electricity,English,There is no power in our street.,Temple,High,Resolved,,SYNTHETIC
+CMP-00067,2026-10-15,CUST-0212,KUR-MTR-000212,Gudur,KUR-F06-T02,KUR-F06,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,School,Medium,Open,,SYNTHETIC
+CMP-00068,2026-11-23,CUST-0246,KUR-MTR-000246,Venkataramana Colony,KUR-F05-T02,KUR-F05,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00069,2026-10-08,CUST-0232,KUR-MTR-000232,Gudur,KUR-F06-T03,KUR-F06,No electricity,English,There is no power in our street.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00070,2026-10-19,CUST-0038,KUR-MTR-000038,Yemmiganur Road Area,KUR-F02-T01,KUR-F02,Power fluctuation,English,Electricity keeps switching on and off.,Market,High,Open,,SYNTHETIC
+CMP-00071,2026-11-18,CUST-0048,KUR-MTR-000048,Kurnool Urban,KUR-F01-T02,KUR-F01,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Temple,High,Open,,SYNTHETIC
+CMP-00072,2026-10-26,CUST-0335,KUR-MTR-000335,Yemmiganur Road Area,KUR-F08-T01,KUR-F08,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,Low,Open,EVT-0025,SYNTHETIC
+CMP-00073,2026-11-09,CUST-0210,KUR-MTR-000210,Bank Colony,KUR-F06-T02,KUR-F06,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00074,2026-09-07,CUST-0153,KUR-MTR-000153,Panchalingala,KUR-F04-T01,KUR-F04,Low voltage,English,The fan is running slowly and lights are dim.,Temple,High,Resolved,EVT-0047,SYNTHETIC
+CMP-00075,2026-10-08,CUST-0002,KUR-MTR-000002,Panchalingala,KUR-F01-T01,KUR-F01,Line damage,English,A wire is hanging near the road. Please check.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00076,2026-09-27,CUST-0103,KUR-MTR-000103,Budhwarpet,KUR-F03-T02,KUR-F03,No electricity,English,There is no power in our street.,Market,High,Under investigation,,SYNTHETIC
+CMP-00077,2026-10-10,CUST-0243,KUR-MTR-000243,Ulindakonda,KUR-F05-T01,KUR-F05,Restoration delay,English,Power has not returned after the reported outage.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00078,2026-11-22,CUST-0339,KUR-MTR-000339,Nannur,KUR-F08-T03,KUR-F08,Power fluctuation,English,Electricity keeps switching on and off.,School,Medium,Assigned,,SYNTHETIC
+CMP-00079,2026-10-28,CUST-0196,KUR-MTR-000196,Kallur,KUR-F04-T03,KUR-F04,Power fluctuation,English,Electricity keeps switching on and off.,Main road,Medium,Resolved,,SYNTHETIC
+CMP-00080,2026-11-12,CUST-0116,KUR-MTR-000116,Yemmiganur Road Area,KUR-F04-T03,KUR-F04,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Main road,Low,Open,,SYNTHETIC
+CMP-00081,2026-11-09,CUST-0044,KUR-MTR-000044,Budhwarpet,KUR-F01-T03,KUR-F01,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Temple,High,Assigned,,SYNTHETIC
+CMP-00082,2026-11-06,CUST-0284,KUR-MTR-000284,Budhwarpet,KUR-F05-T02,KUR-F05,No electricity,Telugu,Maa street lo current ledhu.,Temple,High,Resolved,,SYNTHETIC
+CMP-00083,2026-09-11,CUST-0121,KUR-MTR-000121,Kallur,KUR-F03-T02,KUR-F03,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Temple,High,Open,,SYNTHETIC
+CMP-00084,2026-11-13,CUST-0258,KUR-MTR-000258,Gudur,KUR-F06-T03,KUR-F06,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,High,Assigned,,SYNTHETIC
+CMP-00085,2026-09-23,CUST-0062,KUR-MTR-000062,Orvakal,KUR-F01-T03,KUR-F01,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Market,Low,Assigned,,SYNTHETIC
+CMP-00086,2026-09-11,CUST-0065,KUR-MTR-000065,Kurnool Urban,KUR-F01-T01,KUR-F01,No electricity,Telugu,Maa street lo current ledhu.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00087,2026-10-04,CUST-0322,KUR-MTR-000322,Kodumur,KUR-F07-T03,KUR-F07,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Bus stop,High,Open,EVT-0072,SYNTHETIC
+CMP-00088,2026-10-06,CUST-0204,KUR-MTR-000204,Kurnool Urban,KUR-F05-T03,KUR-F05,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Medium,Open,,SYNTHETIC
+CMP-00089,2026-11-06,CUST-0359,KUR-MTR-000359,Kallur,KUR-F08-T03,KUR-F08,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,Low,Resolved,,SYNTHETIC
+CMP-00090,2026-11-15,CUST-0077,KUR-MTR-000077,Kallur,KUR-F02-T02,KUR-F02,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,School,Low,Open,,SYNTHETIC
+CMP-00091,2026-11-08,CUST-0052,KUR-MTR-000052,Panchalingala,KUR-F02-T03,KUR-F02,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,Medium,Under investigation,,SYNTHETIC
+CMP-00092,2026-11-13,CUST-0197,KUR-MTR-000197,Dinnedevarapadu,KUR-F04-T03,KUR-F04,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Medium,Open,,SYNTHETIC
+CMP-00093,2026-09-19,CUST-0089,KUR-MTR-000089,C Camp,KUR-F01-T03,KUR-F01,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,High,Resolved,EVT-0043,SYNTHETIC
+CMP-00094,2026-10-31,CUST-0354,KUR-MTR-000354,N R Peta,KUR-F08-T02,KUR-F08,Low voltage,English,The fan is running slowly and lights are dim.,Bus stop,Medium,Open,EVT-0039,SYNTHETIC
+CMP-00095,2026-11-29,CUST-0160,KUR-MTR-000160,Ashok Nagar,KUR-F03-T03,KUR-F03,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Near water tank,Low,Assigned,EVT-0057,SYNTHETIC
+CMP-00096,2026-10-05,CUST-0397,KUR-MTR-000397,Panchalingala,KUR-F08-T01,KUR-F08,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Near water tank,Medium,Open,,SYNTHETIC
+CMP-00097,2026-10-23,CUST-0097,KUR-MTR-000097,N R Peta,KUR-F02-T03,KUR-F02,Line damage,English,A wire is hanging near the road. Please check.,Near water tank,Medium,Under investigation,,SYNTHETIC
+CMP-00098,2026-09-09,CUST-0029,KUR-MTR-000029,Dinnedevarapadu,KUR-F01-T01,KUR-F01,Transformer concern,English,There is a burning smell near the transformer.,Bus stop,High,Resolved,,SYNTHETIC
+CMP-00099,2026-11-12,CUST-0070,KUR-MTR-000070,Bank Colony,KUR-F02-T03,KUR-F02,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00100,2026-10-02,CUST-0103,KUR-MTR-000103,Budhwarpet,KUR-F03-T02,KUR-F03,Restoration delay,English,Power has not returned after the reported outage.,Main road,Medium,Open,,SYNTHETIC
+CMP-00101,2026-10-06,CUST-0185,KUR-MTR-000185,C Camp,KUR-F03-T02,KUR-F03,Meter/billing,English,My electricity bill is unusually high.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00102,2026-09-04,CUST-0326,KUR-MTR-000326,Ulindakonda,KUR-F07-T01,KUR-F07,No electricity,Romanised Telugu,Maa street lo current ledhu.,Market,Medium,Resolved,,SYNTHETIC
+CMP-00103,2026-11-15,CUST-0091,KUR-MTR-000091,Bank Colony,KUR-F02-T01,KUR-F02,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,Medium,Under investigation,,SYNTHETIC
+CMP-00104,2026-11-28,CUST-0084,KUR-MTR-000084,Nannur,KUR-F01-T02,KUR-F01,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Main road,Medium,Open,,SYNTHETIC
+CMP-00105,2026-11-13,CUST-0198,KUR-MTR-000198,Kallur,KUR-F04-T01,KUR-F04,No electricity,English,There is no power in our street.,Market,Low,Assigned,,SYNTHETIC
+CMP-00106,2026-11-05,CUST-0138,KUR-MTR-000138,Budhwarpet,KUR-F04-T02,KUR-F04,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Main road,High,Open,,SYNTHETIC
+CMP-00107,2026-09-23,CUST-0243,KUR-MTR-000243,Ulindakonda,KUR-F05-T01,KUR-F05,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,School,Low,Assigned,EVT-0040,SYNTHETIC
+CMP-00108,2026-10-06,CUST-0365,KUR-MTR-000365,Kurnool Urban,KUR-F07-T02,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00109,2026-10-30,CUST-0236,KUR-MTR-000236,Budhwarpet,KUR-F06-T01,KUR-F06,Power fluctuation,English,Electricity keeps switching on and off.,Bus stop,High,Resolved,,SYNTHETIC
+CMP-00110,2026-10-18,CUST-0004,KUR-MTR-000004,Old Town,KUR-F01-T02,KUR-F01,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,High,Under investigation,,SYNTHETIC
+CMP-00111,2026-11-01,CUST-0153,KUR-MTR-000153,Panchalingala,KUR-F04-T01,KUR-F04,Meter/billing,English,My electricity bill is unusually high.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00112,2026-10-04,CUST-0328,KUR-MTR-000328,Budhwarpet,KUR-F07-T02,KUR-F07,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Near water tank,High,Under investigation,EVT-0067,SYNTHETIC
+CMP-00113,2026-11-16,CUST-0392,KUR-MTR-000392,Orvakal,KUR-F08-T02,KUR-F08,Low voltage,English,The fan is running slowly and lights are dim.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00114,2026-11-03,CUST-0370,KUR-MTR-000370,Joharapuram,KUR-F08-T01,KUR-F08,No electricity,Romanised Telugu,Maa street lo current ledhu.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00115,2026-11-13,CUST-0378,KUR-MTR-000378,N R Peta,KUR-F08-T01,KUR-F08,No electricity,Romanised Telugu,Maa street lo current ledhu.,Market,Medium,Assigned,,SYNTHETIC
+CMP-00116,2026-11-25,CUST-0327,KUR-MTR-000327,Nannur,KUR-F07-T02,KUR-F07,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00117,2026-11-11,CUST-0088,KUR-MTR-000088,Orvakal,KUR-F01-T03,KUR-F01,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Market,Medium,Open,,SYNTHETIC
+CMP-00118,2026-10-04,CUST-0242,KUR-MTR-000242,Joharapuram,KUR-F05-T03,KUR-F05,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Near water tank,High,Assigned,,SYNTHETIC
+CMP-00119,2026-09-29,CUST-0172,KUR-MTR-000172,Kodumur,KUR-F04-T01,KUR-F04,Meter/billing,English,My electricity bill is unusually high.,Bus stop,Low,Under investigation,,SYNTHETIC
+CMP-00120,2026-10-18,CUST-0216,KUR-MTR-000216,Panchalingala,KUR-F06-T01,KUR-F06,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00121,2026-10-31,CUST-0238,KUR-MTR-000238,Old Town,KUR-F06-T02,KUR-F06,Restoration delay,English,Power has not returned after the reported outage.,Main road,High,Open,,SYNTHETIC
+CMP-00122,2026-09-16,CUST-0242,KUR-MTR-000242,Joharapuram,KUR-F05-T03,KUR-F05,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Near water tank,Medium,Under investigation,,SYNTHETIC
+CMP-00123,2026-10-14,CUST-0078,KUR-MTR-000078,Nannur,KUR-F02-T03,KUR-F02,Low voltage,English,The fan is running slowly and lights are dim.,Temple,High,Resolved,EVT-0024,SYNTHETIC
+CMP-00124,2026-10-13,CUST-0399,KUR-MTR-000399,Kurnool Urban,KUR-F08-T02,KUR-F08,No electricity,Telugu,Maa street lo current ledhu.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00125,2026-09-27,CUST-0003,KUR-MTR-000003,Budhwarpet,KUR-F01-T02,KUR-F01,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Market,High,Assigned,,SYNTHETIC
+CMP-00126,2026-09-17,CUST-0251,KUR-MTR-000251,Kodumur,KUR-F06-T03,KUR-F06,Restoration delay,English,Power has not returned after the reported outage.,School,Medium,Resolved,,SYNTHETIC
+CMP-00127,2026-10-20,CUST-0207,KUR-MTR-000207,Nannur,KUR-F05-T01,KUR-F05,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00128,2026-10-12,CUST-0375,KUR-MTR-000375,Old Town,KUR-F08-T03,KUR-F08,Power fluctuation,English,Electricity keeps switching on and off.,School,Low,Open,,SYNTHETIC
+CMP-00129,2026-09-29,CUST-0321,KUR-MTR-000321,Orvakal,KUR-F07-T03,KUR-F07,Meter/billing,English,My electricity bill is unusually high.,Near water tank,Medium,Under investigation,,SYNTHETIC
+CMP-00130,2026-11-04,CUST-0067,KUR-MTR-000067,Budhwarpet,KUR-F01-T02,KUR-F01,No electricity,Telugu,Maa street lo current ledhu.,School,Medium,Assigned,EVT-0006,SYNTHETIC
+CMP-00131,2026-11-06,CUST-0153,KUR-MTR-000153,Panchalingala,KUR-F04-T01,KUR-F04,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,High,Under investigation,,SYNTHETIC
+CMP-00132,2026-11-02,CUST-0352,KUR-MTR-000352,Ashok Nagar,KUR-F08-T01,KUR-F08,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00133,2026-09-29,CUST-0207,KUR-MTR-000207,Nannur,KUR-F05-T01,KUR-F05,No electricity,English,There is no power in our street.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00134,2026-09-16,CUST-0302,KUR-MTR-000302,Kurnool Urban,KUR-F07-T02,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,Bus stop,High,Open,,SYNTHETIC
+CMP-00135,2026-11-08,CUST-0193,KUR-MTR-000193,Old Town,KUR-F04-T02,KUR-F04,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Low,Open,,SYNTHETIC
+CMP-00136,2026-09-03,CUST-0339,KUR-MTR-000339,Nannur,KUR-F08-T03,KUR-F08,No electricity,Romanised Telugu,Maa street lo current ledhu.,Main road,High,Open,,SYNTHETIC
+CMP-00137,2026-10-03,CUST-0195,KUR-MTR-000195,Panchalingala,KUR-F04-T03,KUR-F04,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,High,Assigned,EVT-0002,SYNTHETIC
+CMP-00138,2026-09-13,CUST-0155,KUR-MTR-000155,Panchalingala,KUR-F04-T01,KUR-F04,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Near water tank,High,Under investigation,,SYNTHETIC
+CMP-00139,2026-09-18,CUST-0319,KUR-MTR-000319,Panchalingala,KUR-F08-T02,KUR-F08,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,Low,Open,,SYNTHETIC
+CMP-00140,2026-11-03,CUST-0145,KUR-MTR-000145,C Camp,KUR-F03-T01,KUR-F03,No electricity,English,There is no power in our street.,Market,High,Assigned,,SYNTHETIC
+CMP-00141,2026-10-23,CUST-0268,KUR-MTR-000268,Ashok Nagar,KUR-F05-T03,KUR-F05,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Bus stop,Low,Open,,SYNTHETIC
+CMP-00142,2026-10-13,CUST-0107,KUR-MTR-000107,Nannur,KUR-F03-T03,KUR-F03,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Market,Low,Open,,SYNTHETIC
+CMP-00143,2026-11-13,CUST-0344,KUR-MTR-000344,Kodumur,KUR-F07-T01,KUR-F07,No electricity,English,There is no power in our street.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00144,2026-09-13,CUST-0400,KUR-MTR-000400,Yemmiganur Road Area,KUR-F07-T02,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00145,2026-10-30,CUST-0234,KUR-MTR-000234,Orvakal,KUR-F06-T01,KUR-F06,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00146,2026-10-11,CUST-0149,KUR-MTR-000149,Ashok Nagar,KUR-F03-T02,KUR-F03,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Temple,High,Open,EVT-0006,SYNTHETIC
+CMP-00147,2026-11-24,CUST-0005,KUR-MTR-000005,Gudur,KUR-F01-T02,KUR-F01,Restoration delay,English,Power has not returned after the reported outage.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00148,2026-10-05,CUST-0184,KUR-MTR-000184,Ulindakonda,KUR-F03-T02,KUR-F03,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00149,2026-10-22,CUST-0176,KUR-MTR-000176,Yemmiganur Road Area,KUR-F04-T02,KUR-F04,Low voltage,English,The fan is running slowly and lights are dim.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00150,2026-10-24,CUST-0354,KUR-MTR-000354,N R Peta,KUR-F08-T02,KUR-F08,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Near water tank,Low,Open,,SYNTHETIC
+CMP-00151,2026-09-08,CUST-0068,KUR-MTR-000068,Budhwarpet,KUR-F01-T02,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Market,Low,Resolved,,SYNTHETIC
+CMP-00152,2026-11-26,CUST-0303,KUR-MTR-000303,Ashok Nagar,KUR-F07-T03,KUR-F07,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Temple,Low,Resolved,,SYNTHETIC
+CMP-00153,2026-09-04,CUST-0399,KUR-MTR-000399,Kurnool Urban,KUR-F08-T02,KUR-F08,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Near water tank,High,Assigned,,SYNTHETIC
+CMP-00154,2026-10-27,CUST-0250,KUR-MTR-000250,Ashok Nagar,KUR-F06-T03,KUR-F06,No electricity,Telugu,Maa street lo current ledhu.,Main road,Low,Under investigation,,SYNTHETIC
+CMP-00155,2026-11-07,CUST-0007,KUR-MTR-000007,Old Town,KUR-F01-T03,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,High,Assigned,,SYNTHETIC
+CMP-00156,2026-11-06,CUST-0343,KUR-MTR-000343,Yemmiganur Road Area,KUR-F07-T01,KUR-F07,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,High,Open,,SYNTHETIC
+CMP-00157,2026-10-02,CUST-0222,KUR-MTR-000222,N R Peta,KUR-F05-T03,KUR-F05,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00158,2026-11-18,CUST-0077,KUR-MTR-000077,Kallur,KUR-F02-T02,KUR-F02,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00159,2026-11-03,CUST-0259,KUR-MTR-000259,Old Town,KUR-F06-T03,KUR-F06,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Market,Low,Resolved,,SYNTHETIC
+CMP-00160,2026-10-06,CUST-0165,KUR-MTR-000165,Joharapuram,KUR-F03-T02,KUR-F03,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Assigned,,SYNTHETIC
+CMP-00161,2026-09-11,CUST-0194,KUR-MTR-000194,Gudur,KUR-F04-T02,KUR-F04,Line damage,English,A wire is hanging near the road. Please check.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00162,2026-10-28,CUST-0046,KUR-MTR-000046,Kallur,KUR-F01-T01,KUR-F01,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,Low,Resolved,,SYNTHETIC
+CMP-00163,2026-09-14,CUST-0382,KUR-MTR-000382,Kodumur,KUR-F07-T02,KUR-F07,Meter/billing,English,My electricity bill is unusually high.,Temple,Medium,Open,,SYNTHETIC
+CMP-00164,2026-09-12,CUST-0286,KUR-MTR-000286,Panchalingala,KUR-F05-T03,KUR-F05,Transformer concern,English,There is a burning smell near the transformer.,School,High,Under investigation,,SYNTHETIC
+CMP-00165,2026-11-23,CUST-0261,KUR-MTR-000261,C Camp,KUR-F05-T01,KUR-F05,Transformer concern,English,There is a burning smell near the transformer.,Near water tank,Medium,Under investigation,,SYNTHETIC
+CMP-00166,2026-09-29,CUST-0187,KUR-MTR-000187,Joharapuram,KUR-F03-T03,KUR-F03,Restoration delay,English,Power has not returned after the reported outage.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00167,2026-10-28,CUST-0367,KUR-MTR-000367,Budhwarpet,KUR-F07-T03,KUR-F07,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00168,2026-11-21,CUST-0002,KUR-MTR-000002,Panchalingala,KUR-F01-T01,KUR-F01,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00169,2026-09-18,CUST-0024,KUR-MTR-000024,Joharapuram,KUR-F01-T03,KUR-F01,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Near water tank,High,Resolved,EVT-0079,SYNTHETIC
+CMP-00170,2026-10-21,CUST-0101,KUR-MTR-000101,Ashok Nagar,KUR-F03-T01,KUR-F03,Low voltage,English,The fan is running slowly and lights are dim.,Market,Medium,Assigned,,SYNTHETIC
+CMP-00171,2026-09-06,CUST-0056,KUR-MTR-000056,Panchalingala,KUR-F02-T01,KUR-F02,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Near water tank,High,Open,,SYNTHETIC
+CMP-00172,2026-11-24,CUST-0396,KUR-MTR-000396,Joharapuram,KUR-F08-T01,KUR-F08,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,School,High,Assigned,,SYNTHETIC
+CMP-00173,2026-09-07,CUST-0256,KUR-MTR-000256,Orvakal,KUR-F06-T02,KUR-F06,No electricity,Romanised Telugu,Maa street lo current ledhu.,School,Medium,Resolved,,SYNTHETIC
+CMP-00174,2026-11-14,CUST-0400,KUR-MTR-000400,Yemmiganur Road Area,KUR-F07-T02,KUR-F07,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,High,Assigned,EVT-0077,SYNTHETIC
+CMP-00175,2026-10-20,CUST-0311,KUR-MTR-000311,Ashok Nagar,KUR-F08-T02,KUR-F08,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Temple,High,Assigned,EVT-0044,SYNTHETIC
+CMP-00176,2026-09-18,CUST-0151,KUR-MTR-000151,Kurnool Urban,KUR-F04-T03,KUR-F04,Line damage,English,A wire is hanging near the road. Please check.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00177,2026-11-10,CUST-0360,KUR-MTR-000360,Panchalingala,KUR-F07-T01,KUR-F07,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00178,2026-10-08,CUST-0108,KUR-MTR-000108,Bank Colony,KUR-F03-T01,KUR-F03,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00179,2026-11-04,CUST-0364,KUR-MTR-000364,Dinnedevarapadu,KUR-F07-T02,KUR-F07,Meter/billing,English,My electricity bill is unusually high.,School,High,Under investigation,,SYNTHETIC
+CMP-00180,2026-11-11,CUST-0364,KUR-MTR-000364,Dinnedevarapadu,KUR-F07-T02,KUR-F07,No electricity,Telugu,Maa street lo current ledhu.,Temple,High,Resolved,,SYNTHETIC
+CMP-00181,2026-09-02,CUST-0274,KUR-MTR-000274,Kurnool Urban,KUR-F06-T02,KUR-F06,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,Low,Open,,SYNTHETIC
+CMP-00182,2026-09-26,CUST-0028,KUR-MTR-000028,Dinnedevarapadu,KUR-F01-T01,KUR-F01,Meter/billing,English,My electricity bill is unusually high.,Bus stop,Low,Under investigation,,SYNTHETIC
+CMP-00183,2026-09-08,CUST-0350,KUR-MTR-000350,N R Peta,KUR-F08-T03,KUR-F08,Power fluctuation,English,Electricity keeps switching on and off.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00184,2026-09-14,CUST-0017,KUR-MTR-000017,Old Town,KUR-F02-T03,KUR-F02,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,High,Assigned,,SYNTHETIC
+CMP-00185,2026-11-05,CUST-0288,KUR-MTR-000288,Old Town,KUR-F05-T01,KUR-F05,Line damage,English,A wire is hanging near the road. Please check.,Near water tank,Medium,Open,,SYNTHETIC
+CMP-00186,2026-11-27,CUST-0196,KUR-MTR-000196,Kallur,KUR-F04-T03,KUR-F04,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,High,Open,,SYNTHETIC
+CMP-00187,2026-09-26,CUST-0007,KUR-MTR-000007,Old Town,KUR-F01-T03,KUR-F01,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00188,2026-11-22,CUST-0325,KUR-MTR-000325,Panchalingala,KUR-F07-T01,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00189,2026-10-08,CUST-0398,KUR-MTR-000398,Kallur,KUR-F08-T01,KUR-F08,Meter/billing,English,My electricity bill is unusually high.,Temple,Low,Open,,SYNTHETIC
+CMP-00190,2026-11-05,CUST-0096,KUR-MTR-000096,Kurnool Urban,KUR-F02-T03,KUR-F02,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Main road,Medium,Open,,SYNTHETIC
+CMP-00191,2026-09-21,CUST-0285,KUR-MTR-000285,Orvakal,KUR-F05-T03,KUR-F05,Power fluctuation,English,Electricity keeps switching on and off.,School,Medium,Open,EVT-0020,SYNTHETIC
+CMP-00192,2026-11-16,CUST-0021,KUR-MTR-000021,Nannur,KUR-F01-T02,KUR-F01,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00193,2026-09-10,CUST-0294,KUR-MTR-000294,Old Town,KUR-F06-T03,KUR-F06,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00194,2026-11-04,CUST-0095,KUR-MTR-000095,Venkataramana Colony,KUR-F02-T02,KUR-F02,Transformer concern,English,There is a burning smell near the transformer.,Market,Medium,Resolved,,SYNTHETIC
+CMP-00195,2026-09-28,CUST-0048,KUR-MTR-000048,Kurnool Urban,KUR-F01-T02,KUR-F01,Power fluctuation,English,Electricity keeps switching on and off.,Near water tank,Medium,Under investigation,,SYNTHETIC
+CMP-00196,2026-11-07,CUST-0112,KUR-MTR-000112,Kurnool Urban,KUR-F04-T02,KUR-F04,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Temple,High,Open,,SYNTHETIC
+CMP-00197,2026-10-28,CUST-0059,KUR-MTR-000059,N R Peta,KUR-F02-T02,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Market,High,Assigned,,SYNTHETIC
+CMP-00198,2026-10-19,CUST-0021,KUR-MTR-000021,Nannur,KUR-F01-T02,KUR-F01,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00199,2026-09-04,CUST-0277,KUR-MTR-000277,Kurnool Urban,KUR-F06-T03,KUR-F06,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Medium,Resolved,,SYNTHETIC
+CMP-00200,2026-11-23,CUST-0250,KUR-MTR-000250,Ashok Nagar,KUR-F06-T03,KUR-F06,No electricity,Telugu,Maa street lo current ledhu.,Market,Medium,Open,,SYNTHETIC
+CMP-00201,2026-11-08,CUST-0086,KUR-MTR-000086,Dinnedevarapadu,KUR-F01-T02,KUR-F01,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Main road,High,Open,,SYNTHETIC
+CMP-00202,2026-09-28,CUST-0108,KUR-MTR-000108,Bank Colony,KUR-F03-T01,KUR-F03,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,Medium,Open,,SYNTHETIC
+CMP-00203,2026-10-26,CUST-0106,KUR-MTR-000106,N R Peta,KUR-F03-T03,KUR-F03,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00204,2026-10-13,CUST-0013,KUR-MTR-000013,Panchalingala,KUR-F02-T02,KUR-F02,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Open,,SYNTHETIC
+CMP-00205,2026-11-11,CUST-0028,KUR-MTR-000028,Dinnedevarapadu,KUR-F01-T01,KUR-F01,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Assigned,,SYNTHETIC
+CMP-00206,2026-11-20,CUST-0209,KUR-MTR-000209,Orvakal,KUR-F05-T01,KUR-F05,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00207,2026-09-16,CUST-0009,KUR-MTR-000009,Venkataramana Colony,KUR-F01-T01,KUR-F01,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,School,Low,Open,,SYNTHETIC
+CMP-00208,2026-09-06,CUST-0388,KUR-MTR-000388,Ashok Nagar,KUR-F07-T01,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00209,2026-11-27,CUST-0258,KUR-MTR-000258,Gudur,KUR-F06-T03,KUR-F06,No electricity,Telugu,Maa street lo current ledhu.,Bus stop,High,Open,EVT-0057,SYNTHETIC
+CMP-00210,2026-09-04,CUST-0196,KUR-MTR-000196,Kallur,KUR-F04-T03,KUR-F04,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Temple,Low,Assigned,,SYNTHETIC
+CMP-00211,2026-11-09,CUST-0070,KUR-MTR-000070,Bank Colony,KUR-F02-T03,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00212,2026-11-22,CUST-0153,KUR-MTR-000153,Panchalingala,KUR-F04-T01,KUR-F04,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00213,2026-11-13,CUST-0064,KUR-MTR-000064,Kallur,KUR-F01-T01,KUR-F01,No electricity,English,There is no power in our street.,School,Medium,Open,EVT-0045,SYNTHETIC
+CMP-00214,2026-11-05,CUST-0109,KUR-MTR-000109,Nannur,KUR-F03-T01,KUR-F03,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Market,Low,Assigned,,SYNTHETIC
+CMP-00215,2026-09-25,CUST-0114,KUR-MTR-000114,Kurnool Urban,KUR-F04-T03,KUR-F04,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Main road,Low,Open,,SYNTHETIC
+CMP-00216,2026-11-22,CUST-0385,KUR-MTR-000385,Bank Colony,KUR-F07-T03,KUR-F07,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Low,Under investigation,,SYNTHETIC
+CMP-00217,2026-09-13,CUST-0344,KUR-MTR-000344,Kodumur,KUR-F07-T01,KUR-F07,No electricity,Telugu,Maa street lo current ledhu.,Market,High,Resolved,,SYNTHETIC
+CMP-00218,2026-11-23,CUST-0183,KUR-MTR-000183,C Camp,KUR-F03-T02,KUR-F03,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00219,2026-10-28,CUST-0100,KUR-MTR-000100,Joharapuram,KUR-F01-T01,KUR-F01,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00220,2026-10-17,CUST-0079,KUR-MTR-000079,Kodumur,KUR-F02-T03,KUR-F02,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,Medium,Assigned,,SYNTHETIC
+CMP-00221,2026-09-29,CUST-0003,KUR-MTR-000003,Budhwarpet,KUR-F01-T02,KUR-F01,Power fluctuation,English,Electricity keeps switching on and off.,Near water tank,High,Resolved,EVT-0047,SYNTHETIC
+CMP-00222,2026-10-13,CUST-0069,KUR-MTR-000069,Nannur,KUR-F01-T03,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00223,2026-11-02,CUST-0184,KUR-MTR-000184,Ulindakonda,KUR-F03-T02,KUR-F03,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,Low,Assigned,,SYNTHETIC
+CMP-00224,2026-10-06,CUST-0331,KUR-MTR-000331,Nannur,KUR-F08-T03,KUR-F08,Transformer concern,English,There is a burning smell near the transformer.,Market,High,Assigned,,SYNTHETIC
+CMP-00225,2026-09-10,CUST-0135,KUR-MTR-000135,Old Town,KUR-F04-T01,KUR-F04,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,Low,Open,,SYNTHETIC
+CMP-00226,2026-11-14,CUST-0260,KUR-MTR-000260,Gudur,KUR-F05-T03,KUR-F05,Meter/billing,English,My electricity bill is unusually high.,School,Medium,Assigned,,SYNTHETIC
+CMP-00227,2026-11-09,CUST-0019,KUR-MTR-000019,Old Town,KUR-F02-T01,KUR-F02,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00228,2026-11-15,CUST-0188,KUR-MTR-000188,Bank Colony,KUR-F03-T03,KUR-F03,Line damage,English,A wire is hanging near the road. Please check.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00229,2026-09-12,CUST-0238,KUR-MTR-000238,Old Town,KUR-F06-T02,KUR-F06,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,Medium,Open,,SYNTHETIC
+CMP-00230,2026-11-27,CUST-0340,KUR-MTR-000340,Ashok Nagar,KUR-F07-T03,KUR-F07,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,High,Assigned,,SYNTHETIC
+CMP-00231,2026-11-24,CUST-0092,KUR-MTR-000092,C Camp,KUR-F02-T01,KUR-F02,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,High,Resolved,,SYNTHETIC
+CMP-00232,2026-11-02,CUST-0184,KUR-MTR-000184,Ulindakonda,KUR-F03-T02,KUR-F03,No electricity,English,There is no power in our street.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00233,2026-11-06,CUST-0022,KUR-MTR-000022,Nannur,KUR-F01-T02,KUR-F01,Meter/billing,English,My electricity bill is unusually high.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00234,2026-11-23,CUST-0233,KUR-MTR-000233,C Camp,KUR-F06-T03,KUR-F06,No electricity,English,There is no power in our street.,Bus stop,Low,Under investigation,,SYNTHETIC
+CMP-00235,2026-11-12,CUST-0135,KUR-MTR-000135,Old Town,KUR-F04-T01,KUR-F04,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Medium,Resolved,,SYNTHETIC
+CMP-00236,2026-09-10,CUST-0188,KUR-MTR-000188,Bank Colony,KUR-F03-T03,KUR-F03,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Medium,Resolved,,SYNTHETIC
+CMP-00237,2026-10-16,CUST-0115,KUR-MTR-000115,Bank Colony,KUR-F04-T03,KUR-F04,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00238,2026-09-18,CUST-0310,KUR-MTR-000310,Kodumur,KUR-F08-T02,KUR-F08,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,Low,Assigned,EVT-0036,SYNTHETIC
+CMP-00239,2026-09-21,CUST-0109,KUR-MTR-000109,Nannur,KUR-F03-T01,KUR-F03,Low voltage,English,The fan is running slowly and lights are dim.,Bus stop,High,Open,,SYNTHETIC
+CMP-00240,2026-09-15,CUST-0213,KUR-MTR-000213,Budhwarpet,KUR-F06-T03,KUR-F06,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Temple,High,Resolved,,SYNTHETIC
+CMP-00241,2026-09-21,CUST-0246,KUR-MTR-000246,Venkataramana Colony,KUR-F05-T02,KUR-F05,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Near water tank,Medium,Open,EVT-0017,SYNTHETIC
+CMP-00242,2026-09-18,CUST-0294,KUR-MTR-000294,Old Town,KUR-F06-T03,KUR-F06,Transformer concern,English,There is a burning smell near the transformer.,Near water tank,High,Open,,SYNTHETIC
+CMP-00243,2026-09-22,CUST-0294,KUR-MTR-000294,Old Town,KUR-F06-T03,KUR-F06,Low voltage,English,The fan is running slowly and lights are dim.,Bus stop,Low,Resolved,,SYNTHETIC
+CMP-00244,2026-11-24,CUST-0289,KUR-MTR-000289,Old Town,KUR-F05-T01,KUR-F05,Meter/billing,English,My electricity bill is unusually high.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00245,2026-11-01,CUST-0230,KUR-MTR-000230,Orvakal,KUR-F06-T02,KUR-F06,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Low,Resolved,,SYNTHETIC
+CMP-00246,2026-09-24,CUST-0308,KUR-MTR-000308,Dinnedevarapadu,KUR-F07-T01,KUR-F07,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,School,High,Under investigation,EVT-0044,SYNTHETIC
+CMP-00247,2026-09-09,CUST-0233,KUR-MTR-000233,C Camp,KUR-F06-T03,KUR-F06,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Medium,Resolved,,SYNTHETIC
+CMP-00248,2026-09-26,CUST-0068,KUR-MTR-000068,Budhwarpet,KUR-F01-T02,KUR-F01,No electricity,English,There is no power in our street.,School,High,Resolved,,SYNTHETIC
+CMP-00249,2026-10-31,CUST-0311,KUR-MTR-000311,Ashok Nagar,KUR-F08-T02,KUR-F08,No electricity,English,There is no power in our street.,School,High,Open,,SYNTHETIC
+CMP-00250,2026-09-12,CUST-0273,KUR-MTR-000273,Nannur,KUR-F06-T02,KUR-F06,Transformer concern,English,There is a burning smell near the transformer.,Temple,High,Assigned,,SYNTHETIC
+CMP-00251,2026-11-26,CUST-0309,KUR-MTR-000309,Kallur,KUR-F07-T02,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,Near water tank,Medium,Resolved,,SYNTHETIC
+CMP-00252,2026-11-29,CUST-0190,KUR-MTR-000190,Gudur,KUR-F04-T01,KUR-F04,Restoration delay,English,Power has not returned after the reported outage.,School,Medium,Assigned,,SYNTHETIC
+CMP-00253,2026-10-15,CUST-0247,KUR-MTR-000247,Nannur,KUR-F05-T02,KUR-F05,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,High,Open,,SYNTHETIC
+CMP-00254,2026-11-01,CUST-0218,KUR-MTR-000218,Gudur,KUR-F06-T01,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00255,2026-09-25,CUST-0279,KUR-MTR-000279,Orvakal,KUR-F06-T01,KUR-F06,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,High,Open,,SYNTHETIC
+CMP-00256,2026-11-06,CUST-0296,KUR-MTR-000296,Nannur,KUR-F06-T03,KUR-F06,Transformer concern,English,There is a burning smell near the transformer.,Main road,Medium,Assigned,,SYNTHETIC
+CMP-00257,2026-10-23,CUST-0353,KUR-MTR-000353,Yemmiganur Road Area,KUR-F08-T01,KUR-F08,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00258,2026-10-03,CUST-0219,KUR-MTR-000219,Ashok Nagar,KUR-F06-T02,KUR-F06,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,High,Resolved,,SYNTHETIC
+CMP-00259,2026-10-06,CUST-0290,KUR-MTR-000290,N R Peta,KUR-F06-T01,KUR-F06,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00260,2026-10-18,CUST-0286,KUR-MTR-000286,Panchalingala,KUR-F05-T03,KUR-F05,Line damage,English,A wire is hanging near the road. Please check.,School,High,Resolved,,SYNTHETIC
+CMP-00261,2026-10-15,CUST-0130,KUR-MTR-000130,Old Town,KUR-F04-T02,KUR-F04,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00262,2026-09-30,CUST-0338,KUR-MTR-000338,Old Town,KUR-F08-T02,KUR-F08,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,High,Assigned,EVT-0066,SYNTHETIC
+CMP-00263,2026-11-10,CUST-0206,KUR-MTR-000206,Ashok Nagar,KUR-F05-T03,KUR-F05,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,High,Open,,SYNTHETIC
+CMP-00264,2026-09-01,CUST-0083,KUR-MTR-000083,Ulindakonda,KUR-F01-T01,KUR-F01,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00265,2026-09-09,CUST-0308,KUR-MTR-000308,Dinnedevarapadu,KUR-F07-T01,KUR-F07,Line damage,English,A wire is hanging near the road. Please check.,Bus stop,Low,Under investigation,,SYNTHETIC
+CMP-00266,2026-10-20,CUST-0041,KUR-MTR-000041,Kallur,KUR-F01-T02,KUR-F01,Transformer concern,English,There is a burning smell near the transformer.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00267,2026-09-23,CUST-0365,KUR-MTR-000365,Kurnool Urban,KUR-F07-T02,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,Near water tank,Medium,Resolved,,SYNTHETIC
+CMP-00268,2026-11-06,CUST-0006,KUR-MTR-000006,Dinnedevarapadu,KUR-F01-T03,KUR-F01,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Bus stop,Low,Open,,SYNTHETIC
+CMP-00269,2026-09-30,CUST-0262,KUR-MTR-000262,Ashok Nagar,KUR-F05-T01,KUR-F05,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Low,Open,,SYNTHETIC
+CMP-00270,2026-09-01,CUST-0185,KUR-MTR-000185,C Camp,KUR-F03-T02,KUR-F03,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00271,2026-10-22,CUST-0181,KUR-MTR-000181,Nannur,KUR-F03-T01,KUR-F03,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Low,Open,,SYNTHETIC
+CMP-00272,2026-09-12,CUST-0378,KUR-MTR-000378,N R Peta,KUR-F08-T01,KUR-F08,Meter/billing,English,My electricity bill is unusually high.,School,Medium,Under investigation,,SYNTHETIC
+CMP-00273,2026-09-29,CUST-0178,KUR-MTR-000178,Budhwarpet,KUR-F04-T03,KUR-F04,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,Low,Resolved,,SYNTHETIC
+CMP-00274,2026-10-04,CUST-0207,KUR-MTR-000207,Nannur,KUR-F05-T01,KUR-F05,Transformer concern,English,There is a burning smell near the transformer.,Market,Medium,Open,,SYNTHETIC
+CMP-00275,2026-10-08,CUST-0287,KUR-MTR-000287,Kodumur,KUR-F05-T03,KUR-F05,No electricity,Romanised Telugu,Maa street lo current ledhu.,Bus stop,Low,Under investigation,,SYNTHETIC
+CMP-00276,2026-10-27,CUST-0295,KUR-MTR-000295,Panchalingala,KUR-F06-T03,KUR-F06,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Temple,High,Resolved,,SYNTHETIC
+CMP-00277,2026-11-27,CUST-0388,KUR-MTR-000388,Ashok Nagar,KUR-F07-T01,KUR-F07,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Temple,High,Open,,SYNTHETIC
+CMP-00278,2026-11-21,CUST-0133,KUR-MTR-000133,Ulindakonda,KUR-F04-T03,KUR-F04,No electricity,Telugu,Maa street lo current ledhu.,Market,High,Assigned,,SYNTHETIC
+CMP-00279,2026-11-08,CUST-0212,KUR-MTR-000212,Gudur,KUR-F06-T02,KUR-F06,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Main road,High,Under investigation,EVT-0012,SYNTHETIC
+CMP-00280,2026-10-14,CUST-0205,KUR-MTR-000205,Budhwarpet,KUR-F05-T03,KUR-F05,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Main road,High,Assigned,,SYNTHETIC
+CMP-00281,2026-09-28,CUST-0244,KUR-MTR-000244,Kallur,KUR-F05-T01,KUR-F05,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00282,2026-09-26,CUST-0350,KUR-MTR-000350,N R Peta,KUR-F08-T03,KUR-F08,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Market,High,Assigned,,SYNTHETIC
+CMP-00283,2026-10-02,CUST-0106,KUR-MTR-000106,N R Peta,KUR-F03-T03,KUR-F03,Low voltage,English,The fan is running slowly and lights are dim.,School,Medium,Assigned,,SYNTHETIC
+CMP-00284,2026-11-24,CUST-0062,KUR-MTR-000062,Orvakal,KUR-F01-T03,KUR-F01,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,High,Open,,SYNTHETIC
+CMP-00285,2026-10-18,CUST-0278,KUR-MTR-000278,Budhwarpet,KUR-F06-T03,KUR-F06,No electricity,Telugu,Maa street lo current ledhu.,School,Medium,Resolved,,SYNTHETIC
+CMP-00286,2026-11-02,CUST-0295,KUR-MTR-000295,Panchalingala,KUR-F06-T03,KUR-F06,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Market,High,Under investigation,,SYNTHETIC
+CMP-00287,2026-09-17,CUST-0204,KUR-MTR-000204,Kurnool Urban,KUR-F05-T03,KUR-F05,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Main road,High,Resolved,,SYNTHETIC
+CMP-00288,2026-10-15,CUST-0277,KUR-MTR-000277,Kurnool Urban,KUR-F06-T03,KUR-F06,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,High,Assigned,,SYNTHETIC
+CMP-00289,2026-10-29,CUST-0062,KUR-MTR-000062,Orvakal,KUR-F01-T03,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,High,Open,,SYNTHETIC
+CMP-00290,2026-10-19,CUST-0007,KUR-MTR-000007,Old Town,KUR-F01-T03,KUR-F01,Meter/billing,English,My electricity bill is unusually high.,School,Low,Under investigation,,SYNTHETIC
+CMP-00291,2026-09-24,CUST-0186,KUR-MTR-000186,Kurnool Urban,KUR-F03-T03,KUR-F03,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00292,2026-10-14,CUST-0138,KUR-MTR-000138,Budhwarpet,KUR-F04-T02,KUR-F04,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,Low,Resolved,,SYNTHETIC
+CMP-00293,2026-11-29,CUST-0218,KUR-MTR-000218,Gudur,KUR-F06-T01,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Bus stop,Medium,Resolved,EVT-0024,SYNTHETIC
+CMP-00294,2026-11-27,CUST-0293,KUR-MTR-000293,N R Peta,KUR-F06-T02,KUR-F06,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00295,2026-09-26,CUST-0285,KUR-MTR-000285,Orvakal,KUR-F05-T03,KUR-F05,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Market,High,Assigned,,SYNTHETIC
+CMP-00296,2026-09-23,CUST-0243,KUR-MTR-000243,Ulindakonda,KUR-F05-T01,KUR-F05,Restoration delay,English,Power has not returned after the reported outage.,Temple,Medium,Assigned,,SYNTHETIC
+CMP-00297,2026-10-11,CUST-0323,KUR-MTR-000323,Kallur,KUR-F07-T03,KUR-F07,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00298,2026-09-07,CUST-0288,KUR-MTR-000288,Old Town,KUR-F05-T01,KUR-F05,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Temple,Low,Assigned,,SYNTHETIC
+CMP-00299,2026-10-31,CUST-0031,KUR-MTR-000031,Yemmiganur Road Area,KUR-F02-T02,KUR-F02,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Near water tank,Low,Resolved,,SYNTHETIC
+CMP-00300,2026-11-11,CUST-0134,KUR-MTR-000134,Yemmiganur Road Area,KUR-F04-T03,KUR-F04,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,Medium,Under investigation,EVT-0016,SYNTHETIC
+CMP-00301,2026-11-17,CUST-0180,KUR-MTR-000180,Orvakal,KUR-F03-T01,KUR-F03,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Market,High,Assigned,,SYNTHETIC
+CMP-00302,2026-10-12,CUST-0400,KUR-MTR-000400,Yemmiganur Road Area,KUR-F07-T02,KUR-F07,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00303,2026-11-18,CUST-0229,KUR-MTR-000229,C Camp,KUR-F05-T02,KUR-F05,No electricity,Telugu,Maa street lo current ledhu.,Bus stop,Medium,Assigned,,SYNTHETIC
+CMP-00304,2026-10-24,CUST-0328,KUR-MTR-000328,Budhwarpet,KUR-F07-T02,KUR-F07,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00305,2026-10-14,CUST-0037,KUR-MTR-000037,Ulindakonda,KUR-F02-T01,KUR-F02,No electricity,English,There is no power in our street.,Market,Medium,Under investigation,,SYNTHETIC
+CMP-00306,2026-11-22,CUST-0364,KUR-MTR-000364,Dinnedevarapadu,KUR-F07-T02,KUR-F07,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00307,2026-11-06,CUST-0186,KUR-MTR-000186,Kurnool Urban,KUR-F03-T03,KUR-F03,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Assigned,,SYNTHETIC
+CMP-00308,2026-09-17,CUST-0095,KUR-MTR-000095,Venkataramana Colony,KUR-F02-T02,KUR-F02,Restoration delay,English,Power has not returned after the reported outage.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00309,2026-09-11,CUST-0381,KUR-MTR-000381,C Camp,KUR-F07-T02,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Market,Low,Resolved,,SYNTHETIC
+CMP-00310,2026-10-31,CUST-0053,KUR-MTR-000053,Kodumur,KUR-F02-T03,KUR-F02,No electricity,English,There is no power in our street.,School,Low,Open,,SYNTHETIC
+CMP-00311,2026-09-14,CUST-0269,KUR-MTR-000269,Yemmiganur Road Area,KUR-F05-T03,KUR-F05,Restoration delay,English,Power has not returned after the reported outage.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00312,2026-10-10,CUST-0044,KUR-MTR-000044,Budhwarpet,KUR-F01-T03,KUR-F01,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Market,Low,Under investigation,,SYNTHETIC
+CMP-00313,2026-09-17,CUST-0227,KUR-MTR-000227,Orvakal,KUR-F05-T01,KUR-F05,Meter/billing,English,My electricity bill is unusually high.,School,Low,Open,,SYNTHETIC
+CMP-00314,2026-10-12,CUST-0018,KUR-MTR-000018,Ulindakonda,KUR-F02-T01,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00315,2026-11-29,CUST-0281,KUR-MTR-000281,Kallur,KUR-F05-T01,KUR-F05,Line damage,English,A wire is hanging near the road. Please check.,School,Low,Resolved,,SYNTHETIC
+CMP-00316,2026-11-12,CUST-0324,KUR-MTR-000324,Yemmiganur Road Area,KUR-F07-T01,KUR-F07,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00317,2026-09-30,CUST-0178,KUR-MTR-000178,Budhwarpet,KUR-F04-T03,KUR-F04,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00318,2026-09-20,CUST-0188,KUR-MTR-000188,Bank Colony,KUR-F03-T03,KUR-F03,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,Low,Open,,SYNTHETIC
+CMP-00319,2026-10-15,CUST-0268,KUR-MTR-000268,Ashok Nagar,KUR-F05-T03,KUR-F05,Restoration delay,English,Power has not returned after the reported outage.,Bus stop,Medium,Open,,SYNTHETIC
+CMP-00320,2026-10-09,CUST-0353,KUR-MTR-000353,Yemmiganur Road Area,KUR-F08-T01,KUR-F08,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00321,2026-11-10,CUST-0306,KUR-MTR-000306,Ulindakonda,KUR-F07-T01,KUR-F07,Low voltage,English,The fan is running slowly and lights are dim.,Bus stop,Low,Resolved,,SYNTHETIC
+CMP-00322,2026-09-21,CUST-0224,KUR-MTR-000224,Bank Colony,KUR-F05-T03,KUR-F05,Line damage,English,A wire is hanging near the road. Please check.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00323,2026-09-11,CUST-0194,KUR-MTR-000194,Gudur,KUR-F04-T02,KUR-F04,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Temple,High,Assigned,,SYNTHETIC
+CMP-00324,2026-11-27,CUST-0314,KUR-MTR-000314,Ulindakonda,KUR-F08-T03,KUR-F08,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Bus stop,Medium,Under investigation,,SYNTHETIC
+CMP-00325,2026-09-24,CUST-0212,KUR-MTR-000212,Gudur,KUR-F06-T02,KUR-F06,Low voltage,English,The fan is running slowly and lights are dim.,Market,Medium,Open,,SYNTHETIC
+CMP-00326,2026-11-29,CUST-0317,KUR-MTR-000317,Ashok Nagar,KUR-F08-T01,KUR-F08,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00327,2026-09-07,CUST-0165,KUR-MTR-000165,Joharapuram,KUR-F03-T02,KUR-F03,No electricity,English,There is no power in our street.,School,Low,Assigned,,SYNTHETIC
+CMP-00328,2026-10-27,CUST-0145,KUR-MTR-000145,C Camp,KUR-F03-T01,KUR-F03,Power fluctuation,English,Electricity keeps switching on and off.,Near water tank,Low,Assigned,EVT-0002,SYNTHETIC
+CMP-00329,2026-10-24,CUST-0253,KUR-MTR-000253,Bank Colony,KUR-F06-T01,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Bus stop,Medium,Under investigation,,SYNTHETIC
+CMP-00330,2026-09-19,CUST-0017,KUR-MTR-000017,Old Town,KUR-F02-T03,KUR-F02,Power fluctuation,English,Electricity keeps switching on and off.,Main road,Medium,Resolved,EVT-0061,SYNTHETIC
+CMP-00331,2026-10-19,CUST-0093,KUR-MTR-000093,Ulindakonda,KUR-F02-T02,KUR-F02,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00332,2026-09-05,CUST-0227,KUR-MTR-000227,Orvakal,KUR-F05-T01,KUR-F05,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,Medium,Open,,SYNTHETIC
+CMP-00333,2026-11-27,CUST-0107,KUR-MTR-000107,Nannur,KUR-F03-T03,KUR-F03,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,Medium,Assigned,,SYNTHETIC
+CMP-00334,2026-11-10,CUST-0323,KUR-MTR-000323,Kallur,KUR-F07-T03,KUR-F07,Meter/billing,English,My electricity bill is unusually high.,School,Low,Under investigation,,SYNTHETIC
+CMP-00335,2026-09-26,CUST-0247,KUR-MTR-000247,Nannur,KUR-F05-T02,KUR-F05,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00336,2026-10-26,CUST-0058,KUR-MTR-000058,Ulindakonda,KUR-F02-T02,KUR-F02,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00337,2026-10-02,CUST-0300,KUR-MTR-000300,Ulindakonda,KUR-F05-T02,KUR-F05,No electricity,Telugu,Maa street lo current ledhu.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00338,2026-10-02,CUST-0080,KUR-MTR-000080,Dinnedevarapadu,KUR-F01-T03,KUR-F01,Power fluctuation,English,Electricity keeps switching on and off.,Market,Medium,Open,,SYNTHETIC
+CMP-00339,2026-09-08,CUST-0174,KUR-MTR-000174,C Camp,KUR-F04-T02,KUR-F04,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Main road,Medium,Assigned,,SYNTHETIC
+CMP-00340,2026-09-17,CUST-0360,KUR-MTR-000360,Panchalingala,KUR-F07-T01,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,Temple,Low,Under investigation,,SYNTHETIC
+CMP-00341,2026-10-15,CUST-0286,KUR-MTR-000286,Panchalingala,KUR-F05-T03,KUR-F05,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Temple,High,Assigned,,SYNTHETIC
+CMP-00342,2026-10-16,CUST-0011,KUR-MTR-000011,N R Peta,KUR-F02-T01,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00343,2026-10-27,CUST-0021,KUR-MTR-000021,Nannur,KUR-F01-T02,KUR-F01,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,School,Medium,Resolved,,SYNTHETIC
+CMP-00344,2026-11-09,CUST-0098,KUR-MTR-000098,Orvakal,KUR-F02-T03,KUR-F02,Transformer concern,English,There is a burning smell near the transformer.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00345,2026-11-10,CUST-0141,KUR-MTR-000141,Kurnool Urban,KUR-F03-T03,KUR-F03,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Market,Low,Assigned,,SYNTHETIC
+CMP-00346,2026-11-09,CUST-0231,KUR-MTR-000231,Budhwarpet,KUR-F06-T03,KUR-F06,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Bus stop,Medium,Open,,SYNTHETIC
+CMP-00347,2026-09-24,CUST-0260,KUR-MTR-000260,Gudur,KUR-F05-T03,KUR-F05,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00348,2026-10-12,CUST-0398,KUR-MTR-000398,Kallur,KUR-F08-T01,KUR-F08,Transformer concern,English,There is a burning smell near the transformer.,Near water tank,Low,Resolved,,SYNTHETIC
+CMP-00349,2026-11-03,CUST-0098,KUR-MTR-000098,Orvakal,KUR-F02-T03,KUR-F02,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Low,Under investigation,,SYNTHETIC
+CMP-00350,2026-10-12,CUST-0166,KUR-MTR-000166,Venkataramana Colony,KUR-F03-T02,KUR-F03,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Open,,SYNTHETIC
+CMP-00351,2026-09-23,CUST-0023,KUR-MTR-000023,Budhwarpet,KUR-F01-T02,KUR-F01,Restoration delay,English,Power has not returned after the reported outage.,Main road,Low,Open,,SYNTHETIC
+CMP-00352,2026-09-05,CUST-0249,KUR-MTR-000249,Orvakal,KUR-F05-T03,KUR-F05,Low voltage,English,The fan is running slowly and lights are dim.,School,High,Resolved,,SYNTHETIC
+CMP-00353,2026-11-15,CUST-0270,KUR-MTR-000270,Kallur,KUR-F06-T01,KUR-F06,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,Low,Under investigation,,SYNTHETIC
+CMP-00354,2026-09-10,CUST-0114,KUR-MTR-000114,Kurnool Urban,KUR-F04-T03,KUR-F04,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00355,2026-09-08,CUST-0041,KUR-MTR-000041,Kallur,KUR-F01-T02,KUR-F01,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,High,Resolved,,SYNTHETIC
+CMP-00356,2026-09-08,CUST-0189,KUR-MTR-000189,Budhwarpet,KUR-F03-T01,KUR-F03,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,School,Medium,Open,,SYNTHETIC
+CMP-00357,2026-09-10,CUST-0376,KUR-MTR-000376,Panchalingala,KUR-F08-T03,KUR-F08,No electricity,Telugu,Maa street lo current ledhu.,Market,High,Open,EVT-0030,SYNTHETIC
+CMP-00358,2026-09-25,CUST-0273,KUR-MTR-000273,Nannur,KUR-F06-T02,KUR-F06,Line damage,English,A wire is hanging near the road. Please check.,School,High,Assigned,,SYNTHETIC
+CMP-00359,2026-11-11,CUST-0292,KUR-MTR-000292,Ashok Nagar,KUR-F06-T02,KUR-F06,Meter/billing,English,My electricity bill is unusually high.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00360,2026-11-13,CUST-0383,KUR-MTR-000383,C Camp,KUR-F07-T02,KUR-F07,No electricity,Romanised Telugu,Maa street lo current ledhu.,Bus stop,High,Resolved,,SYNTHETIC
+CMP-00361,2026-09-24,CUST-0219,KUR-MTR-000219,Ashok Nagar,KUR-F06-T02,KUR-F06,No electricity,English,There is no power in our street.,School,Medium,Under investigation,,SYNTHETIC
+CMP-00362,2026-10-16,CUST-0274,KUR-MTR-000274,Kurnool Urban,KUR-F06-T02,KUR-F06,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00363,2026-10-26,CUST-0191,KUR-MTR-000191,Ashok Nagar,KUR-F04-T01,KUR-F04,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00364,2026-10-19,CUST-0289,KUR-MTR-000289,Old Town,KUR-F05-T01,KUR-F05,Transformer concern,English,There is a burning smell near the transformer.,School,High,Under investigation,,SYNTHETIC
+CMP-00365,2026-10-21,CUST-0185,KUR-MTR-000185,C Camp,KUR-F03-T02,KUR-F03,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,High,Open,,SYNTHETIC
+CMP-00366,2026-11-06,CUST-0146,KUR-MTR-000146,Orvakal,KUR-F03-T01,KUR-F03,Transformer concern,English,There is a burning smell near the transformer.,Market,Medium,Open,,SYNTHETIC
+CMP-00367,2026-10-11,CUST-0154,KUR-MTR-000154,Ulindakonda,KUR-F04-T01,KUR-F04,Low voltage,English,The fan is running slowly and lights are dim.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00368,2026-11-13,CUST-0262,KUR-MTR-000262,Ashok Nagar,KUR-F05-T01,KUR-F05,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Low,Open,,SYNTHETIC
+CMP-00369,2026-09-18,CUST-0236,KUR-MTR-000236,Budhwarpet,KUR-F06-T01,KUR-F06,Power fluctuation,English,Electricity keeps switching on and off.,Bus stop,Medium,Assigned,EVT-0039,SYNTHETIC
+CMP-00370,2026-11-12,CUST-0048,KUR-MTR-000048,Kurnool Urban,KUR-F01-T02,KUR-F01,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,High,Open,,SYNTHETIC
+CMP-00371,2026-09-23,CUST-0371,KUR-MTR-000371,Budhwarpet,KUR-F08-T01,KUR-F08,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Temple,High,Open,,SYNTHETIC
+CMP-00372,2026-11-13,CUST-0154,KUR-MTR-000154,Ulindakonda,KUR-F04-T01,KUR-F04,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,Low,Open,,SYNTHETIC
+CMP-00373,2026-10-24,CUST-0172,KUR-MTR-000172,Kodumur,KUR-F04-T01,KUR-F04,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Main road,Low,Open,,SYNTHETIC
+CMP-00374,2026-10-10,CUST-0324,KUR-MTR-000324,Yemmiganur Road Area,KUR-F07-T01,KUR-F07,Line damage,English,A wire is hanging near the road. Please check.,School,Low,Under investigation,,SYNTHETIC
+CMP-00375,2026-10-12,CUST-0277,KUR-MTR-000277,Kurnool Urban,KUR-F06-T03,KUR-F06,Transformer concern,English,There is a burning smell near the transformer.,School,High,Assigned,,SYNTHETIC
+CMP-00376,2026-10-21,CUST-0079,KUR-MTR-000079,Kodumur,KUR-F02-T03,KUR-F02,No electricity,Romanised Telugu,Maa street lo current ledhu.,Temple,High,Open,EVT-0038,SYNTHETIC
+CMP-00377,2026-10-14,CUST-0202,KUR-MTR-000202,Budhwarpet,KUR-F05-T02,KUR-F05,Low voltage,English,The fan is running slowly and lights are dim.,Main road,Medium,Open,,SYNTHETIC
+CMP-00378,2026-11-04,CUST-0135,KUR-MTR-000135,Old Town,KUR-F04-T01,KUR-F04,No electricity,Telugu,Maa street lo current ledhu.,Temple,High,Assigned,,SYNTHETIC
+CMP-00379,2026-11-02,CUST-0247,KUR-MTR-000247,Nannur,KUR-F05-T02,KUR-F05,Transformer concern,English,There is a burning smell near the transformer.,Temple,High,Assigned,,SYNTHETIC
+CMP-00380,2026-11-07,CUST-0288,KUR-MTR-000288,Old Town,KUR-F05-T01,KUR-F05,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,Low,Open,,SYNTHETIC
+CMP-00381,2026-10-12,CUST-0137,KUR-MTR-000137,Joharapuram,KUR-F04-T01,KUR-F04,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Near water tank,High,Open,,SYNTHETIC
+CMP-00382,2026-10-25,CUST-0058,KUR-MTR-000058,Ulindakonda,KUR-F02-T02,KUR-F02,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,Medium,Assigned,,SYNTHETIC
+CMP-00383,2026-11-23,CUST-0165,KUR-MTR-000165,Joharapuram,KUR-F03-T02,KUR-F03,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Main road,Medium,Assigned,,SYNTHETIC
+CMP-00384,2026-11-19,CUST-0316,KUR-MTR-000316,Old Town,KUR-F08-T01,KUR-F08,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Market,Medium,Open,,SYNTHETIC
+CMP-00385,2026-10-18,CUST-0120,KUR-MTR-000120,Kallur,KUR-F03-T02,KUR-F03,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Market,High,Open,EVT-0007,SYNTHETIC
+CMP-00386,2026-10-07,CUST-0125,KUR-MTR-000125,Kodumur,KUR-F03-T03,KUR-F03,Transformer concern,English,There is a burning smell near the transformer.,Main road,Medium,Open,,SYNTHETIC
+CMP-00387,2026-09-03,CUST-0157,KUR-MTR-000157,Orvakal,KUR-F04-T02,KUR-F04,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00388,2026-10-04,CUST-0105,KUR-MTR-000105,Dinnedevarapadu,KUR-F03-T03,KUR-F03,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00389,2026-09-03,CUST-0356,KUR-MTR-000356,C Camp,KUR-F08-T02,KUR-F08,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,High,Open,,SYNTHETIC
+CMP-00390,2026-10-07,CUST-0131,KUR-MTR-000131,N R Peta,KUR-F04-T02,KUR-F04,Low voltage,English,The fan is running slowly and lights are dim.,Market,High,Under investigation,EVT-0002,SYNTHETIC
+CMP-00391,2026-10-05,CUST-0035,KUR-MTR-000035,Old Town,KUR-F02-T03,KUR-F02,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Near water tank,High,Under investigation,,SYNTHETIC
+CMP-00392,2026-11-23,CUST-0056,KUR-MTR-000056,Panchalingala,KUR-F02-T01,KUR-F02,No electricity,Telugu,Maa street lo current ledhu.,Temple,Low,Resolved,,SYNTHETIC
+CMP-00393,2026-11-02,CUST-0364,KUR-MTR-000364,Dinnedevarapadu,KUR-F07-T02,KUR-F07,No electricity,Telugu,Maa street lo current ledhu.,School,High,Open,EVT-0065,SYNTHETIC
+CMP-00394,2026-09-03,CUST-0235,KUR-MTR-000235,Nannur,KUR-F06-T01,KUR-F06,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Main road,Low,Under investigation,,SYNTHETIC
+CMP-00395,2026-09-21,CUST-0171,KUR-MTR-000171,Kodumur,KUR-F04-T01,KUR-F04,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00396,2026-10-01,CUST-0182,KUR-MTR-000182,Orvakal,KUR-F03-T01,KUR-F03,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Medium,Open,,SYNTHETIC
+CMP-00397,2026-09-04,CUST-0321,KUR-MTR-000321,Orvakal,KUR-F07-T03,KUR-F07,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,School,Medium,Assigned,EVT-0051,SYNTHETIC
+CMP-00398,2026-10-19,CUST-0337,KUR-MTR-000337,Dinnedevarapadu,KUR-F08-T02,KUR-F08,Low voltage,English,The fan is running slowly and lights are dim.,School,High,Assigned,,SYNTHETIC
+CMP-00399,2026-10-10,CUST-0294,KUR-MTR-000294,Old Town,KUR-F06-T03,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,School,Medium,Resolved,,SYNTHETIC
+CMP-00400,2026-11-14,CUST-0106,KUR-MTR-000106,N R Peta,KUR-F03-T03,KUR-F03,Meter/billing,English,My electricity bill is unusually high.,School,High,Assigned,,SYNTHETIC
+CMP-00401,2026-11-07,CUST-0071,KUR-MTR-000071,Bank Colony,KUR-F02-T03,KUR-F02,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Market,Medium,Assigned,,SYNTHETIC
+CMP-00402,2026-09-09,CUST-0290,KUR-MTR-000290,N R Peta,KUR-F06-T01,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,School,High,Open,EVT-0019,SYNTHETIC
+CMP-00403,2026-10-23,CUST-0373,KUR-MTR-000373,Kallur,KUR-F08-T02,KUR-F08,No electricity,Telugu,Maa street lo current ledhu.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00404,2026-09-20,CUST-0327,KUR-MTR-000327,Nannur,KUR-F07-T02,KUR-F07,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Market,Low,Assigned,,SYNTHETIC
+CMP-00405,2026-11-18,CUST-0095,KUR-MTR-000095,Venkataramana Colony,KUR-F02-T02,KUR-F02,No electricity,Romanised Telugu,Maa street lo current ledhu.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00406,2026-10-16,CUST-0119,KUR-MTR-000119,Old Town,KUR-F04-T01,KUR-F04,Meter/billing,English,My electricity bill is unusually high.,Main road,High,Resolved,,SYNTHETIC
+CMP-00407,2026-10-31,CUST-0069,KUR-MTR-000069,Nannur,KUR-F01-T03,KUR-F01,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,High,Under investigation,,SYNTHETIC
+CMP-00408,2026-11-02,CUST-0095,KUR-MTR-000095,Venkataramana Colony,KUR-F02-T02,KUR-F02,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Temple,Low,Assigned,,SYNTHETIC
+CMP-00409,2026-10-23,CUST-0099,KUR-MTR-000099,Yemmiganur Road Area,KUR-F02-T01,KUR-F02,Low voltage,English,The fan is running slowly and lights are dim.,Main road,Medium,Resolved,EVT-0026,SYNTHETIC
+CMP-00410,2026-09-23,CUST-0388,KUR-MTR-000388,Ashok Nagar,KUR-F07-T01,KUR-F07,Low voltage,English,The fan is running slowly and lights are dim.,Temple,High,Resolved,,SYNTHETIC
+CMP-00411,2026-10-22,CUST-0235,KUR-MTR-000235,Nannur,KUR-F06-T01,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Resolved,,SYNTHETIC
+CMP-00412,2026-11-13,CUST-0202,KUR-MTR-000202,Budhwarpet,KUR-F05-T02,KUR-F05,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,High,Open,,SYNTHETIC
+CMP-00413,2026-10-29,CUST-0267,KUR-MTR-000267,Kurnool Urban,KUR-F05-T03,KUR-F05,No electricity,Telugu,Maa street lo current ledhu.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00414,2026-11-06,CUST-0021,KUR-MTR-000021,Nannur,KUR-F01-T02,KUR-F01,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00415,2026-10-09,CUST-0150,KUR-MTR-000150,Kurnool Urban,KUR-F04-T03,KUR-F04,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,Medium,Assigned,,SYNTHETIC
+CMP-00416,2026-09-07,CUST-0217,KUR-MTR-000217,Panchalingala,KUR-F06-T01,KUR-F06,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Near water tank,High,Assigned,,SYNTHETIC
+CMP-00417,2026-11-04,CUST-0331,KUR-MTR-000331,Nannur,KUR-F08-T03,KUR-F08,Line damage,English,A wire is hanging near the road. Please check.,Main road,Low,Assigned,,SYNTHETIC
+CMP-00418,2026-10-28,CUST-0202,KUR-MTR-000202,Budhwarpet,KUR-F05-T02,KUR-F05,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00419,2026-10-29,CUST-0303,KUR-MTR-000303,Ashok Nagar,KUR-F07-T03,KUR-F07,Meter/billing,English,My electricity bill is unusually high.,Main road,Medium,Under investigation,,SYNTHETIC
+CMP-00420,2026-09-21,CUST-0355,KUR-MTR-000355,N R Peta,KUR-F08-T02,KUR-F08,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,High,Open,,SYNTHETIC
+CMP-00421,2026-10-28,CUST-0047,KUR-MTR-000047,Ashok Nagar,KUR-F01-T01,KUR-F01,No electricity,Romanised Telugu,Maa street lo current ledhu.,Near water tank,Medium,Open,,SYNTHETIC
+CMP-00422,2026-11-18,CUST-0197,KUR-MTR-000197,Dinnedevarapadu,KUR-F04-T03,KUR-F04,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Market,Medium,Resolved,,SYNTHETIC
+CMP-00423,2026-10-13,CUST-0023,KUR-MTR-000023,Budhwarpet,KUR-F01-T02,KUR-F01,Restoration delay,English,Power has not returned after the reported outage.,School,High,Assigned,,SYNTHETIC
+CMP-00424,2026-09-23,CUST-0084,KUR-MTR-000084,Nannur,KUR-F01-T02,KUR-F01,Restoration delay,English,Power has not returned after the reported outage.,Near water tank,Low,Resolved,,SYNTHETIC
+CMP-00425,2026-10-28,CUST-0158,KUR-MTR-000158,Kallur,KUR-F04-T02,KUR-F04,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Bus stop,High,Assigned,EVT-0017,SYNTHETIC
+CMP-00426,2026-10-03,CUST-0104,KUR-MTR-000104,C Camp,KUR-F03-T02,KUR-F03,No electricity,Romanised Telugu,Maa street lo current ledhu.,Main road,Medium,Resolved,,SYNTHETIC
+CMP-00427,2026-11-17,CUST-0279,KUR-MTR-000279,Orvakal,KUR-F06-T01,KUR-F06,Restoration delay,English,Power has not returned after the reported outage.,Temple,Low,Assigned,,SYNTHETIC
+CMP-00428,2026-10-29,CUST-0302,KUR-MTR-000302,Kurnool Urban,KUR-F07-T02,KUR-F07,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Open,,SYNTHETIC
+CMP-00429,2026-10-02,CUST-0308,KUR-MTR-000308,Dinnedevarapadu,KUR-F07-T01,KUR-F07,Transformer concern,English,There is a burning smell near the transformer.,School,Medium,Assigned,,SYNTHETIC
+CMP-00430,2026-09-08,CUST-0026,KUR-MTR-000026,Ulindakonda,KUR-F01-T03,KUR-F01,Low voltage,English,The fan is running slowly and lights are dim.,Near water tank,Medium,Open,EVT-0005,SYNTHETIC
+CMP-00431,2026-10-09,CUST-0342,KUR-MTR-000342,Gudur,KUR-F07-T01,KUR-F07,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,Low,Open,,SYNTHETIC
+CMP-00432,2026-09-21,CUST-0056,KUR-MTR-000056,Panchalingala,KUR-F02-T01,KUR-F02,Line damage,English,A wire is hanging near the road. Please check.,Near water tank,Medium,Assigned,,SYNTHETIC
+CMP-00433,2026-10-17,CUST-0234,KUR-MTR-000234,Orvakal,KUR-F06-T01,KUR-F06,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Main road,Low,Under investigation,,SYNTHETIC
+CMP-00434,2026-09-09,CUST-0166,KUR-MTR-000166,Venkataramana Colony,KUR-F03-T02,KUR-F03,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Temple,High,Open,EVT-0018,SYNTHETIC
+CMP-00435,2026-10-13,CUST-0063,KUR-MTR-000063,Venkataramana Colony,KUR-F01-T01,KUR-F01,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00436,2026-09-08,CUST-0357,KUR-MTR-000357,Kodumur,KUR-F08-T03,KUR-F08,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Main road,High,Open,,SYNTHETIC
+CMP-00437,2026-10-07,CUST-0353,KUR-MTR-000353,Yemmiganur Road Area,KUR-F08-T01,KUR-F08,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00438,2026-11-19,CUST-0133,KUR-MTR-000133,Ulindakonda,KUR-F04-T03,KUR-F04,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,Low,Resolved,,SYNTHETIC
+CMP-00439,2026-11-03,CUST-0267,KUR-MTR-000267,Kurnool Urban,KUR-F05-T03,KUR-F05,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,Low,Assigned,,SYNTHETIC
+CMP-00440,2026-09-01,CUST-0363,KUR-MTR-000363,Yemmiganur Road Area,KUR-F07-T02,KUR-F07,Power fluctuation,English,Electricity keeps switching on and off.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00441,2026-11-18,CUST-0061,KUR-MTR-000061,Venkataramana Colony,KUR-F01-T03,KUR-F01,Meter/billing,English,My electricity bill is unusually high.,Temple,Medium,Open,,SYNTHETIC
+CMP-00442,2026-11-21,CUST-0171,KUR-MTR-000171,Kodumur,KUR-F04-T01,KUR-F04,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Market,Low,Assigned,,SYNTHETIC
+CMP-00443,2026-10-10,CUST-0131,KUR-MTR-000131,N R Peta,KUR-F04-T02,KUR-F04,Restoration delay,English,Power has not returned after the reported outage.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00444,2026-11-27,CUST-0393,KUR-MTR-000393,Venkataramana Colony,KUR-F08-T03,KUR-F08,No electricity,English,There is no power in our street.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00445,2026-09-25,CUST-0316,KUR-MTR-000316,Old Town,KUR-F08-T01,KUR-F08,No electricity,English,There is no power in our street.,Bus stop,Medium,Resolved,,SYNTHETIC
+CMP-00446,2026-11-01,CUST-0019,KUR-MTR-000019,Old Town,KUR-F02-T01,KUR-F02,Meter/billing,English,My electricity bill is unusually high.,Market,High,Resolved,,SYNTHETIC
+CMP-00447,2026-10-23,CUST-0275,KUR-MTR-000275,Joharapuram,KUR-F06-T02,KUR-F06,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00448,2026-11-08,CUST-0348,KUR-MTR-000348,Panchalingala,KUR-F07-T03,KUR-F07,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Main road,Low,Under investigation,,SYNTHETIC
+CMP-00449,2026-10-06,CUST-0182,KUR-MTR-000182,Orvakal,KUR-F03-T01,KUR-F03,No electricity,English,There is no power in our street.,Main road,Medium,Resolved,,SYNTHETIC
+CMP-00450,2026-10-20,CUST-0085,KUR-MTR-000085,Old Town,KUR-F01-T02,KUR-F01,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Market,High,Open,,SYNTHETIC
+CMP-00451,2026-10-11,CUST-0385,KUR-MTR-000385,Bank Colony,KUR-F07-T03,KUR-F07,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Near water tank,Low,Under investigation,,SYNTHETIC
+CMP-00452,2026-10-28,CUST-0255,KUR-MTR-000255,Ashok Nagar,KUR-F06-T02,KUR-F06,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Bus stop,Low,Under investigation,EVT-0048,SYNTHETIC
+CMP-00453,2026-09-12,CUST-0020,KUR-MTR-000020,Venkataramana Colony,KUR-F01-T01,KUR-F01,Restoration delay,English,Power has not returned after the reported outage.,Temple,High,Open,,SYNTHETIC
+CMP-00454,2026-09-25,CUST-0248,KUR-MTR-000248,Bank Colony,KUR-F05-T02,KUR-F05,Transformer concern,English,There is a burning smell near the transformer.,Bus stop,Medium,Under investigation,,SYNTHETIC
+CMP-00455,2026-09-13,CUST-0398,KUR-MTR-000398,Kallur,KUR-F08-T01,KUR-F08,Power fluctuation,English,Electricity keeps switching on and off.,School,High,Assigned,EVT-0005,SYNTHETIC
+CMP-00456,2026-11-06,CUST-0236,KUR-MTR-000236,Budhwarpet,KUR-F06-T01,KUR-F06,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Main road,Low,Under investigation,,SYNTHETIC
+CMP-00457,2026-09-12,CUST-0023,KUR-MTR-000023,Budhwarpet,KUR-F01-T02,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Bus stop,Medium,Open,,SYNTHETIC
+CMP-00458,2026-10-10,CUST-0053,KUR-MTR-000053,Kodumur,KUR-F02-T03,KUR-F02,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Main road,High,Under investigation,,SYNTHETIC
+CMP-00459,2026-09-26,CUST-0328,KUR-MTR-000328,Budhwarpet,KUR-F07-T02,KUR-F07,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Market,Medium,Under investigation,,SYNTHETIC
+CMP-00460,2026-09-16,CUST-0396,KUR-MTR-000396,Joharapuram,KUR-F08-T01,KUR-F08,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Bus stop,Low,Assigned,,SYNTHETIC
+CMP-00461,2026-11-19,CUST-0141,KUR-MTR-000141,Kurnool Urban,KUR-F03-T03,KUR-F03,No electricity,English,There is no power in our street.,School,High,Open,EVT-0045,SYNTHETIC
+CMP-00462,2026-09-19,CUST-0282,KUR-MTR-000282,Nannur,KUR-F05-T02,KUR-F05,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Near water tank,Medium,Assigned,EVT-0040,SYNTHETIC
+CMP-00463,2026-10-27,CUST-0314,KUR-MTR-000314,Ulindakonda,KUR-F08-T03,KUR-F08,Power fluctuation,Romanised Telugu,Current frequent ga on off avuthundhi.,Main road,Low,Open,,SYNTHETIC
+CMP-00464,2026-10-20,CUST-0346,KUR-MTR-000346,Ulindakonda,KUR-F07-T02,KUR-F07,No electricity,English,There is no power in our street.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00465,2026-11-20,CUST-0361,KUR-MTR-000361,Kallur,KUR-F07-T01,KUR-F07,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00466,2026-10-13,CUST-0316,KUR-MTR-000316,Old Town,KUR-F08-T01,KUR-F08,Power fluctuation,Telugu,Current frequent ga on off avuthundhi.,Market,High,Open,,SYNTHETIC
+CMP-00467,2026-11-12,CUST-0387,KUR-MTR-000387,N R Peta,KUR-F07-T01,KUR-F07,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Market,Low,Resolved,,SYNTHETIC
+CMP-00468,2026-11-27,CUST-0050,KUR-MTR-000050,Gudur,KUR-F02-T02,KUR-F02,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00469,2026-09-19,CUST-0241,KUR-MTR-000241,Old Town,KUR-F05-T03,KUR-F05,Low voltage,English,The fan is running slowly and lights are dim.,School,Medium,Under investigation,,SYNTHETIC
+CMP-00470,2026-10-12,CUST-0359,KUR-MTR-000359,Kallur,KUR-F08-T03,KUR-F08,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,Temple,Medium,Open,,SYNTHETIC
+CMP-00471,2026-10-15,CUST-0034,KUR-MTR-000034,C Camp,KUR-F02-T03,KUR-F02,Line damage,English,A wire is hanging near the road. Please check.,Temple,Medium,Assigned,,SYNTHETIC
+CMP-00472,2026-11-17,CUST-0145,KUR-MTR-000145,C Camp,KUR-F03-T01,KUR-F03,Restoration delay,Telugu,Complaint ichina current inka raledhu.,School,Low,Open,,SYNTHETIC
+CMP-00473,2026-09-14,CUST-0208,KUR-MTR-000208,Budhwarpet,KUR-F05-T01,KUR-F05,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,Bus stop,High,Open,,SYNTHETIC
+CMP-00474,2026-10-22,CUST-0155,KUR-MTR-000155,Panchalingala,KUR-F04-T01,KUR-F04,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,Medium,Assigned,,SYNTHETIC
+CMP-00475,2026-09-21,CUST-0318,KUR-MTR-000318,Ashok Nagar,KUR-F08-T02,KUR-F08,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Temple,Medium,Open,EVT-0076,SYNTHETIC
+CMP-00476,2026-11-12,CUST-0221,KUR-MTR-000221,Orvakal,KUR-F05-T02,KUR-F05,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00477,2026-09-10,CUST-0089,KUR-MTR-000089,C Camp,KUR-F01-T03,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Near water tank,High,Resolved,,SYNTHETIC
+CMP-00478,2026-10-30,CUST-0059,KUR-MTR-000059,N R Peta,KUR-F02-T02,KUR-F02,Transformer concern,Romanised Telugu,Transformer daggara kaalina vaasana vasthundhi.,Bus stop,High,Open,,SYNTHETIC
+CMP-00479,2026-10-22,CUST-0228,KUR-MTR-000228,Ashok Nagar,KUR-F05-T02,KUR-F05,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Open,,SYNTHETIC
+CMP-00480,2026-10-12,CUST-0306,KUR-MTR-000306,Ulindakonda,KUR-F07-T01,KUR-F07,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Temple,High,Open,,SYNTHETIC
+CMP-00481,2026-11-14,CUST-0047,KUR-MTR-000047,Ashok Nagar,KUR-F01-T01,KUR-F01,Low voltage,English,The fan is running slowly and lights are dim.,Near water tank,Low,Assigned,,SYNTHETIC
+CMP-00482,2026-10-20,CUST-0232,KUR-MTR-000232,Gudur,KUR-F06-T03,KUR-F06,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,School,High,Resolved,,SYNTHETIC
+CMP-00483,2026-10-11,CUST-0101,KUR-MTR-000101,Ashok Nagar,KUR-F03-T01,KUR-F03,Low voltage,Romanised Telugu,Voltage chala takkuvaga undhi.,Bus stop,High,Under investigation,,SYNTHETIC
+CMP-00484,2026-09-12,CUST-0223,KUR-MTR-000223,Old Town,KUR-F05-T03,KUR-F05,Meter/billing,Telugu,Na current bill chala ekkuva vachindhi.,School,Low,Resolved,,SYNTHETIC
+CMP-00485,2026-09-08,CUST-0066,KUR-MTR-000066,Panchalingala,KUR-F01-T02,KUR-F01,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,High,Open,,SYNTHETIC
+CMP-00486,2026-10-16,CUST-0001,KUR-MTR-000001,Old Town,KUR-F01-T01,KUR-F01,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Main road,Medium,Open,,SYNTHETIC
+CMP-00487,2026-11-15,CUST-0121,KUR-MTR-000121,Kallur,KUR-F03-T02,KUR-F03,Line damage,Romanised Telugu,Road pakkana wire kindaki velaaduthundhi.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00488,2026-10-19,CUST-0365,KUR-MTR-000365,Kurnool Urban,KUR-F07-T02,KUR-F07,Line damage,Telugu,Road pakkana wire kindaki velaaduthundhi.,Temple,High,Assigned,,SYNTHETIC
+CMP-00489,2026-09-18,CUST-0340,KUR-MTR-000340,Ashok Nagar,KUR-F07-T03,KUR-F07,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Market,High,Resolved,,SYNTHETIC
+CMP-00490,2026-09-20,CUST-0185,KUR-MTR-000185,C Camp,KUR-F03-T02,KUR-F03,Restoration delay,Telugu,Complaint ichina current inka raledhu.,Bus stop,High,Assigned,,SYNTHETIC
+CMP-00491,2026-11-22,CUST-0069,KUR-MTR-000069,Nannur,KUR-F01-T03,KUR-F01,No electricity,English,There is no power in our street.,Main road,Low,Resolved,,SYNTHETIC
+CMP-00492,2026-11-22,CUST-0070,KUR-MTR-000070,Bank Colony,KUR-F02-T03,KUR-F02,No electricity,English,There is no power in our street.,Temple,Medium,Resolved,,SYNTHETIC
+CMP-00493,2026-11-10,CUST-0233,KUR-MTR-000233,C Camp,KUR-F06-T03,KUR-F06,Transformer concern,Telugu,Transformer daggara kaalina vaasana vasthundhi.,Temple,Medium,Under investigation,,SYNTHETIC
+CMP-00494,2026-11-17,CUST-0116,KUR-MTR-000116,Yemmiganur Road Area,KUR-F04-T03,KUR-F04,Low voltage,Telugu,Voltage chala takkuvaga undhi.,Main road,High,Resolved,,SYNTHETIC
+CMP-00495,2026-10-05,CUST-0122,KUR-MTR-000122,Kallur,KUR-F03-T02,KUR-F03,Meter/billing,Romanised Telugu,Na current bill chala ekkuva vachindhi.,Temple,High,Under investigation,,SYNTHETIC
+CMP-00496,2026-11-01,CUST-0018,KUR-MTR-000018,Ulindakonda,KUR-F02-T01,KUR-F02,No electricity,Romanised Telugu,Maa street lo current ledhu.,Near water tank,Medium,Open,,SYNTHETIC
+CMP-00497,2026-11-07,CUST-0354,KUR-MTR-000354,N R Peta,KUR-F08-T02,KUR-F08,No electricity,English,There is no power in our street.,Bus stop,Medium,Open,,SYNTHETIC
+CMP-00498,2026-10-31,CUST-0313,KUR-MTR-000313,Kallur,KUR-F08-T03,KUR-F08,No electricity,English,There is no power in our street.,Near water tank,High,Open,,SYNTHETIC
+CMP-00499,2026-10-10,CUST-0277,KUR-MTR-000277,Kurnool Urban,KUR-F06-T03,KUR-F06,Restoration delay,Romanised Telugu,Complaint ichina current inka raledhu.,School,Low,Under investigation,,SYNTHETIC
+CMP-00500,2026-10-31,CUST-0274,KUR-MTR-000274,Kurnool Urban,KUR-F06-T02,KUR-F06,Restoration delay,English,Power has not returned after the reported outage.,Temple,High,Resolved,,SYNTHETIC
+CMP-00501,2026-12-22,CUST-0001,KUR-MTR-000001,Old Town,KUR-F01-T01,KUR-F01,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0081,SYNTHETIC RECENT; candidate relationship only
+CMP-00502,2026-12-22,CUST-0002,KUR-MTR-000002,Panchalingala,KUR-F01-T01,KUR-F01,No electricity,Telugu,మా వీధిలో కరెంట్ లేదు.,Mock local landmark,High,Under investigation,EVT-0081,SYNTHETIC RECENT; candidate relationship only
+CMP-00503,2026-12-22,CUST-0009,KUR-MTR-000009,Venkataramana Colony,KUR-F01-T01,KUR-F01,No electricity,Romanised Telugu,Maa street lo current ledhu.,Mock local landmark,High,Under investigation,EVT-0081,SYNTHETIC RECENT; candidate relationship only
+CMP-00504,2026-12-22,CUST-0020,KUR-MTR-000020,Venkataramana Colony,KUR-F01-T01,KUR-F01,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0081,SYNTHETIC RECENT; candidate relationship only
+CMP-00505,2026-12-21,CUST-0012,KUR-MTR-000012,Orvakal,KUR-F02-T02,KUR-F02,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0082,SYNTHETIC RECENT; candidate relationship only
+CMP-00506,2026-12-21,CUST-0013,KUR-MTR-000013,Panchalingala,KUR-F02-T02,KUR-F02,Low voltage,Telugu,మా వీధిలో వోల్టేజ్ చాలా తక్కువగా ఉంది.,Mock local landmark,Medium,Under investigation,EVT-0082,SYNTHETIC RECENT; candidate relationship only
+CMP-00507,2026-12-21,CUST-0014,KUR-MTR-000014,Bank Colony,KUR-F02-T02,KUR-F02,Low voltage,Romanised Telugu,Maa street lo voltage chala takkuva ga undi.,Mock local landmark,Medium,Under investigation,EVT-0082,SYNTHETIC RECENT; candidate relationship only
+CMP-00508,2026-12-21,CUST-0030,KUR-MTR-000030,Joharapuram,KUR-F02-T02,KUR-F02,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0082,SYNTHETIC RECENT; candidate relationship only
+CMP-00509,2026-12-20,CUST-0105,KUR-MTR-000105,Dinnedevarapadu,KUR-F03-T03,KUR-F03,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0083,SYNTHETIC RECENT; candidate relationship only
+CMP-00510,2026-12-20,CUST-0106,KUR-MTR-000106,N R Peta,KUR-F03-T03,KUR-F03,No electricity,Telugu,మా వీధిలో కరెంట్ లేదు.,Mock local landmark,High,Under investigation,EVT-0083,SYNTHETIC RECENT; candidate relationship only
+CMP-00511,2026-12-20,CUST-0107,KUR-MTR-000107,Nannur,KUR-F03-T03,KUR-F03,No electricity,Romanised Telugu,Maa street lo current ledhu.,Mock local landmark,High,Under investigation,EVT-0083,SYNTHETIC RECENT; candidate relationship only
+CMP-00512,2026-12-20,CUST-0123,KUR-MTR-000123,Ulindakonda,KUR-F03-T03,KUR-F03,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0083,SYNTHETIC RECENT; candidate relationship only
+CMP-00513,2026-12-19,CUST-0110,KUR-MTR-000110,Bank Colony,KUR-F04-T01,KUR-F04,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0084,SYNTHETIC RECENT; candidate relationship only
+CMP-00514,2026-12-19,CUST-0117,KUR-MTR-000117,C Camp,KUR-F04-T01,KUR-F04,Low voltage,Telugu,మా వీధిలో వోల్టేజ్ చాలా తక్కువగా ఉంది.,Mock local landmark,Medium,Under investigation,EVT-0084,SYNTHETIC RECENT; candidate relationship only
+CMP-00515,2026-12-19,CUST-0118,KUR-MTR-000118,Ulindakonda,KUR-F04-T01,KUR-F04,Low voltage,Romanised Telugu,Maa street lo voltage chala takkuva ga undi.,Mock local landmark,Medium,Under investigation,EVT-0084,SYNTHETIC RECENT; candidate relationship only
+CMP-00516,2026-12-19,CUST-0119,KUR-MTR-000119,Old Town,KUR-F04-T01,KUR-F04,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0084,SYNTHETIC RECENT; candidate relationship only
+CMP-00517,2026-12-18,CUST-0201,KUR-MTR-000201,Venkataramana Colony,KUR-F05-T02,KUR-F05,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0085,SYNTHETIC RECENT; candidate relationship only
+CMP-00518,2026-12-18,CUST-0202,KUR-MTR-000202,Budhwarpet,KUR-F05-T02,KUR-F05,No electricity,Telugu,మా వీధిలో కరెంట్ లేదు.,Mock local landmark,High,Under investigation,EVT-0085,SYNTHETIC RECENT; candidate relationship only
+CMP-00519,2026-12-18,CUST-0203,KUR-MTR-000203,Nannur,KUR-F05-T02,KUR-F05,No electricity,Romanised Telugu,Maa street lo current ledhu.,Mock local landmark,High,Under investigation,EVT-0085,SYNTHETIC RECENT; candidate relationship only
+CMP-00520,2026-12-18,CUST-0220,KUR-MTR-000220,Bank Colony,KUR-F05-T02,KUR-F05,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0085,SYNTHETIC RECENT; candidate relationship only
+CMP-00521,2026-12-22,CUST-0213,KUR-MTR-000213,Budhwarpet,KUR-F06-T03,KUR-F06,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0086,SYNTHETIC RECENT; candidate relationship only
+CMP-00522,2026-12-22,CUST-0214,KUR-MTR-000214,Kodumur,KUR-F06-T03,KUR-F06,Low voltage,Telugu,మా వీధిలో వోల్టేజ్ చాలా తక్కువగా ఉంది.,Mock local landmark,Medium,Under investigation,EVT-0086,SYNTHETIC RECENT; candidate relationship only
+CMP-00523,2026-12-22,CUST-0215,KUR-MTR-000215,Yemmiganur Road Area,KUR-F06-T03,KUR-F06,Low voltage,Romanised Telugu,Maa street lo voltage chala takkuva ga undi.,Mock local landmark,Medium,Under investigation,EVT-0086,SYNTHETIC RECENT; candidate relationship only
+CMP-00524,2026-12-22,CUST-0231,KUR-MTR-000231,Budhwarpet,KUR-F06-T03,KUR-F06,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0086,SYNTHETIC RECENT; candidate relationship only
+CMP-00525,2026-12-21,CUST-0306,KUR-MTR-000306,Ulindakonda,KUR-F07-T01,KUR-F07,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0087,SYNTHETIC RECENT; candidate relationship only
+CMP-00526,2026-12-21,CUST-0307,KUR-MTR-000307,N R Peta,KUR-F07-T01,KUR-F07,No electricity,Telugu,మా వీధిలో కరెంట్ లేదు.,Mock local landmark,High,Under investigation,EVT-0087,SYNTHETIC RECENT; candidate relationship only
+CMP-00527,2026-12-21,CUST-0308,KUR-MTR-000308,Dinnedevarapadu,KUR-F07-T01,KUR-F07,No electricity,Romanised Telugu,Maa street lo current ledhu.,Mock local landmark,High,Under investigation,EVT-0087,SYNTHETIC RECENT; candidate relationship only
+CMP-00528,2026-12-21,CUST-0324,KUR-MTR-000324,Yemmiganur Road Area,KUR-F07-T01,KUR-F07,No electricity,English,There is no electricity in our street.,Mock local landmark,High,Under investigation,EVT-0087,SYNTHETIC RECENT; candidate relationship only
+CMP-00529,2026-12-20,CUST-0310,KUR-MTR-000310,Kodumur,KUR-F08-T02,KUR-F08,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0088,SYNTHETIC RECENT; candidate relationship only
+CMP-00530,2026-12-20,CUST-0311,KUR-MTR-000311,Ashok Nagar,KUR-F08-T02,KUR-F08,Low voltage,Telugu,మా వీధిలో వోల్టేజ్ చాలా తక్కువగా ఉంది.,Mock local landmark,Medium,Under investigation,EVT-0088,SYNTHETIC RECENT; candidate relationship only
+CMP-00531,2026-12-20,CUST-0318,KUR-MTR-000318,Ashok Nagar,KUR-F08-T02,KUR-F08,Low voltage,Romanised Telugu,Maa street lo voltage chala takkuva ga undi.,Mock local landmark,Medium,Under investigation,EVT-0088,SYNTHETIC RECENT; candidate relationship only
+CMP-00532,2026-12-20,CUST-0319,KUR-MTR-000319,Panchalingala,KUR-F08-T02,KUR-F08,Low voltage,English,Voltage is low in our street.,Mock local landmark,Medium,Under investigation,EVT-0088,SYNTHETIC RECENT; candidate relationship only

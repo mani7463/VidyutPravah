@@ -1,0 +1,8 @@
+rule_id,topic,mock_policy_text,source_reference,approval_required,verification_status
+POL01,Operating limits,Prototype risk labels: LOW <70%; MEDIUM 70-<90%; HIGH >=90% utilisation; compare kVA to rated kVA.,Prototype assumption; SRC02,True,MOCK NOT OFFICIAL
+POL02,Complaint clustering,"Candidate clusters require joint time, area and asset evidence; semantic similarity does not prove common fault.",SRC02,True,MOCK NOT OFFICIAL
+POL03,Verification,Use only matching authorised field evidence to confirm restoration. A planned notice or unmatched note is insufficient.,SRC02,True,MOCK NOT OFFICIAL
+POL04,Crew coordination,Recommend qualified available staff; explicitly require supervisor review before dispatch.,SRC02; Staff_Inspection_Guidance,True,MOCK NOT OFFICIAL
+POL05,Consumer communications,"Draft messages only, do not send automatically or expose contact details.",SRC02,True,MOCK NOT OFFICIAL
+POL06,Access and anomaly,"Mask private records; anomalous readings require investigation, not allegations. Risk agent receives only telemetry and asset data.",SRC02,True,MOCK NOT OFFICIAL
+POL07,Electricity infrastructure,"Prototype is read-only; no electrical switching, live integration or account changes.",SRC02,True,MOCK NOT OFFICIAL

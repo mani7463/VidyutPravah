@@ -1,0 +1,9 @@
+substation_no,feeder_no,rated_capacity_kva,operating_limit_pct,network_status,note
+KUR-SS-01,KUR-F01,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-01,KUR-F02,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-02,KUR-F03,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-02,KUR-F04,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-03,KUR-F05,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-03,KUR-F06,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-04,KUR-F07,2500,90,In service,Synthetic capacity; replace with verified utility data
+KUR-SS-04,KUR-F08,2500,90,In service,Synthetic capacity; replace with verified utility data

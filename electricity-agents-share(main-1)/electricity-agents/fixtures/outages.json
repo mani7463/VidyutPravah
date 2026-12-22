@@ -1,0 +1,44 @@
+[
+  {
+    "outage_id": "OUT-2026-001",
+    "asset_id": "TX-NORTH-201",
+    "zone": "North",
+    "affected_customers": 920,
+    "severity": "critical",
+    "status": "detected",
+    "cause": "Suspected thermal overload and incipient winding fault",
+    "started_at": "2026-12-22T08:18:00+00:00",
+    "estimated_restoration_at": null,
+    "restored_at": null,
+    "assigned_crew_id": null,
+    "related_complaint_ids": ["CMP-1001", "CMP-1002", "CMP-1003"]
+  },
+  {
+    "outage_id": "OUT-2026-002",
+    "asset_id": "TX-IND-101",
+    "zone": "Industrial",
+    "affected_customers": 410,
+    "severity": "high",
+    "status": "crew_assigned",
+    "cause": "Phase imbalance trip on feeder protection relay",
+    "started_at": "2026-12-22T07:42:00+00:00",
+    "estimated_restoration_at": "2026-12-22T11:30:00+00:00",
+    "restored_at": null,
+    "assigned_crew_id": "CREW-IND-03",
+    "related_complaint_ids": ["CMP-1006"]
+  },
+  {
+    "outage_id": "OUT-2026-003",
+    "asset_id": "TX-NORTH-101",
+    "zone": "North",
+    "affected_customers": 310,
+    "severity": "medium",
+    "status": "restored",
+    "cause": "Bird fault cleared automatically after breaker reclose",
+    "started_at": "2026-12-20T14:10:00+00:00",
+    "estimated_restoration_at": "2026-12-20T15:30:00+00:00",
+    "restored_at": "2026-12-20T15:05:00+00:00",
+    "assigned_crew_id": "CREW-LINE-04",
+    "related_complaint_ids": []
+  }
+]

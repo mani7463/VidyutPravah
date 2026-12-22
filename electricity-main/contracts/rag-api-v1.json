@@ -1,0 +1,30 @@
+{
+  "contract": "electricity-rag-api",
+  "version": "1.0.0",
+  "default_local_url": "http://localhost:8002",
+  "docker_dns_url": "http://rag:8002",
+  "auth_header": "X-Service-Token",
+  "endpoints": {
+    "GET /health": {
+      "description": "Readiness probe returning vector store and embedding model info."
+    },
+    "POST /v1/retrieve": {
+      "description": "Semantic + keyword (when ready) passage retrieval with metadata filtering and stable citation fields.",
+      "request_example": {
+        "query": "feeder operating limits and escalation rules",
+        "locale": "en",
+        "top_k": 5,
+        "approved_only": true,
+        "document_type": "operating_limits",
+        "asset_scope": "F01"
+      },
+      "response_example_ref": "mock_fixtures/rag_retrieve_response.json"
+    },
+    "POST /v1/query": {
+      "description": "Optional grounded generation returning identical validated citations; no source -> no authoritative conclusion."
+    },
+    "POST /v1/ingest": {
+      "description": "Admin-only document ingestion endpoint."
+    }
+  }
+}

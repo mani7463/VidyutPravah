@@ -1,0 +1,33 @@
+item,description
+Purpose,Synthetic prototype data for an electricity distribution decision-support hackathon.
+Geography,"Kurnool-area labels are illustrative. No real consumer, phone, meter, feeder, substation or transformer records are included."
+Accuracy,"No 90% accuracy is guaranteed. Model performance must be measured on a held-out, labelled test set."
+Phone numbers,Phone fields are deliberately invalid placeholders beginning with zeros; do not use for contact.
+Consumer mapping,The substation/feeder/transformer topology is invented for the prototype. It is internally linked but not an actual APSPDCL network map.
+Energy units,daily/weekly/monthly_energy_kwh are energy values. kW is power; kVA is apparent power and commonly used for transformer ratings.
+Daily data,90 days of synthetic daily energy per meter; weekly and monthly summaries are calculated from this daily data.
+Forecasting limitation,"Daily totals support daily/weekly forecasts. For true hourly peak forecasting, add timestamped 15-minute or hourly meter/feeder readings."
+Outage labels,"Fault causes and statuses are synthetic scenario labels, not verified engineering diagnoses."
+Weather,Weather records are synthetic and do not represent observed Kurnool weather.
+Use,"Use for UI development, pipeline testing, demonstrations and model prototyping only. Replace with authorised utility data before operational use."
+Staff,"Synthetic staff master roster: staff ID, name, role, placeholder phone, home substation, primary feeder, status and default shift. All identities and phone values are fictional placeholders."
+Staff_Area_Assignments,"Synthetic staff-to-area/network assignment mapping. Includes assigned substation, area labels, feeder, transformer IDs/count, distribution feeder/line reference, paired replacement staff and approximate consumers in the feeder."
+Staff_Shift_Roster,Synthetic shift and availability data to support inspection planning. It is not an authoritative duty roster and must not trigger automatic dispatch.
+Staff data limitations,"No actual employee directory, contact list, transmission-line inventory, crew qualification register or verified geographic service boundaries were present in the source workbook. New staff records and assignments are illustrative only."
+Line terminology,This dataset covers electricity distribution. The assignment field uses distribution feeder/line references. Do not label these as high-voltage transmission lines; add a separate Transmission_Lines table only if verified transmission assets are supplied.
+Staff replacement logic,"Each feeder has a paired primary and relief staff member in this synthetic dataset. The replacement is a coverage suggestion, not an automatic substitution or dispatch instruction."
+CURRENT VERSION / cutoff,2026-12-22 IST; all measurements including whole-day Dec 22 are synthetic. Original sheets and source rows retained.
+Daily_Usage_90D (legacy name),"Now 183 consecutive days: 2026-06-23 to 2026-12-22, 400 meters. Original 90 days preserved; generated dates appended; sort by reading_date and meter_no for ML."
+Weekly_Usage and Monthly_Usage,Original 90-day summaries preserved for provenance. Use Weekly_Usage_Current and Monthly_Usage_Current for recomputed 183-day summaries. First/last partial periods carry days_in_period.
+Transformer_Load_Daily,Sample consumer aggregate; original and extended legacy peak utilisation assumes unity PF and sums noncoincident individual peaks. Not valid as measured coincident demand.
+Feeder_Load_Hourly / DT_Telemetry_Daily,Separate mock full-asset simulation; 8 feeders and 24 DTs. Aggregates simultaneous simulated hourly transformer power; assumed PF 0.92. The 400 sample consumers are not the actual whole asset population.
+Forecasting,"Train chronological splits on Feeder_Load_Hourly, use hour/day/weather/lag features; derive 24-hour/7-day/30-day forecasts and residual intervals. Do not train on expected scenario labels."
+Risk,"Mock threshold: LOW <70%, MEDIUM 70-<90%, HIGH >=90% of rated kVA. Actual operating limits require utility approval."
+Field verification,Only matching mock authorised field reports support mock confirmed restoration. Original Resolved/Restored labels alone are not proof.
+Staff,"Three qualification levels added to Staff; full mapped area labels appended to Staff_Area_Assignments. Coverage lists are synthetic, replacement skills/availability must be checked."
+F-12 scenario,"Four transformer and 1,850 consumer aggregate counts are separate PS test fixtures; exclude them from the 8-feeder / 400-consumer network totals and ML training."
+Current complaint/event sheets,Original 500 complaints and 80 events preserved; 32 recent complaints and 8 recent events appended. Review source links in Complaint_Review.
+Public reference,"Data_Provenance records sources checked; no real-time feeder, staff, consumer or transformer measurements were accessed or verified."
+Testing,Evaluation_Test_Cases contains expected outcomes; all NOT RUN. Not evidence of 16/20 success.
+RAG,"Mock_RAG_Rules is prototype policy seed material, not official utility operating procedures. Replace with authorised and versioned documents."
+Import order,"Substations, Feeders, Transformers, Consumers_400, Staff, Staff_Area_Assignments, Crew_Skills, Roster_Current, readings, events, complaints, maintenance, inspection/evidence. Primary keys are IDs; time series use asset ID + timestamp/date."

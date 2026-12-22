@@ -1,0 +1,12 @@
+.env
+*.env.local
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.cache/
+models/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,47 @@
+{
+  "request_id": "req-mock-forecast-001",
+  "asset_id": "F01",
+  "status": "needs_review",
+  "verified_facts": [
+    {
+      "fact": "Mock fixture: rated capacity and telemetry will be read from Main /internal/v1 once seeded.",
+      "source": "contracts/mock_fixtures/agent_run_forecast.json",
+      "verification_status": "mock_fixture"
+    }
+  ],
+  "predictions": [
+    {
+      "asset_id": "F01",
+      "horizon": "24h",
+      "model_version": "mock-fixture-v1",
+      "predicted_peak_kva": 820.0,
+      "rated_capacity_kva": 1000.0,
+      "predicted_peak_utilisation_pct": 82.0,
+      "risk_level": "MEDIUM",
+      "risk_threshold_source": "synthetic_seed_mock_config_70_90",
+      "is_prediction": true
+    }
+  ],
+  "recommendations": [
+    {
+      "action": "Review peak load interval and compare against approved operating limits before scheduling work.",
+      "requires_human_approval": true,
+      "auto_dispatch": false
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "prediction",
+      "id": "PRED-MOCK-F01",
+      "source": "mock fixture (not a trained model run)",
+      "observed_at": null,
+      "last_verified_at": null,
+      "verification_status": "mock_fixture"
+    }
+  ],
+  "citations": [],
+  "warnings": [
+    "Illustrative mock forecast fixture only; not a real model prediction."
+  ],
+  "requires_review": true
+}

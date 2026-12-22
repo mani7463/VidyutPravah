@@ -1,0 +1,21 @@
+evidence_id,source_table,source_record_id,related_event_or_case,asset_id,recorded_at_ist,last_verified_at_ist,verification_status,evidence_summary
+EVID-0001,Field_Inspection_Records,INS-001,EVT-0014,KUR-F01-T03,2026-09-05T15:00:00+05:30,2026-09-05T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0002,Field_Inspection_Records,INS-002,EVT-0081,KUR-F01-T01,2026-12-22T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0003,Field_Inspection_Records,INS-003,EVT-0006,KUR-F02-T03,2026-10-29T15:00:00+05:30,2026-10-29T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0004,Field_Inspection_Records,INS-004,EVT-0082,KUR-F02-T02,2026-12-22T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0005,Field_Inspection_Records,INS-005,EVT-0002,KUR-F03-T03,2026-10-10T15:00:00+05:30,2026-10-10T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0006,Field_Inspection_Records,INS-006,EVT-0083,KUR-F03-T03,2026-12-21T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0007,Field_Inspection_Records,INS-007,EVT-0044,KUR-F04-T02,2026-10-28T15:00:00+05:30,2026-10-28T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0008,Field_Inspection_Records,INS-008,EVT-0084,KUR-F04-T01,2026-12-20T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0009,Field_Inspection_Records,INS-009,EVT-0011,KUR-F05-T02,2026-11-26T15:00:00+05:30,2026-11-26T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0010,Field_Inspection_Records,INS-010,EVT-0085,KUR-F05-T02,2026-12-19T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0011,Field_Inspection_Records,INS-011,EVT-0025,KUR-F06-T03,2026-11-11T15:00:00+05:30,2026-11-11T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0012,Field_Inspection_Records,INS-012,EVT-0086,KUR-F06-T03,2026-12-22T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0013,Field_Inspection_Records,INS-013,EVT-0007,KUR-F07-T03,2026-11-09T15:00:00+05:30,2026-11-09T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0014,Field_Inspection_Records,INS-014,EVT-0087,KUR-F07-T01,2026-12-22T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+EVID-0015,Field_Inspection_Records,INS-015,EVT-0019,KUR-F08-T02,2026-09-18T15:00:00+05:30,2026-09-18T15:00:00+05:30,MOCK VERIFIED,"Synthetic training evidence, not actual report"
+EVID-0016,Field_Inspection_Records,INS-016,EVT-0088,KUR-F08-T02,2026-12-21T15:00:00+05:30,,UNVERIFIED,"Synthetic training evidence, not actual report"
+SC-E01,Scenario_F12_Evidence,SC-E01,PS-F12,F-12,2026-12-22T12:00:00+05:30,,"Forecast, not measured",Forecast 108% vs usual 82%; 1850 consumers / 4 transformers
+SC-E02,Scenario_F12_Evidence,SC-E02,PS-F12,T-04,2026-12-21T19:00:00+05:30,,Mock alert history,Repeated high-load alerts
+SC-E03,Scenario_F12_Evidence,SC-E03,PS-F12,T-02,2026-12-22T08:00:00+05:30,,Planned only,Notice covers Mock Village A only; work not verified
+SC-E04,Scenario_F12_Evidence,SC-E04,PS-F12,T-03,2026-12-20T15:00:00+05:30,,Stale / different asset,A different transformer T-03 was checked; no restoration evidence for T-04

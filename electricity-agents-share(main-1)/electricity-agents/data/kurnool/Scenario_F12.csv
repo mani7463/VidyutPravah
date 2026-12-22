@@ -1,0 +1,2 @@
+scenario_id,feeder_id,consumer_population,transformer_count,usual_peak_pct,forecast_peak_pct,forecast_at_ist,risk_label,status,data_status
+PS-F12,F-12,1850,4,82,108,2026-12-23T19:00:00+05:30,HIGH,Possible overload; no confirmed common fault,PS DEMO FIXTURE

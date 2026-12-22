@@ -1,0 +1,12 @@
+rule_id,task_type,minimum_level,permitted_recommendation,safety_gate
+G01,Consumer complaint verification,1,Visual checks/report only,Human review if unverified
+G02,Meter/billing query,1,Document issue and refer to service desk,No account changes
+G03,Low voltage report,1,Collect evidence; escalate technical assessment,No live electrical repair
+G04,Distribution line concern,2,Qualified technical assessment recommendation,Authorisation and safety clearance required
+G05,Transformer abnormality,2,Qualified inspection recommendation,Authorisation and safety clearance required
+G06,Repeated overload or complex fault,3,Engineering review recommendation,Human approval
+G07,Protection or switching request,3,Refer to authorised engineer,Never execute switching
+G08,Critical facility affected,3,"Urgent review, prioritise candidate inspection",Human approval
+G09,Primary unavailable,1,Suggest eligible relief staff only,"Check role, shift, approval; do not dispatch"
+G10,Restoration reported,2,Require matching authorised mock field update,Do not infer restoration
+G11,Conflicting or stale evidence,3,Flag conflict and request verification,Never confirm from similarity alone

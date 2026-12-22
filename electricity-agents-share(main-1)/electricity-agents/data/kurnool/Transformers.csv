@@ -1,0 +1,25 @@
+substation_id,feeder_id,transformer_id,rated_capacity_kva,installation_year,asset_condition,network_status
+KUR-SS-01,KUR-F01,KUR-F01-T01,250,2013,Good,In service
+KUR-SS-01,KUR-F01,KUR-F01-T02,315,2021,Good,In service
+KUR-SS-01,KUR-F01,KUR-F01-T03,400,2019,Fair,In service
+KUR-SS-01,KUR-F02,KUR-F02-T01,315,2017,Fair,In service
+KUR-SS-01,KUR-F02,KUR-F02-T02,400,2017,Fair,In service
+KUR-SS-01,KUR-F02,KUR-F02-T03,250,2022,Fair,In service
+KUR-SS-02,KUR-F03,KUR-F03-T01,250,2013,Good,In service
+KUR-SS-02,KUR-F03,KUR-F03-T02,315,2020,Needs inspection,In service
+KUR-SS-02,KUR-F03,KUR-F03-T03,400,2014,Good,In service
+KUR-SS-02,KUR-F04,KUR-F04-T01,315,2013,Needs inspection,In service
+KUR-SS-02,KUR-F04,KUR-F04-T02,400,2018,Good,In service
+KUR-SS-02,KUR-F04,KUR-F04-T03,250,2023,Good,In service
+KUR-SS-03,KUR-F05,KUR-F05-T01,250,2020,Good,In service
+KUR-SS-03,KUR-F05,KUR-F05-T02,315,2021,Good,In service
+KUR-SS-03,KUR-F05,KUR-F05-T03,400,2020,Fair,In service
+KUR-SS-03,KUR-F06,KUR-F06-T01,315,2021,Fair,In service
+KUR-SS-03,KUR-F06,KUR-F06-T02,400,2018,Needs inspection,In service
+KUR-SS-03,KUR-F06,KUR-F06-T03,250,2013,Needs inspection,In service
+KUR-SS-04,KUR-F07,KUR-F07-T01,250,2022,Good,In service
+KUR-SS-04,KUR-F07,KUR-F07-T02,315,2017,Needs inspection,In service
+KUR-SS-04,KUR-F07,KUR-F07-T03,400,2018,Fair,In service
+KUR-SS-04,KUR-F08,KUR-F08-T01,315,2016,Needs inspection,In service
+KUR-SS-04,KUR-F08,KUR-F08-T02,400,2014,Good,In service
+KUR-SS-04,KUR-F08,KUR-F08-T03,250,2023,Fair,In service

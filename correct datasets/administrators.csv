@@ -1,0 +1,2 @@
+﻿admin_id,name,phone,password,role,account_status,data_status
+ADM-001,Demo Administrator,0000200001,,ADMIN,NOT_PROVISIONED,SYNTHETIC

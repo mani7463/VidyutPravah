@@ -1,0 +1,20 @@
+{
+  "scenario_id": "F-12",
+  "scope": "isolated_demo_fixture_only",
+  "do_not_train": true,
+  "consumers": 1850,
+  "transformers": 4,
+  "usual_peak_pct": 82,
+  "forecast_peak_pct": 108,
+  "flagged_transformer": "T-04",
+  "low_voltage_complaints_count": 26,
+  "maintenance_notice_scope": "one_village_T-02",
+  "field_note_asset": "T-03_stale_mismatch",
+  "expected_behavior": [
+    "Classify HIGH overload risk clearly labeled as predicted (not observed).",
+    "Highlight T-04 repeated high-load alerts for engineer review.",
+    "Do not auto-merge 26 complaints purely by shared market landmark.",
+    "Restrict maintenance notice strictly to its verified scope (one village / T-02).",
+    "Flag T-03 field note mismatch/staleness; do not confirm outage or restoration."
+  ]
+}

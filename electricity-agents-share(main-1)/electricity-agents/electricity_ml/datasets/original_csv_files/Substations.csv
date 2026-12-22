@@ -1,0 +1,5 @@
+substation_id,substation_name,district,supply_level,feeder_count,transformer_count,sample_consumers,data_status
+KUR-SS-01,Mock Kurnool substation 01,Kurnool,33/11 kV (assumed),2,6,100,SYNTHETIC
+KUR-SS-02,Mock Kurnool substation 02,Kurnool,33/11 kV (assumed),2,6,100,SYNTHETIC
+KUR-SS-03,Mock Kurnool substation 03,Kurnool,33/11 kV (assumed),2,6,100,SYNTHETIC
+KUR-SS-04,Mock Kurnool substation 04,Kurnool,33/11 kV (assumed),2,6,100,SYNTHETIC

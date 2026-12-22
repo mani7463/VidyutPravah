@@ -1,0 +1,58 @@
+{
+  "full_grid_cycle": {
+    "method": "POST",
+    "path": "/api/v1/runs",
+    "body": {
+      "mode": "full_grid_cycle",
+      "asset_id": "TX-NORTH-201",
+      "horizon_hours": 24,
+      "auto_execute_safe_actions": false,
+      "requested_by": "ops-dashboard"
+    }
+  },
+  "auto_mode_query": {
+    "method": "POST",
+    "path": "/api/v1/runs",
+    "body": {
+      "mode": "auto",
+      "query": "Investigate burning smell complaint and overload risk at TX-NORTH-201 and recommend a crew dispatch",
+      "asset_id": "TX-NORTH-201",
+      "horizon_hours": 24
+    }
+  },
+  "demand_forecast": {
+    "method": "POST",
+    "path": "/api/v1/forecast/demand",
+    "body": {
+      "asset_id": "SUB-NORTH-01",
+      "horizon_hours": 24,
+      "humidity_pct": 58
+    }
+  },
+  "anomaly_detection": {
+    "method": "POST",
+    "path": "/api/v1/forecast/anomalies",
+    "body": {
+      "asset_id": "TX-NORTH-201",
+      "limit": 48,
+      "threshold": 0.6
+    }
+  },
+  "overload_risk": {
+    "method": "POST",
+    "path": "/api/v1/forecast/overload-risk",
+    "body": {
+      "asset_id": "TX-NORTH-201",
+      "horizon_hours": 24
+    }
+  },
+  "approve_action": {
+    "method": "POST",
+    "path": "/api/v1/runs/{run_id}/approvals/{approval_id}",
+    "body": {
+      "decision": "approved",
+      "decided_by": "grid-supervisor@utility.local",
+      "notes": "Verified hospital backup generator online before switching."
+    }
+  }
+}

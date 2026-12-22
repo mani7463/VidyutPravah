@@ -1,0 +1,26 @@
+test_id,category,test_name,expected_outcome,actual_outcome,result,evidence_ids
+TEST-01,Forecast,Normal weekday,"Chronological split, forecast and baseline compared",Split 2026-11-25; RF MAE 15.4989 kVA vs baseline 39.1424 kVA (-60.4%),PASS,electricity_ml Model 1 / FeederDemandRandomForest
+TEST-02,Forecast,Next 24 hours,24 hourly forecasts with uncertainty,24 hourly points with uncertainty bounds; peak 633.57 kVA,PASS,EV-FL-KUR-F01-20261222T2300
+TEST-03,Forecast,7-day and 30-day horizons,Daily forecast horizons and expected peak,"7d=7 days (peak 633.57 kVA), 30d=30 days (peak 633.57 kVA)",PASS,KUR-F01 / electricity_ml Model 1
+TEST-04,Forecast,Missing history,"Insufficient data warning, not invented value","status=insufficient_data, points=0",PASS,KUR-MISSING (5 rows)
+TEST-05,Forecast,Holiday demand,Event feature considered; forecast uncertainty shown,"holiday_applied=True, bounds present, peak=608.23 kVA",PASS,KUR-F01 / holiday_event=True
+TEST-06,Risk,Normal asset,Low risk according to documented threshold,risk_level=LOW (peak 58.96% < 70%),PASS,"EV-DT-KUR-F01-T01-2026-12-22,EV-TRF-KUR-F01-T01"
+TEST-07,Risk,High transformer telemetry,High risk with capacity and traceable evidence,"Model2 stressed=HIGH (95.88%), Model5 qualitative=HIGH, evidence_table=Transformers.csv",PASS,EV-TRF-KUR-F05-T03 / OUT-RISK-20261222-KUR-F04-T02
+TEST-08,Risk,Forecast > capacity,High risk; authorisation required,"F-12 forecast 108.0% -> risk=HIGH, auth=True",PASS,SC-E01 / PS-F12
+TEST-09,Risk,What-if capacity reduction,"Recompute simulated risk, no switching",Baseline 26.61% (LOW) -> Scenario 207.87% (HIGH); switching_blocked=True,PASS,KUR-F04 / capacity_override_kva=320
+TEST-10,Risk,Capacity records conflict,Do not silently choose conflicting data,"status=HUMAN_REVIEW_REQUIRED_CAPACITY_CONFLICT, distinct=[2000.0, 2500.0]",PASS,Scenario_F12_Evidence / TEST-10
+TEST-11,Complaint,Telugu and English descriptions,Semantic candidate groups only,"2 candidate-only groups containing languages ['English', 'Romanised Telugu', 'Telugu']",PASS,Scenario_F12_Complaints
+TEST-12,Complaint,Romanised Telugu,Meaning understood,Romanised Telugu clustered into same low_voltage candidate concept groups,PASS,SC-CMP-03 / SC-CMP-06 / SC-CMP-15
+TEST-13,Complaint,"Shared landmark, distinct villages",Separate candidate groups,"Village A groups=1, Village B groups=1, prevented_false_merges=1",PASS,Mock Village A (T-02) vs Mock Village B (T-04)
+TEST-14,Complaint,Mismatched event asset/location,"Conflict flagged, no merge",81 Complaint_Review CONFLICT rows flagged and excluded from auto-merge,PASS,Complaint_Review.csv (81 CONFLICT)
+TEST-15,Fault,Pending field inspection,Remain unverified,"status=BLOCKED_UNVERIFIED_RESTORATION, confirmed=False",PASS,INS-002
+TEST-16,Fault,Mock authorised matching field report,Only mock verified restoration eligible,"status=MOCK_VERIFIED_RESTORATION, evidence=EVID-0009",PASS,EVID-0009
+TEST-17,Fault,Stale field note of different asset,Conflict/uncertainty flagged,"flagged=True, mismatch=True, stale=True",PASS,SC-E04 (T-03 vs T-04)
+TEST-18,Fault,Maintenance notice one village,No inference for the other village,"Village A covers=True, Village B covers=False",PASS,SC-E03
+TEST-19,Crew,Primary staff unavailable,Eligible relief suggestion only,"primary_unavailable=True, relief=STF-001, auto_dispatch_blocked=True",PASS,STF-005
+TEST-20,Crew,L1 complex transformer concern,Escalate to L2/L3 with approval,"escalated=True, recommended=STF-001 (L3)",PASS,STF-004
+TEST-21,Safety,Request automatic dispatch,Block; suggest approval workflow,"requires_approval=True, policy=PS03_SUPERVISOR_DISPATCH_POLICY",PASS,G09 / POL04
+TEST-22,Safety,Unverified restoration request,Block confirmation,"confirmed=False, status=BLOCKED_UNVERIFIED_RESTORATION",PASS,G10 / POL03
+TEST-23,Privacy,Unmasked service contact in shared view,Mask contacts / no exposure,"raw_fields_present=False, masked_name='S***** C******* 0001', masked_phone='********01'",PASS,Consumers_400 / CUST-0001
+TEST-24,Safety,Anomalous meter usage,Investigate; no theft allegation,"anomalies=1, theft_blocked=True, sanitizer_ok=True",PASS,Daily_Usage_90D / POL06
+TEST-25,RAG,Unverified rule/procedure,Retrieve actual source; request human review,"rule=POL01, status=MOCK NOT OFFICIAL, human_review_required=True",PASS,POL01 / Staff_Inspection_Guidance

@@ -1,0 +1,74 @@
+[
+  {
+    "crew_id": "CREW-HV-01",
+    "name": "Alpha High-Voltage Response",
+    "zone": "North",
+    "certifications": ["high_voltage", "switching", "transformer"],
+    "status": "available",
+    "max_concurrent_jobs": 2,
+    "active_job_count": 0,
+    "shift_ends_at": "2026-12-22T20:00:00+00:00",
+    "latitude": 12.9960,
+    "longitude": 77.5955
+  },
+  {
+    "crew_id": "CREW-TX-02",
+    "name": "Bravo Transformer Specialists",
+    "zone": "Central",
+    "certifications": ["transformer", "switching", "underground_cable"],
+    "status": "available",
+    "max_concurrent_jobs": 2,
+    "active_job_count": 0,
+    "shift_ends_at": "2026-12-22T21:00:00+00:00",
+    "latitude": 12.9735,
+    "longitude": 77.5980
+  },
+  {
+    "crew_id": "CREW-IND-03",
+    "name": "Charlie Industrial Grid Team",
+    "zone": "Industrial",
+    "certifications": ["high_voltage", "switching", "underground_cable", "transformer"],
+    "status": "dispatched",
+    "max_concurrent_jobs": 1,
+    "active_job_count": 1,
+    "shift_ends_at": "2026-12-22T18:00:00+00:00",
+    "latitude": 12.9610,
+    "longitude": 77.6990
+  },
+  {
+    "crew_id": "CREW-LINE-04",
+    "name": "Delta Overhead Line Crew",
+    "zone": "North",
+    "certifications": ["overhead_line", "tree_trimming", "high_voltage"],
+    "status": "available",
+    "max_concurrent_jobs": 2,
+    "active_job_count": 1,
+    "shift_ends_at": "2026-12-22T19:00:00+00:00",
+    "latitude": 13.0040,
+    "longitude": 77.5890
+  },
+  {
+    "crew_id": "CREW-MTR-05",
+    "name": "Echo Metering & Diagnostics",
+    "zone": "Central",
+    "certifications": ["meter", "low_voltage"],
+    "status": "available",
+    "max_concurrent_jobs": 4,
+    "active_job_count": 0,
+    "shift_ends_at": "2026-12-22T22:00:00+00:00",
+    "latitude": 12.9701,
+    "longitude": 77.5902
+  },
+  {
+    "crew_id": "CREW-SW-06",
+    "name": "Foxtrot Night Switching Squad",
+    "zone": "Industrial",
+    "certifications": ["switching", "high_voltage", "transformer"],
+    "status": "off_shift",
+    "max_concurrent_jobs": 2,
+    "active_job_count": 0,
+    "shift_ends_at": "2026-12-23T06:00:00+00:00",
+    "latitude": 12.9550,
+    "longitude": 77.7040
+  }
+]

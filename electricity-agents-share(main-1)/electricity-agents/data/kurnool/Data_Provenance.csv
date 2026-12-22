@@ -1,0 +1,9 @@
+source_id,source_name,url_or_reference,checked_on,source_scope,use_in_dataset,data_class
+SRC01,Uploaded workbook,Kurnool_Synthetic_Electricity_Distribution_Dataset_Updated (1).xlsx,2026-12-22,Original 15 synthetic sheets,Retained original rows/values; extensions generated from source patterns,SYNTHETIC
+SRC02,Shared project PS explanation,https://chatgpt.com/share/6b2a1df6-aba8-83e8-9012-20826795fa45,2026-12-22,PS requirements and staff refinements,Three qualification levels; F-12 scenario and tests,PROJECT REQUIREMENTS (secondary explanation)
+SRC03,Shared dataset continuation,https://chatgpt.com/share/6b2a221b-b9f0-83ee-8a18-1dc05909ebda,2026-12-22,Preservation/current through Dec 22,Design specification,PROJECT REQUIREMENTS
+SRC04,CEA metering reports,https://www.cea.nic.in/reports/dashboardView?headingId=107&lang=en&subHeadingId=1001&subSubHeadingId=10103&title=Report+on+Feeders%2C+DTs+and+Consumers+Metering,2026-12-22,National metering status reports,Reference for asset categories; no Kurnool asset data imported,PUBLIC REFERENCE
+SRC05,Kurnool district government,https://kurnool.ap.gov.in/public-utility-category/electricity/,2026-12-22,Identifies APSPDCL utility,Geographical utility context only,PUBLIC REFERENCE
+SRC06,APSPDCL official portal,https://www.apspdcl.in/,2026-12-22,Consumer services and official utility information,Reference only; no private staff/customer details,PUBLIC REFERENCE
+SRC07,AP Vidyut Pravah FAQ,https://www.apvidyutpravah.in/faq.html,2026-12-22,"Describes demand, energy, outages and substation monitoring",Reference for field schema; no actual real-time telemetry extracted,PUBLIC REFERENCE
+SRC08,Simulation methodology,Deterministic seed 20261222,2026-12-22,"Consumer profiles, weather, hourly operational simulation",Not observed data; separate sample vs full-asset telemetry; PF 0.92 assumption,SYNTHETIC

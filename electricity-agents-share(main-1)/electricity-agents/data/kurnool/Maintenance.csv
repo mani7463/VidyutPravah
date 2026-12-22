@@ -1,0 +1,69 @@
+maintenance_id,scheduled_or_actual_date,substation_no,transformer_no,feeder_no,maintenance_type,maintenance_status,findings,data_status
+MAIN-0001,2026-10-13,KUR-SS-04,KUR-F07-T01,KUR-F07,Oil/condition check,Completed,Connection checked,SYNTHETIC
+MAIN-0002,2026-09-22,KUR-SS-02,KUR-F04-T01,KUR-F04,Inspection,Delayed,Connection checked,SYNTHETIC
+MAIN-0003,2026-11-12,KUR-SS-04,KUR-F08-T03,KUR-F08,Repair,Planned,Condition requires review,SYNTHETIC
+MAIN-0004,2026-09-22,KUR-SS-04,KUR-F07-T01,KUR-F07,Inspection,Delayed,Connection checked,SYNTHETIC
+MAIN-0005,2026-11-19,KUR-SS-04,KUR-F08-T03,KUR-F08,Inspection,Completed,Condition requires review,SYNTHETIC
+MAIN-0006,2026-09-17,KUR-SS-01,KUR-F01-T03,KUR-F01,Inspection,Completed,Connection checked,SYNTHETIC
+MAIN-0007,2026-11-18,KUR-SS-01,KUR-F02-T02,KUR-F02,Repair,Completed,Connection checked,SYNTHETIC
+MAIN-0008,2026-09-15,KUR-SS-01,KUR-F01-T01,KUR-F01,Preventive maintenance,Delayed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0009,2026-10-28,KUR-SS-04,KUR-F08-T01,KUR-F08,Repair,Planned,Connection checked,SYNTHETIC
+MAIN-0010,2026-10-01,KUR-SS-04,KUR-F08-T02,KUR-F08,Oil/condition check,Planned,No issue observed,SYNTHETIC
+MAIN-0011,2026-09-11,KUR-SS-02,KUR-F04-T02,KUR-F04,Preventive maintenance,Delayed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0012,2026-10-23,KUR-SS-03,KUR-F06-T01,KUR-F06,Oil/condition check,Planned,Condition requires review,SYNTHETIC
+MAIN-0013,2026-11-21,KUR-SS-04,KUR-F08-T03,KUR-F08,Preventive maintenance,Planned,Connection checked,SYNTHETIC
+MAIN-0014,2026-11-22,KUR-SS-01,KUR-F01-T02,KUR-F01,Repair,Planned,No issue observed,SYNTHETIC
+MAIN-0015,2026-10-30,KUR-SS-01,KUR-F02-T03,KUR-F02,Oil/condition check,Completed,Connection checked,SYNTHETIC
+MAIN-0016,2026-11-08,KUR-SS-03,KUR-F06-T01,KUR-F06,Preventive maintenance,Completed,Condition requires review,SYNTHETIC
+MAIN-0017,2026-10-04,KUR-SS-03,KUR-F06-T01,KUR-F06,Preventive maintenance,Delayed,Condition requires review,SYNTHETIC
+MAIN-0018,2026-10-07,KUR-SS-01,KUR-F01-T01,KUR-F01,Oil/condition check,Completed,Connection checked,SYNTHETIC
+MAIN-0019,2026-11-27,KUR-SS-03,KUR-F06-T02,KUR-F06,Inspection,Planned,Connection checked,SYNTHETIC
+MAIN-0020,2026-11-18,KUR-SS-03,KUR-F05-T02,KUR-F05,Repair,Completed,Connection checked,SYNTHETIC
+MAIN-0021,2026-09-13,KUR-SS-02,KUR-F03-T03,KUR-F03,Repair,Delayed,Condition requires review,SYNTHETIC
+MAIN-0022,2026-11-26,KUR-SS-03,KUR-F05-T03,KUR-F05,Preventive maintenance,Delayed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0023,2026-10-14,KUR-SS-03,KUR-F06-T02,KUR-F06,Preventive maintenance,Completed,No issue observed,SYNTHETIC
+MAIN-0024,2026-09-02,KUR-SS-04,KUR-F08-T01,KUR-F08,Inspection,Planned,Condition requires review,SYNTHETIC
+MAIN-0025,2026-11-07,KUR-SS-01,KUR-F02-T01,KUR-F02,Inspection,Delayed,Condition requires review,SYNTHETIC
+MAIN-0026,2026-09-29,KUR-SS-02,KUR-F04-T03,KUR-F04,Repair,Completed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0027,2026-09-04,KUR-SS-01,KUR-F01-T02,KUR-F01,Inspection,Planned,Heating signs - follow-up required,SYNTHETIC
+MAIN-0028,2026-11-21,KUR-SS-04,KUR-F07-T02,KUR-F07,Inspection,Delayed,No issue observed,SYNTHETIC
+MAIN-0029,2026-11-17,KUR-SS-01,KUR-F01-T03,KUR-F01,Preventive maintenance,Completed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0030,2026-11-29,KUR-SS-01,KUR-F02-T01,KUR-F02,Preventive maintenance,Completed,Connection checked,SYNTHETIC
+MAIN-0031,2026-11-24,KUR-SS-03,KUR-F05-T03,KUR-F05,Inspection,Delayed,Condition requires review,SYNTHETIC
+MAIN-0032,2026-10-25,KUR-SS-02,KUR-F03-T03,KUR-F03,Repair,Completed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0033,2026-10-06,KUR-SS-01,KUR-F01-T03,KUR-F01,Inspection,Completed,Condition requires review,SYNTHETIC
+MAIN-0034,2026-09-08,KUR-SS-02,KUR-F04-T02,KUR-F04,Repair,Completed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0035,2026-09-09,KUR-SS-03,KUR-F05-T03,KUR-F05,Oil/condition check,Planned,Condition requires review,SYNTHETIC
+MAIN-0036,2026-11-22,KUR-SS-01,KUR-F02-T03,KUR-F02,Oil/condition check,Planned,Heating signs - follow-up required,SYNTHETIC
+MAIN-0037,2026-10-26,KUR-SS-03,KUR-F06-T03,KUR-F06,Preventive maintenance,Delayed,No issue observed,SYNTHETIC
+MAIN-0038,2026-10-04,KUR-SS-03,KUR-F05-T03,KUR-F05,Inspection,Planned,No issue observed,SYNTHETIC
+MAIN-0039,2026-11-13,KUR-SS-01,KUR-F01-T03,KUR-F01,Repair,Completed,No issue observed,SYNTHETIC
+MAIN-0040,2026-09-20,KUR-SS-03,KUR-F06-T01,KUR-F06,Inspection,Planned,Condition requires review,SYNTHETIC
+MAIN-0041,2026-09-20,KUR-SS-02,KUR-F03-T03,KUR-F03,Repair,Completed,No issue observed,SYNTHETIC
+MAIN-0042,2026-11-02,KUR-SS-03,KUR-F06-T02,KUR-F06,Oil/condition check,Completed,Condition requires review,SYNTHETIC
+MAIN-0043,2026-09-09,KUR-SS-04,KUR-F08-T03,KUR-F08,Preventive maintenance,Planned,Condition requires review,SYNTHETIC
+MAIN-0044,2026-11-01,KUR-SS-04,KUR-F08-T02,KUR-F08,Inspection,Delayed,Connection checked,SYNTHETIC
+MAIN-0045,2026-11-27,KUR-SS-02,KUR-F04-T02,KUR-F04,Repair,Completed,No issue observed,SYNTHETIC
+MAIN-0046,2026-11-22,KUR-SS-04,KUR-F07-T03,KUR-F07,Inspection,Completed,Connection checked,SYNTHETIC
+MAIN-0047,2026-10-29,KUR-SS-01,KUR-F01-T03,KUR-F01,Repair,Delayed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0048,2026-11-10,KUR-SS-01,KUR-F02-T03,KUR-F02,Inspection,Completed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0049,2026-11-29,KUR-SS-02,KUR-F04-T01,KUR-F04,Oil/condition check,Planned,Connection checked,SYNTHETIC
+MAIN-0050,2026-09-11,KUR-SS-03,KUR-F06-T01,KUR-F06,Oil/condition check,Delayed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0051,2026-09-05,KUR-SS-01,KUR-F02-T02,KUR-F02,Preventive maintenance,Planned,Heating signs - follow-up required,SYNTHETIC
+MAIN-0052,2026-10-20,KUR-SS-03,KUR-F06-T01,KUR-F06,Inspection,Delayed,Connection checked,SYNTHETIC
+MAIN-0053,2026-11-08,KUR-SS-03,KUR-F06-T01,KUR-F06,Oil/condition check,Planned,No issue observed,SYNTHETIC
+MAIN-0054,2026-09-08,KUR-SS-02,KUR-F04-T02,KUR-F04,Repair,Delayed,No issue observed,SYNTHETIC
+MAIN-0055,2026-09-16,KUR-SS-03,KUR-F05-T01,KUR-F05,Preventive maintenance,Delayed,Condition requires review,SYNTHETIC
+MAIN-0056,2026-11-08,KUR-SS-04,KUR-F08-T01,KUR-F08,Preventive maintenance,Delayed,Heating signs - follow-up required,SYNTHETIC
+MAIN-0057,2026-09-05,KUR-SS-01,KUR-F01-T03,KUR-F01,Preventive maintenance,Completed,No issue observed,SYNTHETIC
+MAIN-0058,2026-11-19,KUR-SS-03,KUR-F06-T01,KUR-F06,Inspection,Planned,Heating signs - follow-up required,SYNTHETIC
+MAIN-0059,2026-09-23,KUR-SS-01,KUR-F01-T01,KUR-F01,Inspection,Completed,No issue observed,SYNTHETIC
+MAIN-0060,2026-11-18,KUR-SS-03,KUR-F05-T03,KUR-F05,Preventive maintenance,Delayed,No issue observed,SYNTHETIC
+MAIN-0061,2026-12-23,KUR-SS-01,KUR-F01-T01,KUR-F01,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0062,2026-12-24,KUR-SS-01,KUR-F02-T02,KUR-F02,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0063,2026-12-25,KUR-SS-02,KUR-F03-T03,KUR-F03,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0064,2026-12-26,KUR-SS-02,KUR-F04-T01,KUR-F04,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0065,2026-12-27,KUR-SS-03,KUR-F05-T02,KUR-F05,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0066,2026-12-28,KUR-SS-03,KUR-F06-T03,KUR-F06,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0067,2026-12-29,KUR-SS-04,KUR-F07-T01,KUR-F07,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN
+MAIN-0068,2026-12-30,KUR-SS-04,KUR-F08-T02,KUR-F08,Inspection,Planned,No completed inspection; awaiting approval,SYNTHETIC PLAN

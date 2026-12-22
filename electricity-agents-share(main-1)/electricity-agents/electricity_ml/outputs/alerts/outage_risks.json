@@ -1,0 +1,1369 @@
+{
+  "disclaimer": "SIMULATED DEMONSTRATION: Results are generated from the provided synthetic Kurnool prototype dataset (cutoff 2026-12-22 IST) and are NOT verified real electricity-department measurements or operational switching instructions.",
+  "model_name": "EvidenceBasedOutageRiskEngine",
+  "model_version": "1.0.0",
+  "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+  "cutoff_date": "2026-12-22",
+  "recent_14d_weather_context": {
+    "lightning_days": 0,
+    "heavy_rain_days_ge_10mm": 0,
+    "high_wind_days_ge_25kmph": 0,
+    "high_temp_days_ge_35c": 0
+  },
+  "risk_distribution": {
+    "HIGH": 17,
+    "MEDIUM": 4,
+    "LOW": 3
+  },
+  "assessments": [
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F04-T01",
+      "asset_id": "KUR-F04-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 11,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 2,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 6,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F04-T01",
+        "EV-EVT-0084",
+        "EV-EVT-0080",
+        "EV-EVT-0054",
+        "EV-EVT-0063",
+        "EV-MAIN-0002",
+        "EV-INS-008",
+        "EV-CMP-00513",
+        "EV-CMP-00516",
+        "EV-CMP-00515"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F04-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 2 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 pending/unverified field inspection request(s). | Asset registry condition is 'Needs inspection'. | Candidate complaint cluster: 6 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F04",
+      "asset_condition": "Needs inspection",
+      "confirmed_event_ids": [
+        "EVT-0063"
+      ],
+      "suspected_event_ids": [
+        "EVT-0054",
+        "EVT-0057"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0084",
+        "EVT-0080"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0002"
+      ],
+      "pending_inspection_ids": [
+        "INS-008"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00513",
+        "CMP-00516",
+        "CMP-00515",
+        "CMP-00514",
+        "CMP-00252"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F03-T03",
+      "asset_id": "KUR-F03-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 10,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 6,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F03-T03",
+        "EV-EVT-0083",
+        "EV-EVT-0060",
+        "EV-EVT-0002",
+        "EV-EVT-0071",
+        "EV-MAIN-0021",
+        "EV-INS-006",
+        "EV-INS-005",
+        "EV-CMP-00512",
+        "EV-CMP-00509",
+        "EV-CMP-00510"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F03-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 1 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 pending/unverified field inspection request(s). | Candidate complaint cluster: 6 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F03",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0060"
+      ],
+      "suspected_event_ids": [
+        "EVT-0002"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0083",
+        "EVT-0071"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0021"
+      ],
+      "pending_inspection_ids": [
+        "INS-006"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00512",
+        "CMP-00509",
+        "CMP-00510",
+        "CMP-00511",
+        "CMP-00095"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F08-T02",
+      "asset_id": "KUR-F08-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 10,
+        "confirmed_unplanned_faults": 2,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 1,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 4,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F08-T02",
+        "EV-EVT-0088",
+        "EV-EVT-0051",
+        "EV-EVT-0061",
+        "EV-EVT-0019",
+        "EV-MAIN-0044",
+        "EV-INS-016",
+        "EV-INS-015",
+        "EV-CMP-00530",
+        "EV-CMP-00529",
+        "EV-CMP-00531"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F08-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "2 confirmed unplanned simulated fault event(s) on record. | 1 suspected event(s) \u2014 NOT confirmed faults. | 1 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 pending/unverified field inspection request(s). | Candidate complaint cluster: 4 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F08",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0051",
+        "EVT-0061"
+      ],
+      "suspected_event_ids": [
+        "EVT-0019"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0088"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0044"
+      ],
+      "pending_inspection_ids": [
+        "INS-016"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00530",
+        "CMP-00529",
+        "CMP-00531",
+        "CMP-00532"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F06-T03",
+      "asset_id": "KUR-F06-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 9,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 4,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 7,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F06-T03",
+        "EV-EVT-0086",
+        "EV-EVT-0025",
+        "EV-EVT-0058",
+        "EV-EVT-0059",
+        "EV-MAIN-0037",
+        "EV-INS-012",
+        "EV-INS-011",
+        "EV-CMP-00521",
+        "EV-CMP-00523",
+        "EV-CMP-00524"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F06-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 suspected event(s) \u2014 NOT confirmed faults. | 4 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 pending/unverified field inspection request(s). | Asset registry condition is 'Needs inspection'. | Candidate complaint cluster: 7 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F06",
+      "asset_condition": "Needs inspection",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0059"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0086",
+        "EVT-0025",
+        "EVT-0058",
+        "EVT-0001"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0037"
+      ],
+      "pending_inspection_ids": [
+        "INS-012"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00521",
+        "CMP-00523",
+        "CMP-00524",
+        "CMP-00522",
+        "CMP-00209"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F07-T02",
+      "asset_id": "KUR-F07-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 9,
+        "confirmed_unplanned_faults": 2,
+        "planned_maintenance_events": 0,
+        "suspected_events": 2,
+        "under_investigation_events": 1,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F07-T02",
+        "EV-EVT-0039",
+        "EV-EVT-0026",
+        "EV-EVT-0050",
+        "EV-EVT-0012",
+        "EV-MAIN-0028",
+        "EV-CMP-00251",
+        "EV-CMP-00116"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F07-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "2 confirmed unplanned simulated fault event(s) on record. | 2 suspected event(s) \u2014 NOT confirmed faults. | 1 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | Asset registry condition is 'Needs inspection'. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F07",
+      "asset_condition": "Needs inspection",
+      "confirmed_event_ids": [
+        "EVT-0039",
+        "EVT-0022"
+      ],
+      "suspected_event_ids": [
+        "EVT-0026",
+        "EVT-0012"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0050"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0028"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00251",
+        "CMP-00116"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F01-T01",
+      "asset_id": "KUR-F01-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 8,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 3,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 4,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F01-T01",
+        "EV-EVT-0081",
+        "EV-EVT-0074",
+        "EV-EVT-0010",
+        "EV-EVT-0073",
+        "EV-MAIN-0008",
+        "EV-INS-002",
+        "EV-CMP-00504",
+        "EV-CMP-00503",
+        "EV-CMP-00502"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F01-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 suspected event(s) \u2014 NOT confirmed faults. | 3 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 pending/unverified field inspection request(s). | Candidate complaint cluster: 4 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F01",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0074"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0081",
+        "EVT-0010",
+        "EVT-0073"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0008"
+      ],
+      "pending_inspection_ids": [
+        "INS-002"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00504",
+        "CMP-00503",
+        "CMP-00502",
+        "CMP-00501"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F02-T02",
+      "asset_id": "KUR-F02-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 8,
+        "confirmed_unplanned_faults": 4,
+        "planned_maintenance_events": 0,
+        "suspected_events": 2,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 5,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F02-T02",
+        "EV-EVT-0082",
+        "EV-EVT-0064",
+        "EV-EVT-0023",
+        "EV-EVT-0055",
+        "EV-INS-004",
+        "EV-CMP-00505",
+        "EV-CMP-00507",
+        "EV-CMP-00508"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F02-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "4 confirmed unplanned simulated fault event(s) on record. | 2 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 1 pending/unverified field inspection request(s). | Candidate complaint cluster: 5 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F02",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [
+        "EVT-0064",
+        "EVT-0023",
+        "EVT-0008",
+        "EVT-0076"
+      ],
+      "suspected_event_ids": [
+        "EVT-0055",
+        "EVT-0030"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0082",
+        "EVT-0079"
+      ],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [
+        "INS-004"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00505",
+        "CMP-00507",
+        "CMP-00508",
+        "CMP-00506",
+        "CMP-00468"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F05-T02",
+      "asset_id": "KUR-F05-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 8,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 2,
+        "suspected_events": 2,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 5,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F05-T02",
+        "EV-EVT-0085",
+        "EV-EVT-0011",
+        "EV-EVT-0047",
+        "EV-EVT-0046",
+        "EV-INS-010",
+        "EV-INS-009",
+        "EV-CMP-00520",
+        "EV-CMP-00519",
+        "EV-CMP-00518"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F05-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 2 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 1 pending/unverified field inspection request(s). | Candidate complaint cluster: 5 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F05",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0011"
+      ],
+      "suspected_event_ids": [
+        "EVT-0047",
+        "EVT-0042"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0085",
+        "EVT-0031"
+      ],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [
+        "INS-010"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00520",
+        "CMP-00519",
+        "CMP-00518",
+        "CMP-00517",
+        "CMP-00068"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F07-T01",
+      "asset_id": "KUR-F07-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 8,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 3,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 1,
+        "recent_30d_fault_complaints": 5,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F07-T01",
+        "EV-EVT-0087",
+        "EV-EVT-0017",
+        "EV-EVT-0013",
+        "EV-EVT-0062",
+        "EV-MAIN-0004",
+        "EV-INS-014",
+        "EV-CMP-00525",
+        "EV-CMP-00526",
+        "EV-CMP-00527"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F07-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 suspected event(s) \u2014 NOT confirmed faults. | 3 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 pending/unverified field inspection request(s). | Candidate complaint cluster: 5 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F07",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0062"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0087",
+        "EVT-0017",
+        "EVT-0013"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0004"
+      ],
+      "pending_inspection_ids": [
+        "INS-014"
+      ],
+      "recent_complaint_ids": [
+        "CMP-00525",
+        "CMP-00526",
+        "CMP-00527",
+        "CMP-00528",
+        "CMP-00277"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F03-T02",
+      "asset_id": "KUR-F03-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 7,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 1,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F03-T02",
+        "EV-EVT-0027",
+        "EV-EVT-0021",
+        "EV-EVT-0040",
+        "EV-CMP-00383",
+        "EV-CMP-00218"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F03-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 1 suspected event(s) \u2014 NOT confirmed faults. | 1 event(s) still under investigation. | Asset registry condition is 'Needs inspection'. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F03",
+      "asset_condition": "Needs inspection",
+      "confirmed_event_ids": [
+        "EVT-0040"
+      ],
+      "suspected_event_ids": [
+        "EVT-0027"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0021"
+      ],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00383",
+        "CMP-00218"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F06-T01",
+      "asset_id": "KUR-F06-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 7,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 2,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 3,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 1,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F06-T01",
+        "EV-EVT-0056",
+        "EV-EVT-0069",
+        "EV-EVT-0065",
+        "EV-EVT-0028",
+        "EV-MAIN-0052",
+        "EV-MAIN-0017",
+        "EV-CMP-00293"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F06-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 2 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 3 delayed maintenance record(s) in Maintenance.csv. | 1 fault-related complaint on this transformer in last 30 days (isolated; not a cluster).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F06",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [
+        "EVT-0065"
+      ],
+      "suspected_event_ids": [
+        "EVT-0069",
+        "EVT-0028"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0056",
+        "EVT-0005"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0052",
+        "MAIN-0017",
+        "MAIN-0050"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00293"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F04-T02",
+      "asset_id": "KUR-F04-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 6,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 2,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 2,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 0,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F04-T02",
+        "EV-EVT-0032",
+        "EV-EVT-0044",
+        "EV-EVT-0003",
+        "EV-EVT-0033",
+        "EV-MAIN-0011",
+        "EV-MAIN-0054",
+        "EV-INS-007"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F04-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 2 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 2 delayed maintenance record(s) in Maintenance.csv.",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F04",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0033"
+      ],
+      "suspected_event_ids": [
+        "EVT-0032",
+        "EVT-0020"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0044",
+        "EVT-0003"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0011",
+        "MAIN-0054"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": []
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F05-T01",
+      "asset_id": "KUR-F05-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 6,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 3,
+        "under_investigation_events": 2,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F05-T01",
+        "EV-EVT-0037",
+        "EV-EVT-0053",
+        "EV-EVT-0041",
+        "EV-EVT-0075",
+        "EV-MAIN-0055",
+        "EV-CMP-00315",
+        "EV-CMP-00165"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F05-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "3 suspected event(s) \u2014 NOT confirmed faults. | 2 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F05",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0041",
+        "EVT-0075",
+        "EVT-0066"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0037",
+        "EVT-0053"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0055"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00315",
+        "CMP-00165"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F08-T01",
+      "asset_id": "KUR-F08-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 6,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 0,
+        "under_investigation_events": 1,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F08-T01",
+        "EV-EVT-0036",
+        "EV-MAIN-0056",
+        "EV-CMP-00326",
+        "EV-CMP-00172"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F08-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | Asset registry condition is 'Needs inspection'. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F08",
+      "asset_condition": "Needs inspection",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [],
+      "under_investigation_event_ids": [
+        "EVT-0036"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0056"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00326",
+        "CMP-00172"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F01-T03",
+      "asset_id": "KUR-F01-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 5,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 3,
+        "under_investigation_events": 1,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 1,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F01-T03",
+        "EV-EVT-0035",
+        "EV-EVT-0018",
+        "EV-EVT-0078",
+        "EV-EVT-0014",
+        "EV-MAIN-0047",
+        "EV-INS-001",
+        "EV-CMP-00284"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F01-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "3 suspected event(s) \u2014 NOT confirmed faults. | 1 event(s) still under investigation. | 1 delayed maintenance record(s) in Maintenance.csv. | 1 fault-related complaint on this transformer in last 30 days (isolated; not a cluster).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F01",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0035",
+        "EVT-0018",
+        "EVT-0078"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0014"
+      ],
+      "delayed_maintenance_ids": [
+        "MAIN-0047"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00284"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F03-T01",
+      "asset_id": "KUR-F03-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 5,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 1,
+        "suspected_events": 1,
+        "under_investigation_events": 3,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 1,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F03-T01",
+        "EV-EVT-0043",
+        "EV-EVT-0068",
+        "EV-EVT-0049",
+        "EV-EVT-0016",
+        "EV-CMP-00030"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F03-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 1 suspected event(s) \u2014 NOT confirmed faults. | 3 event(s) still under investigation. | 1 fault-related complaint on this transformer in last 30 days (isolated; not a cluster).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F03",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0048"
+      ],
+      "suspected_event_ids": [
+        "EVT-0049"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0043",
+        "EVT-0068",
+        "EVT-0016"
+      ],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00030"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F04-T03",
+      "asset_id": "KUR-F04-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "HIGH",
+        "indicator_score_internal": 5,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 1,
+        "under_investigation_events": 1,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 1,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "HIGH",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F04-T03",
+        "EV-EVT-0009",
+        "EV-EVT-0024",
+        "EV-EVT-0029",
+        "EV-CMP-00186"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F04-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | 1 suspected event(s) \u2014 NOT confirmed faults. | 1 event(s) still under investigation. | 1 fault-related complaint on this transformer in last 30 days (isolated; not a cluster).",
+      "recommended_investigation": "Prioritise supervisor-approved field inspection and close pending verifications before escalating any unverified event.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F04",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0029"
+      ],
+      "suspected_event_ids": [
+        "EVT-0024"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0009"
+      ],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00186"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F01-T02",
+      "asset_id": "KUR-F01-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "MEDIUM",
+        "indicator_score_internal": 4,
+        "confirmed_unplanned_faults": 1,
+        "planned_maintenance_events": 0,
+        "suspected_events": 0,
+        "under_investigation_events": 0,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "MEDIUM",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F01-T02",
+        "EV-EVT-0072",
+        "EV-CMP-00104",
+        "EV-CMP-00147"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F01-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 confirmed unplanned simulated fault event(s) on record. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Monitor asset alongside upcoming maintenance schedule and verify any unconfirmed event records.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F01",
+      "asset_condition": "Good",
+      "confirmed_event_ids": [
+        "EVT-0072"
+      ],
+      "suspected_event_ids": [],
+      "under_investigation_event_ids": [],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00104",
+        "CMP-00147"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F02-T01",
+      "asset_id": "KUR-F02-T01",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "MEDIUM",
+        "indicator_score_internal": 4,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 0,
+        "under_investigation_events": 0,
+        "delayed_maintenance_count": 1,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "MEDIUM",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F02-T01",
+        "EV-MAIN-0025",
+        "EV-CMP-00231",
+        "EV-CMP-00392"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F02-T01",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 delayed maintenance record(s) in Maintenance.csv. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Monitor asset alongside upcoming maintenance schedule and verify any unconfirmed event records.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F02",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [],
+      "under_investigation_event_ids": [],
+      "delayed_maintenance_ids": [
+        "MAIN-0025"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00231",
+        "CMP-00392"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F07-T03",
+      "asset_id": "KUR-F07-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "MEDIUM",
+        "indicator_score_internal": 3,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 2,
+        "suspected_events": 1,
+        "under_investigation_events": 0,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "MEDIUM",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F07-T03",
+        "EV-EVT-0038",
+        "EV-EVT-0007",
+        "EV-INS-013",
+        "EV-CMP-00230",
+        "EV-CMP-00152"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F07-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "1 suspected event(s) \u2014 NOT confirmed faults. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Monitor asset alongside upcoming maintenance schedule and verify any unconfirmed event records.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F07",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0038"
+      ],
+      "under_investigation_event_ids": [],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00230",
+        "CMP-00152"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F08-T03",
+      "asset_id": "KUR-F08-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "MEDIUM",
+        "indicator_score_internal": 3,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 2,
+        "under_investigation_events": 0,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 2,
+        "complaint_cluster_candidate": true
+      },
+      "risk_level": "MEDIUM",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F08-T03",
+        "EV-EVT-0004",
+        "EV-EVT-0067",
+        "EV-CMP-00324",
+        "EV-CMP-00444"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F08-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "2 suspected event(s) \u2014 NOT confirmed faults. | Candidate complaint cluster: 2 fault-related complaints on this exact transformer in last 30 days (POL02 joint time+asset rule).",
+      "recommended_investigation": "Monitor asset alongside upcoming maintenance schedule and verify any unconfirmed event records.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F08",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0004",
+        "EVT-0067"
+      ],
+      "under_investigation_event_ids": [],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00324",
+        "CMP-00444"
+      ]
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F02-T03",
+      "asset_id": "KUR-F02-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "LOW",
+        "indicator_score_internal": 2,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 1,
+        "suspected_events": 2,
+        "under_investigation_events": 4,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 0,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "LOW",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F02-T03",
+        "EV-EVT-0015",
+        "EV-EVT-0045",
+        "EV-EVT-0077",
+        "EV-EVT-0034",
+        "EV-INS-003"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F02-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "2 suspected event(s) \u2014 NOT confirmed faults. | 4 event(s) still under investigation.",
+      "recommended_investigation": "Maintain routine inspection schedule.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F02",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [
+        "EVT-0034",
+        "EVT-0006"
+      ],
+      "under_investigation_event_ids": [
+        "EVT-0015",
+        "EVT-0077",
+        "EVT-0070",
+        "EVT-0052"
+      ],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": []
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F05-T03",
+      "asset_id": "KUR-F05-T03",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "LOW",
+        "indicator_score_internal": 2,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 0,
+        "under_investigation_events": 0,
+        "delayed_maintenance_count": 3,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 0,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "LOW",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F05-T03",
+        "EV-MAIN-0022",
+        "EV-MAIN-0031"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F05-T03",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "3 delayed maintenance record(s) in Maintenance.csv.",
+      "recommended_investigation": "Maintain routine inspection schedule.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F05",
+      "asset_condition": "Fair",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [],
+      "under_investigation_event_ids": [],
+      "delayed_maintenance_ids": [
+        "MAIN-0022",
+        "MAIN-0031",
+        "MAIN-0060"
+      ],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": []
+    },
+    {
+      "alert_id": "OUT-RISK-20261222-KUR-F06-T02",
+      "asset_id": "KUR-F06-T02",
+      "prediction_timestamp": "2026-12-22T15:00:00+05:30",
+      "prediction_result": {
+        "assessment_mode": "EVIDENCE-BASED QUALITATIVE RISK (NO CALIBRATED PROBABILITY)",
+        "qualitative_risk_level": "LOW",
+        "indicator_score_internal": 2,
+        "confirmed_unplanned_faults": 0,
+        "planned_maintenance_events": 0,
+        "suspected_events": 0,
+        "under_investigation_events": 0,
+        "delayed_maintenance_count": 0,
+        "pending_inspections_count": 0,
+        "recent_30d_fault_complaints": 1,
+        "complaint_cluster_candidate": false
+      },
+      "risk_level": "LOW",
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "supporting_evidence_ids": [
+        "EV-TRF-KUR-F06-T02",
+        "EV-CMP-00294"
+      ],
+      "original_source_table": "Outages_Faults.csv; Maintenance.csv; Field_Inspection_Records.csv; Complaints_500.csv; Weather_Daily.csv",
+      "original_source_record_id": "KUR-F06-T02",
+      "evidence_date": "2026-12-22",
+      "verification_status": "SIMULATED",
+      "explanation": "Asset registry condition is 'Needs inspection'. | 1 fault-related complaint on this transformer in last 30 days (isolated; not a cluster).",
+      "recommended_investigation": "Maintain routine inspection schedule.",
+      "uncertainty_or_limitations": "SIMULATED DEMONSTRATION: Qualitative triage only. Calibrated outage probabilities are intentionally withheld because only 17 synthetic confirmed unplanned faults exist without verified zero-outage monitoring coverage. Confirmed, suspected, and under-investigation events are kept strictly separate.",
+      "feeder_id": "KUR-F06",
+      "asset_condition": "Needs inspection",
+      "confirmed_event_ids": [],
+      "suspected_event_ids": [],
+      "under_investigation_event_ids": [],
+      "delayed_maintenance_ids": [],
+      "pending_inspection_ids": [],
+      "recent_complaint_ids": [
+        "CMP-00294"
+      ]
+    }
+  ]
+}

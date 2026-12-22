@@ -1,0 +1,70 @@
+# Standalone Docker Compose for `electricity-main` (Main API + Frontend + local PostgreSQL/pgvector)
+#
+# When `electricity-agents` (:8001) and `electricity-rag` (:8002) are added later as sibling
+# directories under D:\VidyutPravah\, create an integration compose file at the parent folder
+# (see Master Technical Specification p.23) using DNS names:
+#   http://main:8000  |  http://agents:8001  |  http://rag:8002  |  http://ollama:11434
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: vidyutpravah-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-vidyut_main}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_local_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-vidyutpravah}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5436}:5432"
+    volumes:
+      - vidyutpravah_pgdata:/var/lib/postgresql/data
+      - ./backend/migrations/init_schemas.sql:/docker-entrypoint-initdb.d/01-init-schemas.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-vidyut_main} -d ${POSTGRES_DB:-vidyutpravah}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  main-api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: vidyutpravah-main-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-vidyut_main}:${POSTGRES_PASSWORD:-change_me_local_dev}@postgres:5432/${POSTGRES_DB:-vidyutpravah}
+      USE_MOCK_SERVICES: ${USE_MOCK_SERVICES:-true}
+      AGENT_API_URL: ${AGENT_API_URL:-http://host.docker.internal:8001}
+      RAG_API_URL: ${RAG_API_URL:-http://host.docker.internal:8002}
+      INTERNAL_SERVICE_TOKEN: ${INTERNAL_SERVICE_TOKEN:-}
+      AGENT_SERVICE_TOKEN: ${AGENT_SERVICE_TOKEN:-}
+      RAG_SERVICE_TOKEN: ${RAG_SERVICE_TOKEN:-}
+      ENFORCE_INTERNAL_AUTH: ${ENFORCE_INTERNAL_AUTH:-false}
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./contracts:/contracts:ro
+      - ./data:/data:ro
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: vidyutpravah-frontend
+    restart: unless-stopped
+    depends_on:
+      - main-api
+    environment:
+      VITE_USE_DEMO_MODE: ${VITE_USE_DEMO_MODE:-true}
+      VITE_API_BASE_URL: /api/v1
+      VITE_DEV_PROXY_TARGET: http://main-api:8000
+    ports:
+      - "127.0.0.1:5173:5173"
+
+volumes:
+  vidyutpravah_pgdata:

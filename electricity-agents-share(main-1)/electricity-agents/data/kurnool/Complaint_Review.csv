@@ -1,0 +1,533 @@
+complaint_id,customer_id,source_event_id,consumer_mapping_matches,event_mapping_status,text_script,cluster_status,verification_rule,data_status
+CMP-00001,CUST-0097,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00002,CUST-0254,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00003,CUST-0271,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00004,CUST-0350,EVT-0028,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00005,CUST-0021,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00006,CUST-0206,EVT-0040,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00007,CUST-0041,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00008,CUST-0301,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00009,CUST-0358,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00010,CUST-0223,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00011,CUST-0337,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00012,CUST-0360,EVT-0017,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00013,CUST-0384,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00014,CUST-0140,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00015,CUST-0255,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00016,CUST-0189,EVT-0066,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00017,CUST-0002,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00018,CUST-0077,EVT-0032,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00019,CUST-0214,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00020,CUST-0062,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00021,CUST-0206,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00022,CUST-0005,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00023,CUST-0303,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00024,CUST-0210,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00025,CUST-0001,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00026,CUST-0054,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00027,CUST-0073,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00028,CUST-0359,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00029,CUST-0202,EVT-0034,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00030,CUST-0162,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00031,CUST-0232,EVT-0022,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00032,CUST-0231,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00033,CUST-0395,EVT-0039,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00034,CUST-0361,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00035,CUST-0047,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00036,CUST-0347,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00037,CUST-0282,EVT-0029,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00038,CUST-0067,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00039,CUST-0133,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00040,CUST-0066,EVT-0074,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00041,CUST-0222,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00042,CUST-0350,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00043,CUST-0144,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00044,CUST-0332,EVT-0050,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00045,CUST-0071,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00046,CUST-0196,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00047,CUST-0177,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00048,CUST-0014,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00049,CUST-0242,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00050,CUST-0127,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00051,CUST-0392,EVT-0041,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00052,CUST-0378,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00053,CUST-0291,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00054,CUST-0090,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00055,CUST-0011,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00056,CUST-0067,EVT-0019,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00057,CUST-0397,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00058,CUST-0173,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00059,CUST-0250,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00060,CUST-0115,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00061,CUST-0066,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00062,CUST-0395,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00063,CUST-0328,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00064,CUST-0122,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00065,CUST-0136,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00066,CUST-0369,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00067,CUST-0212,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00068,CUST-0246,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00069,CUST-0232,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00070,CUST-0038,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00071,CUST-0048,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00072,CUST-0335,EVT-0025,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00073,CUST-0210,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00074,CUST-0153,EVT-0047,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00075,CUST-0002,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00076,CUST-0103,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00077,CUST-0243,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00078,CUST-0339,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00079,CUST-0196,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00080,CUST-0116,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00081,CUST-0044,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00082,CUST-0284,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00083,CUST-0121,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00084,CUST-0258,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00085,CUST-0062,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00086,CUST-0065,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00087,CUST-0322,EVT-0072,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00088,CUST-0204,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00089,CUST-0359,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00090,CUST-0077,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00091,CUST-0052,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00092,CUST-0197,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00093,CUST-0089,EVT-0043,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00094,CUST-0354,EVT-0039,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00095,CUST-0160,EVT-0057,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00096,CUST-0397,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00097,CUST-0097,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00098,CUST-0029,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00099,CUST-0070,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00100,CUST-0103,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00101,CUST-0185,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00102,CUST-0326,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00103,CUST-0091,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00104,CUST-0084,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00105,CUST-0198,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00106,CUST-0138,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00107,CUST-0243,EVT-0040,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00108,CUST-0365,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00109,CUST-0236,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00110,CUST-0004,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00111,CUST-0153,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00112,CUST-0328,EVT-0067,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00113,CUST-0392,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00114,CUST-0370,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00115,CUST-0378,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00116,CUST-0327,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00117,CUST-0088,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00118,CUST-0242,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00119,CUST-0172,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00120,CUST-0216,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00121,CUST-0238,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00122,CUST-0242,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00123,CUST-0078,EVT-0024,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00124,CUST-0399,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00125,CUST-0003,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00126,CUST-0251,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00127,CUST-0207,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00128,CUST-0375,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00129,CUST-0321,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00130,CUST-0067,EVT-0006,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00131,CUST-0153,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00132,CUST-0352,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00133,CUST-0207,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00134,CUST-0302,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00135,CUST-0193,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00136,CUST-0339,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00137,CUST-0195,EVT-0002,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00138,CUST-0155,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00139,CUST-0319,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00140,CUST-0145,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00141,CUST-0268,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00142,CUST-0107,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00143,CUST-0344,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00144,CUST-0400,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00145,CUST-0234,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00146,CUST-0149,EVT-0006,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00147,CUST-0005,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00148,CUST-0184,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00149,CUST-0176,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00150,CUST-0354,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00151,CUST-0068,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00152,CUST-0303,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00153,CUST-0399,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00154,CUST-0250,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00155,CUST-0007,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00156,CUST-0343,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00157,CUST-0222,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00158,CUST-0077,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00159,CUST-0259,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00160,CUST-0165,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00161,CUST-0194,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00162,CUST-0046,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00163,CUST-0382,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00164,CUST-0286,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00165,CUST-0261,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00166,CUST-0187,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00167,CUST-0367,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00168,CUST-0002,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00169,CUST-0024,EVT-0079,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00170,CUST-0101,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00171,CUST-0056,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00172,CUST-0396,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00173,CUST-0256,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00174,CUST-0400,EVT-0077,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00175,CUST-0311,EVT-0044,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00176,CUST-0151,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00177,CUST-0360,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00178,CUST-0108,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00179,CUST-0364,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00180,CUST-0364,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00181,CUST-0274,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00182,CUST-0028,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00183,CUST-0350,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00184,CUST-0017,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00185,CUST-0288,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00186,CUST-0196,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00187,CUST-0007,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00188,CUST-0325,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00189,CUST-0398,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00190,CUST-0096,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00191,CUST-0285,EVT-0020,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00192,CUST-0021,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00193,CUST-0294,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00194,CUST-0095,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00195,CUST-0048,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00196,CUST-0112,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00197,CUST-0059,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00198,CUST-0021,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00199,CUST-0277,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00200,CUST-0250,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00201,CUST-0086,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00202,CUST-0108,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00203,CUST-0106,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00204,CUST-0013,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00205,CUST-0028,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00206,CUST-0209,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00207,CUST-0009,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00208,CUST-0388,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00209,CUST-0258,EVT-0057,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00210,CUST-0196,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00211,CUST-0070,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00212,CUST-0153,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00213,CUST-0064,EVT-0045,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00214,CUST-0109,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00215,CUST-0114,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00216,CUST-0385,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00217,CUST-0344,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00218,CUST-0183,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00219,CUST-0100,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00220,CUST-0079,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00221,CUST-0003,EVT-0047,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00222,CUST-0069,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00223,CUST-0184,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00224,CUST-0331,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00225,CUST-0135,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00226,CUST-0260,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00227,CUST-0019,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00228,CUST-0188,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00229,CUST-0238,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00230,CUST-0340,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00231,CUST-0092,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00232,CUST-0184,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00233,CUST-0022,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00234,CUST-0233,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00235,CUST-0135,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00236,CUST-0188,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00237,CUST-0115,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00238,CUST-0310,EVT-0036,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00239,CUST-0109,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00240,CUST-0213,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00241,CUST-0246,EVT-0017,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00242,CUST-0294,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00243,CUST-0294,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00244,CUST-0289,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00245,CUST-0230,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00246,CUST-0308,EVT-0044,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00247,CUST-0233,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00248,CUST-0068,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00249,CUST-0311,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00250,CUST-0273,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00251,CUST-0309,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00252,CUST-0190,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00253,CUST-0247,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00254,CUST-0218,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00255,CUST-0279,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00256,CUST-0296,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00257,CUST-0353,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00258,CUST-0219,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00259,CUST-0290,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00260,CUST-0286,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00261,CUST-0130,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00262,CUST-0338,EVT-0066,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00263,CUST-0206,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00264,CUST-0083,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00265,CUST-0308,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00266,CUST-0041,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00267,CUST-0365,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00268,CUST-0006,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00269,CUST-0262,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00270,CUST-0185,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00271,CUST-0181,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00272,CUST-0378,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00273,CUST-0178,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00274,CUST-0207,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00275,CUST-0287,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00276,CUST-0295,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00277,CUST-0388,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00278,CUST-0133,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00279,CUST-0212,EVT-0012,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00280,CUST-0205,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00281,CUST-0244,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00282,CUST-0350,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00283,CUST-0106,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00284,CUST-0062,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00285,CUST-0278,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00286,CUST-0295,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00287,CUST-0204,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00288,CUST-0277,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00289,CUST-0062,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00290,CUST-0007,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00291,CUST-0186,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00292,CUST-0138,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00293,CUST-0218,EVT-0024,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00294,CUST-0293,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00295,CUST-0285,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00296,CUST-0243,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00297,CUST-0323,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00298,CUST-0288,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00299,CUST-0031,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00300,CUST-0134,EVT-0016,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00301,CUST-0180,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00302,CUST-0400,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00303,CUST-0229,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00304,CUST-0328,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00305,CUST-0037,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00306,CUST-0364,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00307,CUST-0186,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00308,CUST-0095,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00309,CUST-0381,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00310,CUST-0053,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00311,CUST-0269,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00312,CUST-0044,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00313,CUST-0227,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00314,CUST-0018,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00315,CUST-0281,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00316,CUST-0324,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00317,CUST-0178,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00318,CUST-0188,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00319,CUST-0268,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00320,CUST-0353,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00321,CUST-0306,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00322,CUST-0224,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00323,CUST-0194,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00324,CUST-0314,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00325,CUST-0212,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00326,CUST-0317,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00327,CUST-0165,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00328,CUST-0145,EVT-0002,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00329,CUST-0253,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00330,CUST-0017,EVT-0061,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00331,CUST-0093,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00332,CUST-0227,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00333,CUST-0107,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00334,CUST-0323,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00335,CUST-0247,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00336,CUST-0058,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00337,CUST-0300,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00338,CUST-0080,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00339,CUST-0174,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00340,CUST-0360,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00341,CUST-0286,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00342,CUST-0011,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00343,CUST-0021,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00344,CUST-0098,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00345,CUST-0141,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00346,CUST-0231,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00347,CUST-0260,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00348,CUST-0398,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00349,CUST-0098,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00350,CUST-0166,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00351,CUST-0023,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00352,CUST-0249,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00353,CUST-0270,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00354,CUST-0114,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00355,CUST-0041,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00356,CUST-0189,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00357,CUST-0376,EVT-0030,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00358,CUST-0273,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00359,CUST-0292,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00360,CUST-0383,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00361,CUST-0219,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00362,CUST-0274,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00363,CUST-0191,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00364,CUST-0289,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00365,CUST-0185,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00366,CUST-0146,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00367,CUST-0154,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00368,CUST-0262,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00369,CUST-0236,EVT-0039,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00370,CUST-0048,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00371,CUST-0371,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00372,CUST-0154,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00373,CUST-0172,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00374,CUST-0324,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00375,CUST-0277,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00376,CUST-0079,EVT-0038,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00377,CUST-0202,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00378,CUST-0135,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00379,CUST-0247,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00380,CUST-0288,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00381,CUST-0137,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00382,CUST-0058,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00383,CUST-0165,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00384,CUST-0316,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00385,CUST-0120,EVT-0007,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00386,CUST-0125,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00387,CUST-0157,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00388,CUST-0105,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00389,CUST-0356,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00390,CUST-0131,EVT-0002,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00391,CUST-0035,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00392,CUST-0056,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00393,CUST-0364,EVT-0065,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00394,CUST-0235,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00395,CUST-0171,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00396,CUST-0182,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00397,CUST-0321,EVT-0051,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00398,CUST-0337,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00399,CUST-0294,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00400,CUST-0106,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00401,CUST-0071,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00402,CUST-0290,EVT-0019,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00403,CUST-0373,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00404,CUST-0327,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00405,CUST-0095,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00406,CUST-0119,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00407,CUST-0069,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00408,CUST-0095,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00409,CUST-0099,EVT-0026,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00410,CUST-0388,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00411,CUST-0235,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00412,CUST-0202,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00413,CUST-0267,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00414,CUST-0021,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00415,CUST-0150,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00416,CUST-0217,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00417,CUST-0331,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00418,CUST-0202,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00419,CUST-0303,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00420,CUST-0355,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00421,CUST-0047,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00422,CUST-0197,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00423,CUST-0023,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00424,CUST-0084,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00425,CUST-0158,EVT-0017,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00426,CUST-0104,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00427,CUST-0279,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00428,CUST-0302,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00429,CUST-0308,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00430,CUST-0026,EVT-0005,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00431,CUST-0342,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00432,CUST-0056,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00433,CUST-0234,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00434,CUST-0166,EVT-0018,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00435,CUST-0063,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00436,CUST-0357,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00437,CUST-0353,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00438,CUST-0133,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00439,CUST-0267,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00440,CUST-0363,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00441,CUST-0061,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00442,CUST-0171,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00443,CUST-0131,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00444,CUST-0393,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00445,CUST-0316,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00446,CUST-0019,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00447,CUST-0275,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00448,CUST-0348,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00449,CUST-0182,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00450,CUST-0085,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00451,CUST-0385,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00452,CUST-0255,EVT-0048,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00453,CUST-0020,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00454,CUST-0248,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00455,CUST-0398,EVT-0005,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00456,CUST-0236,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00457,CUST-0023,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00458,CUST-0053,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00459,CUST-0328,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00460,CUST-0396,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00461,CUST-0141,EVT-0045,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00462,CUST-0282,EVT-0040,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00463,CUST-0314,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00464,CUST-0346,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00465,CUST-0361,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00466,CUST-0316,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00467,CUST-0387,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00468,CUST-0050,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00469,CUST-0241,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00470,CUST-0359,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00471,CUST-0034,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00472,CUST-0145,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00473,CUST-0208,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00474,CUST-0155,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00475,CUST-0318,EVT-0076,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00476,CUST-0221,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00477,CUST-0089,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00478,CUST-0059,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00479,CUST-0228,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00480,CUST-0306,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00481,CUST-0047,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00482,CUST-0232,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00483,CUST-0101,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00484,CUST-0223,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00485,CUST-0066,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00486,CUST-0001,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00487,CUST-0121,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00488,CUST-0365,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00489,CUST-0340,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00490,CUST-0185,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00491,CUST-0069,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00492,CUST-0070,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00493,CUST-0233,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00494,CUST-0116,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00495,CUST-0122,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00496,CUST-0018,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00497,CUST-0354,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00498,CUST-0313,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00499,CUST-0277,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00500,CUST-0274,,True,NO LINK,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00501,CUST-0001,EVT-0081,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00502,CUST-0002,EVT-0081,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00503,CUST-0009,EVT-0081,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00504,CUST-0020,EVT-0081,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00505,CUST-0012,EVT-0082,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00506,CUST-0013,EVT-0082,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00507,CUST-0014,EVT-0082,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00508,CUST-0030,EVT-0082,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00509,CUST-0105,EVT-0083,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00510,CUST-0106,EVT-0083,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00511,CUST-0107,EVT-0083,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00512,CUST-0123,EVT-0083,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00513,CUST-0110,EVT-0084,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00514,CUST-0117,EVT-0084,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00515,CUST-0118,EVT-0084,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00516,CUST-0119,EVT-0084,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00517,CUST-0201,EVT-0085,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00518,CUST-0202,EVT-0085,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00519,CUST-0203,EVT-0085,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00520,CUST-0220,EVT-0085,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00521,CUST-0213,EVT-0086,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00522,CUST-0214,EVT-0086,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00523,CUST-0215,EVT-0086,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00524,CUST-0231,EVT-0086,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00525,CUST-0306,EVT-0087,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00526,CUST-0307,EVT-0087,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00527,CUST-0308,EVT-0087,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00528,CUST-0324,EVT-0087,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00529,CUST-0310,EVT-0088,True,MATCH,Latin script,Candidate only,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00530,CUST-0311,EVT-0088,True,CONFLICT,Telugu script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00531,CUST-0318,EVT-0088,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC
+CMP-00532,CUST-0319,EVT-0088,True,CONFLICT,Latin script,Separate / review,Do not infer verified outage or restoration,SYNTHETIC

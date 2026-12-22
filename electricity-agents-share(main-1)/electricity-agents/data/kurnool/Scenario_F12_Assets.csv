@@ -1,0 +1,5 @@
+scenario_id,transformer_id,feeder_id,area,served_consumers,repeated_high_load_alerts,data_status
+PS-F12,T-01,F-12,Mock Village A,460,0,SYNTHETIC
+PS-F12,T-02,F-12,Mock Village A,460,0,SYNTHETIC
+PS-F12,T-03,F-12,Mock Village B,460,1,SYNTHETIC
+PS-F12,T-04,F-12,Mock Village B,470,4,SYNTHETIC

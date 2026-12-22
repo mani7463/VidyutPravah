@@ -1,0 +1,18 @@
+{
+  "passages": [
+    {
+      "chunk_id": "mock-chunk-001",
+      "document_id": "DEMO-MOCK-RULES",
+      "title": "Demo Placeholder Operating Limits (NOT official utility policy)",
+      "source_uri": "demo://mock_rag_rules",
+      "version": "demo-v1",
+      "page_or_section": "section-1",
+      "excerpt": "Synthetic seed demo bands: LOW < 70%, MEDIUM 70% to < 90%, HIGH >= 90% of rated capacity. Actual permitted limits require authorized utility approval.",
+      "score": 0.91,
+      "approval_status": "demo_only"
+    }
+  ],
+  "warnings": [
+    "Mock RAG fixture active — do NOT treat fictional demo rules as official utility policy."
+  ]
+}

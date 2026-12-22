@@ -1,0 +1,177 @@
+{
+  "disclaimer": "SIMULATED DEMONSTRATION: Results are generated from the provided synthetic Kurnool prototype dataset (cutoff 2026-12-22 IST) and are NOT verified real electricity-department measurements or operational switching instructions.",
+  "model_name": "FeederDemandRandomForest",
+  "model_version": "1.0.0",
+  "measurement_unit": "kVA (apparent power)",
+  "forecast_count": 8,
+  "forecasts": [
+    {
+      "feeder_id": "KUR-F01",
+      "substation_id": "KUR-SS-01",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 347.57,
+      "same_hour_previous_day_kva": 297.09,
+      "predicted_load_kva": 299.88,
+      "ensemble_std_kva": 11.58,
+      "approx_interval_low_kva": 277.18,
+      "approx_interval_high_kva": 322.58,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 12.0,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F01-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F02",
+      "substation_id": "KUR-SS-01",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 313.57,
+      "same_hour_previous_day_kva": 267.95,
+      "predicted_load_kva": 295.37,
+      "ensemble_std_kva": 6.87,
+      "approx_interval_low_kva": 281.9,
+      "approx_interval_high_kva": 308.83,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 11.81,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F02-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F03",
+      "substation_id": "KUR-SS-02",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 302.71,
+      "same_hour_previous_day_kva": 250.97,
+      "predicted_load_kva": 285.04,
+      "ensemble_std_kva": 7.17,
+      "approx_interval_low_kva": 270.98,
+      "approx_interval_high_kva": 299.09,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 11.4,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F03-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F04",
+      "substation_id": "KUR-SS-02",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 329.64,
+      "same_hour_previous_day_kva": 281.73,
+      "predicted_load_kva": 311.47,
+      "ensemble_std_kva": 13.84,
+      "approx_interval_low_kva": 284.33,
+      "approx_interval_high_kva": 338.6,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 12.46,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F04-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F05",
+      "substation_id": "KUR-SS-03",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 319.05,
+      "same_hour_previous_day_kva": 276.96,
+      "predicted_load_kva": 299.23,
+      "ensemble_std_kva": 5.99,
+      "approx_interval_low_kva": 287.48,
+      "approx_interval_high_kva": 310.98,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 11.97,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F05-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F06",
+      "substation_id": "KUR-SS-03",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 284.68,
+      "same_hour_previous_day_kva": 238.17,
+      "predicted_load_kva": 264.65,
+      "ensemble_std_kva": 5.79,
+      "approx_interval_low_kva": 253.29,
+      "approx_interval_high_kva": 276.0,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 10.59,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F06-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F07",
+      "substation_id": "KUR-SS-04",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 301.58,
+      "same_hour_previous_day_kva": 246.09,
+      "predicted_load_kva": 283.17,
+      "ensemble_std_kva": 7.48,
+      "approx_interval_low_kva": 268.51,
+      "approx_interval_high_kva": 297.83,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 11.33,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F07-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    },
+    {
+      "feeder_id": "KUR-F08",
+      "substation_id": "KUR-SS-04",
+      "last_observed_timestamp_ist": "2026-12-22T23:00:00+05:30",
+      "forecast_timestamp_ist": "2026-12-23T00:00:00+05:30",
+      "last_observed_load_kva": 356.22,
+      "same_hour_previous_day_kva": 296.17,
+      "predicted_load_kva": 333.12,
+      "ensemble_std_kva": 19.34,
+      "approx_interval_low_kva": 295.21,
+      "approx_interval_high_kva": 371.03,
+      "rated_capacity_kva": 2500.0,
+      "predicted_utilisation_pct": 13.32,
+      "risk_level": "LOW",
+      "supporting_evidence_ids": [
+        "EV-FL-KUR-F08-20261222T2300"
+      ],
+      "verification_status": "MODEL INFERENCE",
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0"
+    }
+  ]
+}

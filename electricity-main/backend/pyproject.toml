@@ -1,0 +1,11 @@
+[project]
+name = "vidyutpravah-main-api"
+version = "0.1.0"
+description = "VidyutPravah Main API — operational data, service gateway, authorization, and audit."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-q"

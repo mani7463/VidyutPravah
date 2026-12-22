@@ -1,0 +1,60 @@
+{
+  "request_id": "req-mock-fc-001",
+  "asset_id": "F01",
+  "horizon": "24h",
+  "status": "mock_ok",
+  "model_version": "mock-fixture-v1",
+  "is_prediction": true,
+  "rated_capacity_kva": 1000.0,
+  "assumed_power_factor": 0.92,
+  "risk_level": "MEDIUM",
+  "risk_threshold_source": "synthetic_seed_mock_config_70_90",
+  "predicted_peak_kva": 820.0,
+  "predicted_peak_utilisation_pct": 82.0,
+  "expected_peak_time": "2026-12-22T19:00:00+05:30",
+  "points": [
+    {
+      "timestamp": "2026-12-22T17:00:00+05:30",
+      "p10_kva": 640.0,
+      "p50_kva": 710.0,
+      "p90_kva": 780.0,
+      "baseline_kva": 690.0,
+      "utilisation_pct": 71.0
+    },
+    {
+      "timestamp": "2026-12-22T18:00:00+05:30",
+      "p10_kva": 700.0,
+      "p50_kva": 775.0,
+      "p90_kva": 845.0,
+      "baseline_kva": 740.0,
+      "utilisation_pct": 77.5
+    },
+    {
+      "timestamp": "2026-12-22T19:00:00+05:30",
+      "p10_kva": 740.0,
+      "p50_kva": 820.0,
+      "p90_kva": 905.0,
+      "baseline_kva": 790.0,
+      "utilisation_pct": 82.0
+    },
+    {
+      "timestamp": "2026-12-22T20:00:00+05:30",
+      "p10_kva": 690.0,
+      "p50_kva": 760.0,
+      "p90_kva": 835.0,
+      "baseline_kva": 735.0,
+      "utilisation_pct": 76.0
+    }
+  ],
+  "risk_factors": [
+    "Illustrative evening peak fixture (not a trained model output)."
+  ],
+  "data_limitations": [
+    "Mock fixture active because USE_MOCK_SERVICES=true; connect electricity-agents for real Gradient Boosting / quantile predictions."
+  ],
+  "citations": [],
+  "warnings": [
+    "Using mock forecast fixture; bands reflect synthetic seed 70%/90% configuration."
+  ],
+  "requires_review": true
+}

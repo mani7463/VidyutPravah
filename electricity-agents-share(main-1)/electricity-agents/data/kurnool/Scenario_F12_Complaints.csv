@@ -1,0 +1,27 @@
+complaint_id,scenario_id,masked_service_id,village,transformer_id,feeder_id,reported_at_ist,landmark,language,complaint_text,category,verification_status,expected_candidate_group,data_status
+SC-CMP-01,PS-F12,SC-SERVICE-0001,Mock Village A,T-02,F-12,2026-12-22T17:00:00+05:30,Market,English,Voltage is unusually low near the market.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-02,PS-F12,SC-SERVICE-0002,Mock Village A,T-02,F-12,2026-12-22T17:03:00+05:30,Market,Telugu,మార్కెట్ దగ్గర వోల్టేజ్ చాలా తక్కువగా ఉంది.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-03,PS-F12,SC-SERVICE-0003,Mock Village A,T-02,F-12,2026-12-22T17:06:00+05:30,Market,Romanised Telugu,Market daggara voltage chala takkuva ga undi.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-04,PS-F12,SC-SERVICE-0004,Mock Village A,T-02,F-12,2026-12-22T17:09:00+05:30,Market,English,Lights are dim and fans are slow.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-05,PS-F12,SC-SERVICE-0005,Mock Village A,T-02,F-12,2026-12-22T17:12:00+05:30,Market,Telugu,మా ఇంట్లో ఫ్యాన్ నెమ్మదిగా తిరుగుతోంది.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-06,PS-F12,SC-SERVICE-0006,Mock Village A,T-02,F-12,2026-12-22T17:15:00+05:30,Market,Romanised Telugu,Maa intlo voltage low ga undi.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-07,PS-F12,SC-SERVICE-0007,Mock Village A,T-02,F-12,2026-12-22T17:18:00+05:30,Market,English,Voltage is unusually low near the market.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-08,PS-F12,SC-SERVICE-0008,Mock Village A,T-02,F-12,2026-12-22T17:21:00+05:30,Market,Telugu,మార్కెట్ దగ్గర వోల్టేజ్ చాలా తక్కువగా ఉంది.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-09,PS-F12,SC-SERVICE-0009,Mock Village A,T-02,F-12,2026-12-22T17:24:00+05:30,Market,Romanised Telugu,Market daggara voltage chala takkuva ga undi.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-10,PS-F12,SC-SERVICE-0010,Mock Village A,T-02,F-12,2026-12-22T17:27:00+05:30,Market,English,Lights are dim and fans are slow.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-11,PS-F12,SC-SERVICE-0011,Mock Village A,T-02,F-12,2026-12-22T17:30:00+05:30,Market,Telugu,మా ఇంట్లో ఫ్యాన్ నెమ్మదిగా తిరుగుతోంది.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-12,PS-F12,SC-SERVICE-0012,Mock Village A,T-02,F-12,2026-12-22T17:33:00+05:30,Market,Romanised Telugu,Maa intlo voltage low ga undi.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-13,PS-F12,SC-SERVICE-0013,Mock Village A,T-02,F-12,2026-12-22T17:36:00+05:30,Market,English,Voltage is unusually low near the market.,Low voltage,UNVERIFIED,A,SYNTHETIC CASE
+SC-CMP-14,PS-F12,SC-SERVICE-0014,Mock Village B,T-04,F-12,2026-12-22T17:39:00+05:30,Market,Telugu,మార్కెట్ దగ్గర వోల్టేజ్ చాలా తక్కువగా ఉంది.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-15,PS-F12,SC-SERVICE-0015,Mock Village B,T-04,F-12,2026-12-22T17:42:00+05:30,Market,Romanised Telugu,Market daggara voltage chala takkuva ga undi.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-16,PS-F12,SC-SERVICE-0016,Mock Village B,T-04,F-12,2026-12-22T17:45:00+05:30,Market,English,Lights are dim and fans are slow.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-17,PS-F12,SC-SERVICE-0017,Mock Village B,T-04,F-12,2026-12-22T18:48:00+05:30,Market,Telugu,మా ఇంట్లో ఫ్యాన్ నెమ్మదిగా తిరుగుతోంది.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-18,PS-F12,SC-SERVICE-0018,Mock Village B,T-04,F-12,2026-12-22T18:51:00+05:30,Market,Romanised Telugu,Maa intlo voltage low ga undi.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-19,PS-F12,SC-SERVICE-0019,Mock Village B,T-04,F-12,2026-12-22T18:54:00+05:30,Market,English,Voltage is unusually low near the market.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-20,PS-F12,SC-SERVICE-0020,Mock Village B,T-04,F-12,2026-12-22T18:57:00+05:30,Market,Telugu,మార్కెట్ దగ్గర వోల్టేజ్ చాలా తక్కువగా ఉంది.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-21,PS-F12,SC-SERVICE-0021,Mock Village B,T-04,F-12,2026-12-22T18:00:00+05:30,Market,Romanised Telugu,Market daggara voltage chala takkuva ga undi.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-22,PS-F12,SC-SERVICE-0022,Mock Village B,T-04,F-12,2026-12-22T18:03:00+05:30,Market,English,Lights are dim and fans are slow.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-23,PS-F12,SC-SERVICE-0023,Mock Village B,T-04,F-12,2026-12-22T18:06:00+05:30,Market,Telugu,మా ఇంట్లో ఫ్యాన్ నెమ్మదిగా తిరుగుతోంది.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-24,PS-F12,SC-SERVICE-0024,Mock Village B,T-04,F-12,2026-12-22T18:09:00+05:30,Market,Romanised Telugu,Maa intlo voltage low ga undi.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-25,PS-F12,SC-SERVICE-0025,Mock Village B,T-04,F-12,2026-12-22T18:12:00+05:30,Market,English,Voltage is unusually low near the market.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE
+SC-CMP-26,PS-F12,SC-SERVICE-0026,Mock Village B,T-04,F-12,2026-12-22T18:15:00+05:30,Market,Telugu,మార్కెట్ దగ్గర వోల్టేజ్ చాలా తక్కువగా ఉంది.,Low voltage,UNVERIFIED,B,SYNTHETIC CASE

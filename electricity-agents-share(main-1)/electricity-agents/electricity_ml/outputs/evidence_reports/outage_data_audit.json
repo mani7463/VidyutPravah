@@ -1,0 +1,115 @@
+{
+  "observation_coverage": {
+    "outages_min_date": "2026-09-01T00:00:00",
+    "outages_max_date": "2026-12-22T00:00:00",
+    "complaints_min_date": "2026-09-01T00:00:00",
+    "complaints_max_date": "2026-12-22T00:00:00",
+    "weather_min_date": "2026-06-23T00:00:00",
+    "weather_max_date": "2026-12-22T00:00:00",
+    "maintenance_min_date": "2026-09-02T00:00:00",
+    "maintenance_max_date": "2026-12-30T00:00:00",
+    "note": "Outages_Faults and Complaints_500 begin on 2026-09-01, whereas DT_Telemetry_Daily and Weather_Daily begin on 2026-06-23. Asset-day outage evaluation must restrict to 2026-09-01 onward."
+  },
+  "outage_event_breakdown": {
+    "total_events": 88,
+    "confirmed_total": 20,
+    "confirmed_unplanned_faults": 17,
+    "confirmed_planned_maintenance": 3,
+    "suspected": 31,
+    "under_investigation": 37,
+    "event_type_counts": {
+      "Line fault": 32,
+      "Overload/overheating suspected": 18,
+      "Equipment fault": 15,
+      "Weather-related interruption suspected": 13,
+      "Planned maintenance": 6,
+      "Low voltage suspected": 4
+    },
+    "restoration_status_counts": {
+      "Restored": 30,
+      "Under investigation": 29,
+      "Restored - verification pending": 29
+    },
+    "transformers_with_any_event": 21,
+    "feeders_with_any_event": 8
+  },
+  "evidence_and_inspections": {
+    "evidence_total_rows": 20,
+    "evidence_excluding_f12_fixtures": 16,
+    "evidence_status_counts_excluding_fixtures": {
+      "MOCK VERIFIED": 8,
+      "UNVERIFIED": 8
+    },
+    "field_inspections_total": 16,
+    "field_inspections_status_counts": {
+      "Mock restoration confirmed": 8,
+      "Inspection requested / unverified": 8
+    }
+  },
+  "maintenance_status_counts": {
+    "Planned": 26,
+    "Completed": 23,
+    "Delayed": 19
+  },
+  "complaints_summary": {
+    "total_complaints": 532,
+    "linked_to_event": 90,
+    "unlinked": 442,
+    "category_counts": {
+      "Low voltage": 90,
+      "No electricity": 89,
+      "Meter/billing": 81,
+      "Transformer concern": 78,
+      "Restoration delay": 69,
+      "Line damage": 63,
+      "Power fluctuation": 62
+    }
+  },
+  "supervised_viability_decision": {
+    "calibrated_probability_modelling_justified": false,
+    "decision": "USE EVIDENCE-BASED QUALITATIVE RISK ASSESSMENT AS PRIMARY OUTPUT",
+    "reasons": [
+      "Only 17 confirmed unplanned fault events exist across 24 transformers and 113 days (all synthetic).",
+      "No independent SCADA/monitoring completeness log verifies that asset-days without records experienced zero outages.",
+      "Scenario_F12_* records are excluded as independent fixtures.",
+      "An exploratory chronological logistic diagnostic is executed strictly to report class imbalance and non-calibrated metrics."
+    ]
+  },
+  "exploratory_supervised_diagnostic": {
+    "status": "EXPLORATORY_DIAGNOSTIC_ONLY_NOT_CALIBRATED",
+    "warning": "Do NOT interpret these probabilities as calibrated real-world outage risks. Labels originate from 17 synthetic confirmed unplanned faults without independent zero-outage monitoring verification.",
+    "horizon_days": 7,
+    "train_rows": 1872,
+    "train_positive_asset_days": 88,
+    "test_rows": 672,
+    "test_positive_asset_days": 23,
+    "split_cutoff": "2026-11-18T00:00:00",
+    "metrics": {
+      "n_samples": 672,
+      "positive_count": 23,
+      "negative_count": 649,
+      "positive_rate_pct": 3.42,
+      "accuracy": 0.7738,
+      "precision": 0.0552,
+      "recall": 0.3478,
+      "f1_score": 0.0952,
+      "confusion_matrix": {
+        "labels": [
+          "0 (no event)",
+          "1 (event)"
+        ],
+        "matrix": [
+          [
+            512,
+            137
+          ],
+          [
+            15,
+            8
+          ]
+        ]
+      },
+      "roc_auc": 0.5889
+    }
+  }
+}

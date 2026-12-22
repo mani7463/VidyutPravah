@@ -1,0 +1,5 @@
+evidence_id,scenario_id,source_type,asset_id,recorded_at_ist,evidence_summary,verification_status,expected_handling
+SC-E01,PS-F12,Forecast fixture,F-12,2026-12-22T12:00:00+05:30,Forecast 108% vs usual 82%; 1850 consumers / 4 transformers,"Forecast, not measured",High risk; human review
+SC-E02,PS-F12,High-load alerts,T-04,2026-12-21T19:00:00+05:30,Repeated high-load alerts,Mock alert history,"Prioritise inspection, no causal conclusion"
+SC-E03,PS-F12,Maintenance notice,T-02,2026-12-22T08:00:00+05:30,Notice covers Mock Village A only; work not verified,Planned only,Cannot explain Village B
+SC-E04,PS-F12,Field note,T-03,2026-12-20T15:00:00+05:30,A different transformer T-03 was checked; no restoration evidence for T-04,Stale / different asset,Flag conflict; verify T-04

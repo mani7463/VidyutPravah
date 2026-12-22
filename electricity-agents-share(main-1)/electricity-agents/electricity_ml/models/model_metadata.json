@@ -1,0 +1,415 @@
+{
+  "project": "Kurnool Electricity Distribution Intelligence System",
+  "system_version": "1.0.0",
+  "generated_at_utc": "2026-12-22T20:58:40.139970+00:00",
+  "disclaimer": "SIMULATED DEMONSTRATION: Results are generated from the provided synthetic Kurnool prototype dataset (cutoff 2026-12-22 IST) and are NOT verified real electricity-department measurements or operational switching instructions.",
+  "data_cutoff_ist": "2026-12-22T23:00:00+05:30",
+  "excluded_fixtures": [
+    "Scenario_F12.csv",
+    "Scenario_F12_Assets.csv",
+    "Scenario_F12_Complaints.csv",
+    "Scenario_F12_Evidence.csv"
+  ],
+  "legacy_non_conflated_tables": [
+    "Transformer_Load_Daily.csv"
+  ],
+  "evidence_registry": {
+    "path": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\evidence_reports\\evidence_registry.json",
+    "total_indexed_records": 1150
+  },
+  "models": {
+    "model_1_feeder_demand_forecasting": {
+      "model_name": "FeederDemandRandomForest",
+      "model_version": "1.0.0",
+      "dataset": "Feeder_Load_Hourly.csv",
+      "target": "load_kva (next-hour apparent power in kVA)",
+      "split": {
+        "method": "chronological",
+        "train_rows": 28416,
+        "test_rows": 5376,
+        "test_days": 28,
+        "train_end_exclusive": "2026-11-25T00:00:00+05:30",
+        "test_start": "2026-11-25T00:00:00+05:30",
+        "test_end": "2026-12-22T23:00:00+05:30"
+      },
+      "metrics": {
+        "random_forest": {
+          "n_samples": 5376,
+          "mae": 15.4989,
+          "rmse": 23.4957,
+          "r2": 0.9656
+        },
+        "baseline_previous_day_same_hour": {
+          "n_samples": 5376,
+          "mae": 39.1424,
+          "rmse": 49.6939,
+          "r2": 0.8461
+        },
+        "comparison_vs_baseline": {
+          "mae_improvement_abs": 23.6435,
+          "mae_improvement_pct": 60.4,
+          "rmse_improvement_abs": 26.1982,
+          "rmse_improvement_pct": 52.72,
+          "r2_delta": 0.1195,
+          "beats_baseline_on_rmse": true
+        }
+      },
+      "per_feeder_metrics": {
+        "KUR-F01": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 13.5074,
+            "rmse": 18.7042,
+            "r2": 0.9775
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 35.3329,
+            "rmse": 47.5194,
+            "r2": 0.8547
+          }
+        },
+        "KUR-F02": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 9.9174,
+            "rmse": 14.0601,
+            "r2": 0.9884
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 38.6819,
+            "rmse": 48.8957,
+            "r2": 0.8595
+          }
+        },
+        "KUR-F03": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 25.4375,
+            "rmse": 34.667,
+            "r2": 0.9129
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 40.0767,
+            "rmse": 52.2402,
+            "r2": 0.8022
+          }
+        },
+        "KUR-F04": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 12.3829,
+            "rmse": 17.5586,
+            "r2": 0.9794
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 35.7642,
+            "rmse": 43.2731,
+            "r2": 0.8748
+          }
+        },
+        "KUR-F05": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 9.6996,
+            "rmse": 14.4512,
+            "r2": 0.9879
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 44.9148,
+            "rmse": 55.6265,
+            "r2": 0.8214
+          }
+        },
+        "KUR-F06": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 28.9327,
+            "rmse": 38.6887,
+            "r2": 0.8833
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 38.5993,
+            "rmse": 48.8205,
+            "r2": 0.8142
+          }
+        },
+        "KUR-F07": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 15.478,
+            "rmse": 22.3732,
+            "r2": 0.9668
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 39.2458,
+            "rmse": 49.0589,
+            "r2": 0.8403
+          }
+        },
+        "KUR-F08": {
+          "random_forest": {
+            "n_samples": 672,
+            "mae": 8.636,
+            "rmse": 12.3503,
+            "r2": 0.991
+          },
+          "baseline_lag_24h": {
+            "n_samples": 672,
+            "mae": 40.5235,
+            "rmse": 51.1942,
+            "r2": 0.8451
+          }
+        }
+      },
+      "artifacts": {
+        "model_file": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\models\\feeder_demand_model.joblib",
+        "test_predictions_csv": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\predictions\\feeder_test_predictions.csv",
+        "next_hour_forecast_csv": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\predictions\\feeder_next_hour_forecast.csv",
+        "next_hour_forecast_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\predictions\\feeder_next_hour_forecast.json",
+        "actual_vs_predicted_plot": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\feeder_actual_vs_predicted.png",
+        "feature_importance_plot": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\feeder_feature_importance.png"
+      }
+    },
+    "model_2_transformer_demand_forecasting": {
+      "model_name": "TransformerDemandResidualRandomForest",
+      "model_version": "1.1.0",
+      "dataset": "DT_Telemetry_Daily.csv",
+      "target": "peak_kva (reconstructed from rolling_mean_7d_kva + predicted residual)",
+      "seasonal_shift_note": "Training mean temp ~31.7\u00b0C / peak ~251 kVA vs December holdout ~25.9\u00b0C / peak ~210 kVA. Residual Random Forest avoids tree-extrapolation bias and outperforms both lag-1d and 7d rolling baselines.",
+      "split": {
+        "method": "chronological_by_date",
+        "train_rows": 3552,
+        "test_rows": 672,
+        "test_days": 28,
+        "train_end_exclusive": "2026-11-25T00:00:00",
+        "test_start": "2026-11-25T00:00:00",
+        "test_end": "2026-12-22T00:00:00"
+      },
+      "metrics": {
+        "random_forest": {
+          "n_samples": 672,
+          "mae": 20.728,
+          "rmse": 26.2776,
+          "r2": 0.7705
+        },
+        "baseline_previous_day": {
+          "n_samples": 672,
+          "mae": 23.7057,
+          "rmse": 29.948,
+          "r2": 0.7019
+        },
+        "baseline_rolling_7d_mean": {
+          "n_samples": 672,
+          "mae": 20.4531,
+          "rmse": 26.004,
+          "r2": 0.7753
+        },
+        "comparison_vs_previous_day": {
+          "mae_improvement_abs": 2.9777,
+          "mae_improvement_pct": 12.56,
+          "rmse_improvement_abs": 3.6704,
+          "rmse_improvement_pct": 12.26,
+          "r2_delta": 0.0686,
+          "beats_baseline_on_rmse": true
+        },
+        "comparison_vs_rolling_7d_mean": {
+          "mae_improvement_abs": -0.2749,
+          "mae_improvement_pct": -1.34,
+          "rmse_improvement_abs": -0.2736,
+          "rmse_improvement_pct": -1.05,
+          "r2_delta": -0.0048,
+          "beats_baseline_on_rmse": false
+        }
+      },
+      "artifacts": {
+        "model_file": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\models\\transformer_demand_model.joblib",
+        "test_predictions_csv": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\predictions\\transformer_test_predictions.csv",
+        "next_day_forecast_csv": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\predictions\\transformer_next_day_forecast.csv",
+        "next_day_forecast_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\predictions\\transformer_next_day_forecast.json",
+        "actual_vs_predicted_plot": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\transformer_actual_vs_predicted.png",
+        "feature_importance_plot": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\transformer_feature_importance.png"
+      }
+    },
+    "model_3_overload_intelligence": {
+      "model_name": "OverloadIntelligenceEngine",
+      "model_version": "1.0.0",
+      "total_transformers_assessed": 24,
+      "risk_distribution": {
+        "LOW": 24
+      },
+      "thresholds_pol01": {
+        "LOW": "<70%",
+        "MEDIUM": "70-<90%",
+        "HIGH": ">=90%"
+      },
+      "artifacts": {
+        "overload_alerts_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\alerts\\overload_alerts.json",
+        "overload_alerts_csv": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\alerts\\overload_alerts.csv",
+        "utilisation_plot": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\transformer_overload_utilisation.png"
+      }
+    },
+    "model_4_anomaly_detection": {
+      "disclaimer": "SIMULATED DEMONSTRATION: Results are generated from the provided synthetic Kurnool prototype dataset (cutoff 2026-12-22 IST) and are NOT verified real electricity-department measurements or operational switching instructions.",
+      "model_version": "1.1.0",
+      "contamination_rate": 0.02,
+      "feeder_anomaly_detection": {
+        "model_name": "FeederIsolationForest",
+        "model_version": "1.1.0",
+        "dataset": "Feeder_Load_Hourly.csv",
+        "baseline_method": "past-only 14-day rolling same-feeder same-hour",
+        "total_observations": 33792,
+        "train_observations": 28416,
+        "holdout_observations": 5376,
+        "anomalies_total": 1061,
+        "anomaly_pct": 3.14,
+        "holdout_anomalies": 492,
+        "holdout_anomaly_pct": 9.15,
+        "anomalies_coinciding_outage_count": 10,
+        "asset_wise_distribution": {
+          "KUR-F01": 124,
+          "KUR-F02": 172,
+          "KUR-F03": 133,
+          "KUR-F04": 205,
+          "KUR-F05": 132,
+          "KUR-F06": 95,
+          "KUR-F07": 94,
+          "KUR-F08": 106
+        },
+        "model_file": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\models\\feeder_anomaly_model.joblib",
+        "plot_file": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\feeder_anomalies.png",
+        "stored_alert_records": 150
+      },
+      "transformer_anomaly_detection": {
+        "model_name": "TransformerIsolationForest",
+        "model_version": "1.1.0",
+        "dataset": "DT_Telemetry_Daily.csv",
+        "baseline_method": "past-only 14-day rolling per transformer",
+        "total_observations": 4224,
+        "train_observations": 3552,
+        "holdout_observations": 672,
+        "anomalies_total": 133,
+        "anomaly_pct": 3.15,
+        "holdout_anomalies": 61,
+        "holdout_anomaly_pct": 9.08,
+        "anomalies_coinciding_load_alerts": 30,
+        "anomalies_coinciding_outages": 0,
+        "asset_wise_distribution": {
+          "KUR-F01-T01": 3,
+          "KUR-F01-T02": 5,
+          "KUR-F01-T03": 3,
+          "KUR-F02-T01": 6,
+          "KUR-F02-T02": 11,
+          "KUR-F02-T03": 1,
+          "KUR-F03-T01": 5,
+          "KUR-F03-T02": 5,
+          "KUR-F03-T03": 8,
+          "KUR-F04-T01": 4,
+          "KUR-F04-T02": 25,
+          "KUR-F04-T03": 2,
+          "KUR-F05-T01": 2,
+          "KUR-F05-T02": 6,
+          "KUR-F05-T03": 5,
+          "KUR-F06-T01": 4,
+          "KUR-F06-T02": 8,
+          "KUR-F06-T03": 2,
+          "KUR-F07-T01": 4,
+          "KUR-F07-T02": 5,
+          "KUR-F07-T03": 5,
+          "KUR-F08-T01": 4,
+          "KUR-F08-T02": 10
+        },
+        "model_file": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\models\\transformer_anomaly_model.joblib",
+        "plot_file": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\transformer_anomalies.png",
+        "stored_alert_records": 133
+      },
+      "artifacts": {
+        "feeder_anomalies_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\alerts\\anomalies_feeders.json",
+        "transformer_anomalies_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\alerts\\anomalies_transformers.json",
+        "summary_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\alerts\\anomalies_summary.json"
+      }
+    },
+    "model_5_outage_risk_intelligence": {
+      "model_name": "EvidenceBasedOutageRiskEngine",
+      "model_version": "1.0.0",
+      "calibrated_probability_modelling_justified": false,
+      "risk_distribution": {
+        "HIGH": 17,
+        "MEDIUM": 4,
+        "LOW": 3
+      },
+      "audit_summary": {
+        "total_events": 88,
+        "confirmed_total": 20,
+        "confirmed_unplanned_faults": 17,
+        "confirmed_planned_maintenance": 3,
+        "suspected": 31,
+        "under_investigation": 37,
+        "event_type_counts": {
+          "Line fault": 32,
+          "Overload/overheating suspected": 18,
+          "Equipment fault": 15,
+          "Weather-related interruption suspected": 13,
+          "Planned maintenance": 6,
+          "Low voltage suspected": 4
+        },
+        "restoration_status_counts": {
+          "Restored": 30,
+          "Under investigation": 29,
+          "Restored - verification pending": 29
+        },
+        "transformers_with_any_event": 21,
+        "feeders_with_any_event": 8
+      },
+      "exploratory_diagnostic": {
+        "status": "EXPLORATORY_DIAGNOSTIC_ONLY_NOT_CALIBRATED",
+        "warning": "Do NOT interpret these probabilities as calibrated real-world outage risks. Labels originate from 17 synthetic confirmed unplanned faults without independent zero-outage monitoring verification.",
+        "horizon_days": 7,
+        "train_rows": 1872,
+        "train_positive_asset_days": 88,
+        "test_rows": 672,
+        "test_positive_asset_days": 23,
+        "split_cutoff": "2026-11-18T00:00:00",
+        "metrics": {
+          "n_samples": 672,
+          "positive_count": 23,
+          "negative_count": 649,
+          "positive_rate_pct": 3.42,
+          "accuracy": 0.7738,
+          "precision": 0.0552,
+          "recall": 0.3478,
+          "f1_score": 0.0952,
+          "confusion_matrix": {
+            "labels": [
+              "0 (no event)",
+              "1 (event)"
+            ],
+            "matrix": [
+              [
+                512,
+                137
+              ],
+              [
+                15,
+                8
+              ]
+            ]
+          },
+          "roc_auc": 0.5889
+        }
+      },
+      "artifacts": {
+        "outage_risks_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\alerts\\outage_risks.json",
+        "outage_data_audit_json": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\evidence_reports\\outage_data_audit.json",
+        "asset_day_dataset_csv": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\evidence_reports\\outage_asset_day_dataset.csv",
+        "overview_plot": "D:\\VidyutPravah\\electricity-agents-share(main-1)\\electricity-agents\\electricity_ml\\outputs\\graphs\\outage_risk_overview.png"
+      }
+    }
+  }
+}

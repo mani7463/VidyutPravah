@@ -1,0 +1,17 @@
+shift_record_id,staff_id,staff_name,substation_id,feeder_id,shift_name,availability_status,shift_start,shift_end,data_status,safety_note
+SHF-001,STF-001,Ravi Kumar,KUR-SS-01,KUR-F01,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-002,STF-002,Suresh Reddy,KUR-SS-01,KUR-F01,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-003,STF-003,Kiran Naidu,KUR-SS-01,KUR-F02,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-004,STF-004,Prasad Rao,KUR-SS-01,KUR-F02,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-005,STF-005,Mahesh Babu,KUR-SS-02,KUR-F03,Day,Training / unavailable,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-006,STF-006,Anitha Devi,KUR-SS-02,KUR-F03,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-007,STF-007,Lakshmi Kumar,KUR-SS-02,KUR-F04,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-008,STF-008,Ramesh Goud,KUR-SS-02,KUR-F04,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-009,STF-009,Naveen Sharma,KUR-SS-03,KUR-F05,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-010,STF-010,Divya Rani,KUR-SS-03,KUR-F05,Day,Training / unavailable,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-011,STF-011,Arun Teja,KUR-SS-03,KUR-F06,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-012,STF-012,Swapna Lakshmi,KUR-SS-03,KUR-F06,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-013,STF-013,Vijay Chandra,KUR-SS-04,KUR-F07,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-014,STF-014,Harish Varma,KUR-SS-04,KUR-F07,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-015,STF-015,Srinivas Prasad,KUR-SS-04,KUR-F08,Day,Training / unavailable,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow
+SHF-016,STF-016,Kavitha Sri,KUR-SS-04,KUR-F08,Day,Available,08:00,16:00,Synthetic schedule; not a real duty roster,Dispatch must remain a staff-approved workflow

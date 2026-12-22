@@ -1,0 +1,98 @@
+{
+  "trained_at_utc": "2026-12-22T19:26:11.987233+00:00",
+  "duration_ms": 5042.3,
+  "dataset_dir": "/Users/ganeshkatika/.gemini/antigravity/scratch/electricity-agents/data/correct_datasets",
+  "security_note": "Password columns in consumers.csv, employees.csv, and administrators.csv were ignored and never read/stored.",
+  "notes": [
+    "correct_datasets/ does not include consumer daily usage or 30-min meter interval demo rows; Smart_Meter_Telemetry.csv & models/v6/v6_consumer_consumption.joblib remain available for meter-level analytics.",
+    "No supervised outage classifier trained on synthetic outage labels.",
+    "PS-F12 held-out scenario complaints excluded from routine training."
+  ],
+  "models": {
+    "correct_feeder_demand": {
+      "model_name": "correct_feeder_demand",
+      "algorithm": "HistGradientBoostingRegressor (mean + P10/P90 quantiles)",
+      "dataset": "data/correct_datasets/{feeders.csv,telemetry.csv}",
+      "target": "load_kva (apparent power kVA)",
+      "split_counts": {
+        "train": 71136,
+        "val": 15552,
+        "test": 16416
+      },
+      "val_metrics": {
+        "mae": 0.44,
+        "rmse": 0.6368,
+        "r2": 0.995,
+        "mape_pct": 4.059
+      },
+      "test_metrics": {
+        "mae": 0.4289,
+        "rmse": 0.6473,
+        "r2": 0.9946,
+        "mape_pct": 4.419
+      },
+      "baseline_7d_same_hour_test_metrics": {
+        "mae": 0.6828,
+        "rmse": 1.0533,
+        "r2": 0.9858,
+        "mape_pct": 5.914
+      },
+      "p10_p90_coverage_pct": 76.18,
+      "beats_baseline_mae": true,
+      "mae_improvement_pct": 37.19
+    },
+    "correct_transformer_demand": {
+      "model_name": "correct_transformer_demand",
+      "algorithm": "Residual HistGradientBoostingRegressor (mean + P10/P90) + GradientBoostingClassifier (HIGH >=90%)",
+      "dataset": "data/correct_datasets/{transformers.csv,telemetry.csv}",
+      "target": "peak_kva (rolling_7d + residual) & HIGH risk (>=90% kVA)",
+      "split_counts": {
+        "train": 3952,
+        "val": 864,
+        "test": 912
+      },
+      "val_metrics": {
+        "mae": 0.5708,
+        "rmse": 0.7257,
+        "r2": 0.8299,
+        "mape_pct": 2.667
+      },
+      "test_metrics": {
+        "mae": 0.65,
+        "rmse": 0.8106,
+        "r2": 0.7902,
+        "mape_pct": 3.119
+      },
+      "baseline_7d_test_metrics": {
+        "mae": 0.993,
+        "rmse": 1.2783,
+        "r2": 0.4782,
+        "mape_pct": 4.72
+      },
+      "p10_p90_coverage_pct": 63.38,
+      "overload_classifier_test_metrics": {
+        "roc_auc": 0.9926,
+        "brier_score": 0.0105,
+        "f1_at_0_35": 0.8197,
+        "precision_at_0_35": 0.8065,
+        "recall_at_0_35": 0.8333
+      }
+    },
+    "correct_asset_anomaly": {
+      "model_name": "correct_asset_anomaly",
+      "algorithm": "StandardScaler + IsolationForest (fit on train split only)",
+      "dataset": "data/correct_datasets/telemetry.csv (transformer_daily_reading)",
+      "split_counts": {
+        "train": 4064,
+        "test": 912
+      },
+      "test_metrics": {
+        "flagged_rate_pct": 0.44,
+        "mean_score_high_util_days": 0.564,
+        "mean_score_normal_days": 0.1617,
+        "separation_delta": 0.4023
+      },
+      "note": "Statistical outliers only; NOT proof of equipment failure or theft."
+    }
+  }
+}

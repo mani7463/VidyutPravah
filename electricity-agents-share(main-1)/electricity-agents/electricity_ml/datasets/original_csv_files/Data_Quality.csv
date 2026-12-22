@@ -1,0 +1,14 @@
+check_id,check_name,expected,actual,status,note
+Q01,Daily meter-date uniqueness,73200,73200,PASS,183 * 400
+Q02,Daily date coverage,183,183,PASS,2026-06-23 to 2026-12-22
+Q03,Feeder hourly records,35136,35136,PASS,IST; 8 feeders x 24 x 183
+Q04,DT operational daily records,4392,4392,PASS,24 transformers x 183
+Q05,Consumer mapping conflicts in complaint records,0,0,PASS,Source conflicts retained for review
+Q06,Complaint event mapping conflicts,0,81,REVIEW,Do not automatically merge source complaints
+Q07,F12 scenario complaints,26,26,PASS,Separate scenario fixture
+Q08,F12 transformer sample population,1850,1850,PASS,"Aggregate mock counts, not consumer rows"
+Q09,Staff skills,16,16,PASS,Three levels; all unverified
+Q10,Evidence/inspection links,16,16,PASS,Mock evidence IDs
+Q11,Consumer daily vs weekly energy kWh,919647.02,919647.02,PASS,Recomputed on complete date period
+Q12,Consumer daily vs monthly energy kWh,919647.02,919647.02,PASS,Recomputed on complete date period
+Q13,Forecast test cases executed,25,0,NOT RUN,Application implementation and evaluation still needed

@@ -1,0 +1,76 @@
+KURNOOL ELECTRICITY DISTRIBUTION DATASET — V5 QA REPORT
+Generated: 2026-12-22
+Package: Kurnool_9_File_Backend_Ready_v5.zip
+
+PACKAGE FORMAT
+- 9 CSV domain files retained; README included.
+- Existing CSV filenames retained.
+- Original records retained as the first rows in each respective CSV.
+- New support records appended using record_type values.
+
+ROW COUNTS
+
+administrators.csv: 2 rows; 15 columns
+  - administrator: 1
+  - user_account: 1
+
+customers.csv: 146,896 rows; 36 columns
+  - customer_daily_usage: 146,000
+  - customer_master: 400
+  - meter_master: 400
+  - customer_meter_interval_demo: 96
+
+incidents_complaints_evidence.csv: 354 rows; 47 columns
+  - evidence_reference: 176
+  - consumer_complaint: 96
+  - outage_fault_event: 80
+  - alert_record: 2
+
+maintenance_operations.csv: 26 rows; 19 columns
+  - maintenance_record: 24
+  - maintenance_task: 2
+
+network_assets.csv: 144 rows; 42 columns
+  - feeder_transformer_link: 48
+  - network_connection: 32
+  - contingency_assessment: 32
+  - transformer: 16
+  - feeder: 12
+  - substation: 4
+
+scenarios_rules_tests.csv: 94 rows; 35 columns
+  - structural_validation_check: 42
+  - held_out_scenario_complaint: 26
+  - evaluation_test_case: 25
+  - held_out_problem_scenario: 1
+
+source_catalog.csv: 290 rows; 9 columns
+  - dataset_note: 253
+  - source_table_inventory: 22
+  - public_reference: 14
+  - empty_table_schema: 1
+
+staff.csv: 96 rows; 25 columns
+  - staff_member: 32
+  - staff_area_assignment: 32
+  - staff_asset_coverage: 32
+
+telemetry.csv: 112,448 rows; 37 columns
+  - feeder_hourly_reading: 105,120
+  - transformer_daily_reading: 5,840
+  - weather_calendar_record: 1,460
+  - ml_prediction: 28
+
+IMPORTANT DATA QUALITY NOTES
+1. The dataset is synthetic/simulated and is not an official utility dataset.
+2. New meter IDs are deterministic identifiers derived from existing service_number values.
+3. Staff area/asset assignments are synthetic proposals, not verified duty rosters.
+4. Network candidate links are not approved transfer paths. Normally-open state and transfer capacity are unknown.
+5. Contingency assessments are placeholders; protection checks are not assessed and engineer approval is pending.
+6. ML prediction rows are rolling-mean baselines for demonstration, not outputs of a trained/validated production model.
+7. Alert rows are non-operational demo alerts only.
+8. User account placeholder has no username/password and is not provisioned. No credentials were fabricated.
+9. Blank values in a row may mean a field does not apply to that record_type. Do not globally fill all blanks.
+10. The source archive cautions about mock event labels and non-independent evidence pointers; those statuses remain unchanged.
+11. Held-out scenario fixtures and demo meter intervals must remain excluded from routine training unless explicitly used for testing.
+12. Before operational use, replace synthetic records with authorised utility data and obtain engineering validation.
