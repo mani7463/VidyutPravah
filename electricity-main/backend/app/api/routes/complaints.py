@@ -30,6 +30,10 @@ from app.database.repositories import (
     ConsumerRepository,
     OperationsRepository,
 )
+from app.utils.inspection_guidance import (
+    build_complaint_rag_query,
+    build_inspection_guidance,
+)
 from app.dependencies import (
     get_agent_client,
     get_current_user,
@@ -58,6 +62,70 @@ class ComplaintStatusPatch(BaseModel):
     priority: Optional[str] = None
     assigned_employee_id: Optional[str] = None
     note: Optional[str] = None
+
+
+class FieldObservationRequest(BaseModel):
+    observation: str = Field(..., min_length=3, max_length=1500)
+
+
+async def _retrieve_and_build_guidance(
+    *,
+    record: Complaint,
+    db: Session,
+    rag_client: RagClient,
+    request_id: str,
+) -> tuple[Dict[str, Any], Dict[str, Any]]:
+    """Query Centralized RAG once and build structured, sanitized field inspection guidance."""
+    latest_dt_info = ""
+    if record.transformer_id:
+        dt_meta = AssetRepository(db).get_asset_by_id(record.transformer_id)
+        if dt_meta and dt_meta.get("latest_utilisation_pct") is not None:
+            latest_dt_info = (
+                f"Transformer utilisation {dt_meta.get('latest_utilisation_pct')}% "
+                f"({dt_meta.get('latest_risk_band') or 'UNKNOWN'})"
+            )
+
+    rag_query, query_summary = build_complaint_rag_query(
+        complaint_text=record.complaint_text,
+        category=record.category,
+        language=record.language,
+        feeder_id=record.feeder_id,
+        transformer_id=record.transformer_id,
+        substation_id=record.substation_id,
+        area=record.area,
+        landmark=record.landmark,
+        dt_snapshot=latest_dt_info or None,
+    )
+
+    # Single call retrieves passages + LLM answer (or grounded_summary fallback when key absent)
+    raw_rag = await rag_client.query_answer(
+        question=rag_query,
+        agent="complaint_agent",
+        asset_type="transformer" if record.transformer_id else "feeder",
+        asset_id=record.transformer_id or record.feeder_id,
+        top_k=6,
+        request_id=request_id,
+    )
+
+    guidance = build_inspection_guidance(
+        complaint_id=record.complaint_id,
+        raw_rag=raw_rag,
+        query_summary=query_summary,
+        category=record.category,
+    )
+    return raw_rag, guidance
+
+
+def _authorize_complaint_staff_or_admin(record: Complaint, user: Dict[str, Any]) -> None:
+    role = str(user.get("role", "")).lower()
+    if role == "administrator":
+        return
+    if role == "employee" and record.assigned_employee_id == user["sub"]:
+        return
+    raise HTTPException(
+        status_code=status.HTTP_403_FORBIDDEN,
+        detail="You are not authorized to access guidelines for this complaint.",
+    )
 
 
 @router.get("/mine", response_model=List[Dict[str, Any]])
@@ -141,31 +209,12 @@ async def submit_complaint(
     repo = ComplaintRepository(db)
     record = repo.save(record)
 
-    # 2. Fetch specific meter/asset snapshot to feed into Centralized RAG
-    asset_notes = (
-        f"Meter: {service_number or 'unknown'} | Feeder: {feeder_id or 'unknown'} | "
-        f"DT: {transformer_id or 'unknown'} | Substation: {substation_id or 'unknown'} | "
-        f"Category: {payload.category}"
-    )
-    latest_dt_info = ""
-    if transformer_id:
-        dt_meta = AssetRepository(db).get_asset_by_id(transformer_id)
-        if dt_meta:
-            latest_dt_info = f" | DT util={dt_meta.get('latest_utilisation_pct')}% ({dt_meta.get('latest_risk_band')})"
-    rag_query = (
-        f"{payload.complaint_text}. Category: {payload.category}. "
-        f"Asset: {transformer_id or feeder_id or 'distribution asset'}."
-    )
-
-    # 3. Call Centralized RAG (RETRIEVAL-ONLY — zero LLM generation in RAG!)
-    rag_result = await rag_client.retrieve(
-        question=rag_query,
-        agent="complaint_agent",
-        asset_type="transformer" if transformer_id else "feeder",
-        asset_id=transformer_id or feeder_id,
-        complaint_type=payload.category,
-        additional_notes=asset_notes + latest_dt_info,
-        top_k=5,
+    # 2 & 3. Build complaint-specific RAG query & retrieve structured inspection guidance
+    # (never blocks complaint persistence if RAG fails or times out!)
+    rag_result, inspection_guidance = await _retrieve_and_build_guidance(
+        record=record,
+        db=db,
+        rag_client=rag_client,
         request_id=request_id,
     )
 
@@ -216,13 +265,14 @@ async def submit_complaint(
             request_id=request_id,
         )
 
-    # 5. Persist RAG & Agent results cleanly back to PostgreSQL (NEVER auto-dispatch or auto-resolve!)
+    # 5. Persist RAG & structured inspection guidance cleanly back to PostgreSQL (NEVER auto-dispatch or auto-resolve!)
     record.rag_context_json = {
         "evidence_found": rag_result.get("evidence_found", False),
         "citations": rag_result.get("citations", []),
         "retrieved_chunks": rag_result.get("retrieved_chunks", []),
         "warnings": rag_result.get("warnings", []),
         "service_mode": rag_result.get("service_mode", "live"),
+        "inspection_guidance": inspection_guidance,
     }
     record.agent_analysis_json = {
         "summary_risk_level": agent_analysis.get("risk_level") or agent_analysis.get("overall_severity"),
@@ -231,8 +281,9 @@ async def submit_complaint(
         "conflicts_and_uncertainties": agent_analysis.get("conflicts_and_uncertainties", []),
         "rag_citations_passed": len(agent_citations),
         "status": agent_analysis.get("status", "needs_review"),
+        "field_observations": [],
     }
-    record.status = "UNDER_REVIEW" if rag_result.get("evidence_found") else "OPEN"
+    record.status = "UNDER_REVIEW" if inspection_guidance.get("evidence_available") else "OPEN"
     record = repo.save(record)
 
     OperationsRepository(db).log_audit(
@@ -302,6 +353,22 @@ def update_complaint_status(
         record.assigned_employee_id = payload.assigned_employee_id or None
     elif user["role"] == "employee" and not record.assigned_employee_id:
         record.assigned_employee_id = user["sub"]
+    if payload.note and payload.note.strip():
+        analysis = dict(record.agent_analysis_json or {})
+        obs_list = list(analysis.get("field_observations") or [])
+        obs_list.append(
+            {
+                "recorded_by": user["sub"],
+                "role": user["role"],
+                "note": payload.note.strip()[:1500],
+                "recorded_at_utc": datetime.now(timezone.utc).isoformat(),
+                "unverified_observation": True,
+                "restoration_confirmed": False,
+            }
+        )
+        analysis["field_observations"] = obs_list
+        record.agent_analysis_json = analysis
+
     if record.status == "RESOLVED":
         record.resolved_at_ist = datetime.now(timezone.utc)
     else:
@@ -318,6 +385,158 @@ def update_complaint_status(
         request_id=request_id,
     )
     return ComplaintRepository.serialize(record)
+
+
+@router.get("/{complaint_id}/guidelines", response_model=Dict[str, Any])
+async def get_complaint_guidelines(
+    complaint_id: str,
+    request_id: str = Depends(get_request_id),
+    user: Dict[str, Any] = Depends(require_roles("employee", "administrator")),
+    db: Session = Depends(get_db),
+    rag_client: RagClient = Depends(get_rag_client),
+) -> Dict[str, Any]:
+    """Return structured, sanitized RAG field inspection guidance for an authorized assignee or Admin."""
+    repo = ComplaintRepository(db)
+    record = repo.get_by_id(complaint_id)
+    if not record:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=f"Complaint '{complaint_id}' not found.")
+    _authorize_complaint_staff_or_admin(record, user)
+
+    rag_ctx = dict(record.rag_context_json or {})
+    guidance = rag_ctx.get("inspection_guidance")
+    if not isinstance(guidance, dict) or "inspection_priorities" not in guidance:
+        raw_rag, guidance = await _retrieve_and_build_guidance(
+            record=record,
+            db=db,
+            rag_client=rag_client,
+            request_id=request_id,
+        )
+        rag_ctx.update(
+            {
+                "evidence_found": raw_rag.get("evidence_found", False),
+                "citations": raw_rag.get("citations", []),
+                "retrieved_chunks": raw_rag.get("retrieved_chunks", []),
+                "warnings": raw_rag.get("warnings", []),
+                "service_mode": raw_rag.get("service_mode", "live"),
+                "inspection_guidance": guidance,
+            }
+        )
+        record.rag_context_json = rag_ctx
+        repo.save(record)
+
+    analysis = dict(record.agent_analysis_json or {})
+    return {
+        **guidance,
+        "complaint_status": record.status,
+        "priority": record.priority,
+        "assigned_employee_id": record.assigned_employee_id,
+        "field_observations": list(analysis.get("field_observations") or []),
+    }
+
+
+@router.post("/{complaint_id}/guidelines/refresh", response_model=Dict[str, Any])
+async def refresh_complaint_guidelines(
+    complaint_id: str,
+    request_id: str = Depends(get_request_id),
+    user: Dict[str, Any] = Depends(require_roles("employee", "administrator")),
+    db: Session = Depends(get_db),
+    rag_client: RagClient = Depends(get_rag_client),
+) -> Dict[str, Any]:
+    """Re-query Centralized RAG for updated guidelines and persist against the complaint."""
+    repo = ComplaintRepository(db)
+    record = repo.get_by_id(complaint_id)
+    if not record:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=f"Complaint '{complaint_id}' not found.")
+    _authorize_complaint_staff_or_admin(record, user)
+
+    raw_rag, guidance = await _retrieve_and_build_guidance(
+        record=record,
+        db=db,
+        rag_client=rag_client,
+        request_id=request_id,
+    )
+    rag_ctx = dict(record.rag_context_json or {})
+    rag_ctx.update(
+        {
+            "evidence_found": raw_rag.get("evidence_found", False),
+            "citations": raw_rag.get("citations", []),
+            "retrieved_chunks": raw_rag.get("retrieved_chunks", []),
+            "warnings": raw_rag.get("warnings", []),
+            "service_mode": raw_rag.get("service_mode", "live"),
+            "inspection_guidance": guidance,
+        }
+    )
+    record.rag_context_json = rag_ctx
+    repo.save(record)
+
+    OperationsRepository(db).log_audit(
+        actor_id=user["sub"],
+        actor_role=user["role"],
+        action="complaint_guidelines_refreshed",
+        entity_type="complaint",
+        entity_id=complaint_id,
+        details={
+            "answer_mode": guidance.get("answer_mode"),
+            "evidence_available": guidance.get("evidence_available"),
+            "source_count": len(guidance.get("sources") or []),
+        },
+        request_id=request_id,
+    )
+    analysis = dict(record.agent_analysis_json or {})
+    return {
+        **guidance,
+        "complaint_status": record.status,
+        "priority": record.priority,
+        "assigned_employee_id": record.assigned_employee_id,
+        "field_observations": list(analysis.get("field_observations") or []),
+    }
+
+
+@router.post("/{complaint_id}/observations", response_model=Dict[str, Any])
+def add_field_observation(
+    complaint_id: str,
+    payload: FieldObservationRequest,
+    request_id: str = Depends(get_request_id),
+    user: Dict[str, Any] = Depends(require_roles("employee", "administrator")),
+    db: Session = Depends(get_db),
+) -> Dict[str, Any]:
+    """Record an unverified field observation without automatically confirming restoration."""
+    repo = ComplaintRepository(db)
+    record = repo.get_by_id(complaint_id)
+    if not record:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=f"Complaint '{complaint_id}' not found.")
+    _authorize_complaint_staff_or_admin(record, user)
+
+    analysis = dict(record.agent_analysis_json or {})
+    obs_list = list(analysis.get("field_observations") or [])
+    entry = {
+        "recorded_by": user["sub"],
+        "role": user["role"],
+        "note": payload.observation.strip(),
+        "recorded_at_utc": datetime.now(timezone.utc).isoformat(),
+        "unverified_observation": True,
+        "restoration_confirmed": False,
+    }
+    obs_list.append(entry)
+    analysis["field_observations"] = obs_list
+    record.agent_analysis_json = analysis
+    repo.save(record)
+
+    OperationsRepository(db).log_audit(
+        actor_id=user["sub"],
+        actor_role=user["role"],
+        action="field_observation_recorded",
+        entity_type="complaint",
+        entity_id=complaint_id,
+        details={"unverified_observation": True, "restoration_confirmed": False},
+        request_id=request_id,
+    )
+    return {
+        "complaint_id": complaint_id,
+        "observation": entry,
+        "field_observations": obs_list,
+        "restoration_confirmed": False,
+    }
 
 
 @router.post("/cluster", response_model=Dict[str, Any])

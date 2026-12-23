@@ -12,6 +12,7 @@ import {
   WrenchIcon,
 } from "../components/Icons";
 import { GridMap } from "../components/map/GridMap";
+import { ComplaintGuidelinesPanel } from "../components/rag/ComplaintGuidelinesPanel";
 
 /**
  * Staff / Employee Field Console.
@@ -27,6 +28,7 @@ export function EmployeeDashboard({ user, activeTab = "assignments", onToast }) 
   const [search, setSearch] = useState("");
   const [statusFilter, setStatusFilter] = useState("ALL");
   const [focusedId, setFocusedId] = useState(null);
+  const [expandedGuideId, setExpandedGuideId] = useState(null);
   const [gateMsg, setGateMsg] = useState("");
 
   const loadMapData = useCallback(async (nextFilters = mapFilters) => {
@@ -158,36 +160,15 @@ export function EmployeeDashboard({ user, activeTab = "assignments", onToast }) 
 
       {activeTab === "assignments" && (
         <>
-          <GridMap
-            title="My Field Assignments & Grid Map — Kurnool, AP"
-            subtitle="Displays your assigned complaints alongside substations, risk-colored transformers, active outages, and simulated connections."
-            substations={mapData?.substations || []}
-            feeders={mapData?.feeders || []}
-            transformers={mapData?.transformers || []}
-            consumers={mapData?.consumers || []}
-            outages={mapData?.outages || []}
-            complaints={mapData?.complaints || []}
-            topologyLinks={mapData?.topology_links || []}
-            topologyDisclaimer={mapData?.topology_disclaimer}
-            filterOptions={mapData?.options || null}
-            filters={mapFilters}
-            onFilterChange={(next) => {
-              setMapFilters(next);
-              setFocusedId(null);
-              loadMapData(next);
-            }}
-            focusedId={focusedId}
-            onSelectComplaint={(id) => setFocusedId(id)}
-            height={440}
-          />
-
           <section className="panel">
             <div className="panel-header">
               <div className="panel-title-wrap">
                 <div className="panel-icon"><WrenchIcon /></div>
                 <div>
                   <h2>My Assigned Complaints</h2>
-                  <p>Updates sync immediately to the consumer and administrator views.</p>
+                  <p>
+                    Click <strong>RAG Recommended Guidelines</strong> on any complaint to view inspection guidance, safety precautions, citations, and log observations. New complaints appear here once assigned by an Administrator.
+                  </p>
                 </div>
               </div>
               <div className="filters-bar">
@@ -213,43 +194,75 @@ export function EmployeeDashboard({ user, activeTab = "assignments", onToast }) 
                 </thead>
                 <tbody>
                   {filtered.length > 0 ? (
-                    filtered.map((c) => (
-                      <tr key={c.complaint_id}>
-                        <td className="id-cell">{c.complaint_id}</td>
-                        <td>{c.service_number || "—"}</td>
-                        <td><strong>{c.category}</strong><span className="sub-text">{c.language} · {c.priority}</span></td>
-                        <td className="desc-cell">{c.complaint_text}</td>
-                        <td style={{ whiteSpace: "nowrap" }}>
-                          {c.feeder_id || "—"} / {c.transformer_id || "—"}
-                          <span className="sub-text">{c.area || ""}</span>
-                        </td>
-                        <td><strong>{c.status}</strong></td>
-                        <td>
-                          <div className="actions-cell">
-                            <select
-                              className="inline-select"
-                              value={c.status}
-                              onChange={(e) => handleStatusChange(c.complaint_id, e.target.value)}
-                            >
-                              {COMPLAINT_STATUSES.map((s) => <option key={s} value={s}>{s}</option>)}
-                            </select>
-                            <button
-                              type="button"
-                              className="btn btn-secondary btn-sm"
-                              onClick={() => setFocusedId(c.complaint_id)}
-                            >
-                              <MapPinIcon size={14} /> Map
-                            </button>
-                          </div>
-                        </td>
-                      </tr>
-                    ))
+                    filtered.map((c) => {
+                      const isExpanded = expandedGuideId === c.complaint_id;
+                      return (
+                        <React.Fragment key={c.complaint_id}>
+                          <tr className={isExpanded ? "vp-guide-row-open" : ""}>
+                            <td className="id-cell">{c.complaint_id}</td>
+                            <td>{c.service_number || "—"}</td>
+                            <td><strong>{c.category}</strong><span className="sub-text">{c.language} · {c.priority}</span></td>
+                            <td className="desc-cell">
+                              {c.complaint_text}
+                              <div style={{ marginTop: 8 }}>
+                                <button
+                                  type="button"
+                                  className={`vp-guide-toggle${isExpanded ? " open" : ""}`}
+                                  aria-expanded={isExpanded}
+                                  onClick={() =>
+                                    setExpandedGuideId((prev) =>
+                                      prev === c.complaint_id ? null : c.complaint_id
+                                    )
+                                  }
+                                >
+                                  <span>{isExpanded ? "▾" : "▸"}</span>
+                                  <span>RAG Recommended Guidelines</span>
+                                </button>
+                              </div>
+                            </td>
+                            <td style={{ whiteSpace: "nowrap" }}>
+                              {c.feeder_id || "—"} / {c.transformer_id || "—"}
+                              <span className="sub-text">{c.area || ""}</span>
+                            </td>
+                            <td><strong>{c.status}</strong></td>
+                            <td>
+                              <div className="actions-cell">
+                                <select
+                                  className="inline-select"
+                                  value={c.status}
+                                  onChange={(e) => handleStatusChange(c.complaint_id, e.target.value)}
+                                >
+                                  {COMPLAINT_STATUSES.map((s) => <option key={s} value={s}>{s}</option>)}
+                                </select>
+                                <button
+                                  type="button"
+                                  className="btn btn-secondary btn-sm"
+                                  onClick={() => setFocusedId(c.complaint_id)}
+                                >
+                                  <MapPinIcon size={14} /> Map
+                                </button>
+                              </div>
+                            </td>
+                          </tr>
+                          {isExpanded && (
+                            <tr className="vp-guide-expanded-row">
+                              <td colSpan={7}>
+                                <ComplaintGuidelinesPanel
+                                  complaintId={c.complaint_id}
+                                  onToast={onToast}
+                                />
+                              </td>
+                            </tr>
+                          )}
+                        </React.Fragment>
+                      );
+                    })
                   ) : (
                     <tr>
                       <td colSpan={7}>
                         <div className="empty-state">
                           <InboxIcon />
-                          <div>No assigned complaints match your filters.</div>
+                          <div>No assigned complaints match your filters. Once an Administrator assigns a complaint to you, it and its RAG Recommended Guidelines will appear here.</div>
                         </div>
                       </td>
                     </tr>
@@ -258,6 +271,29 @@ export function EmployeeDashboard({ user, activeTab = "assignments", onToast }) 
               </table>
             </div>
           </section>
+
+          <GridMap
+            title="My Field Assignments & Grid Map — Kurnool, AP"
+            subtitle="Displays your assigned complaints alongside substations, risk-colored transformers, active outages, and simulated connections."
+            substations={mapData?.substations || []}
+            feeders={mapData?.feeders || []}
+            transformers={mapData?.transformers || []}
+            consumers={mapData?.consumers || []}
+            outages={mapData?.outages || []}
+            complaints={mapData?.complaints || []}
+            topologyLinks={mapData?.topology_links || []}
+            topologyDisclaimer={mapData?.topology_disclaimer}
+            filterOptions={mapData?.options || null}
+            filters={mapFilters}
+            onFilterChange={(next) => {
+              setMapFilters(next);
+              setFocusedId(null);
+              loadMapData(next);
+            }}
+            focusedId={focusedId}
+            onSelectComplaint={(id) => setFocusedId(id)}
+            height={440}
+          />
         </>
       )}
 

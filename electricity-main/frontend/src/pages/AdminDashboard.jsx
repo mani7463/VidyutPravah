@@ -4,6 +4,7 @@ import { MainApiService } from "../services/mainApiService";
 import { ForecastChart } from "../components/charts/ForecastChart";
 import { GridMap } from "../components/map/GridMap";
 import { KnowledgeAnswerCard } from "../components/rag/KnowledgeAnswerCard";
+import { ComplaintGuidelinesPanel } from "../components/rag/ComplaintGuidelinesPanel";
 import {
   ActivityIcon,
   AlertCircleIcon,
@@ -46,6 +47,7 @@ export function AdminDashboard({
   const [auditLogs, setAuditLogs] = useState([]);
   const [pendingApprovals, setPendingApprovals] = useState([]);
   const [focusedMapId, setFocusedMapId] = useState(null);
+  const [expandedAdminGuideId, setExpandedAdminGuideId] = useState(null);
 
   // Staff Roster filters & Assign Task form
   const [rosterSubstation, setRosterSubstation] = useState("");
@@ -729,19 +731,89 @@ export function AdminDashboard({
           )}
           <div className="table-wrap">
             <table>
-              <thead><tr><th>ID</th><th>Service No.</th><th>Assigned</th><th>Language</th><th>Complaint</th><th>Asset</th><th>Status</th></tr></thead>
+              <thead><tr><th>ID</th><th>Service No.</th><th>Assign Staff</th><th>Language</th><th>Complaint</th><th>Asset</th><th>Status</th></tr></thead>
               <tbody>
-                {complaints.slice(0, 80).map((c) => (
-                  <tr key={c.complaint_id}>
-                    <td className="id-cell">{c.complaint_id}</td>
-                    <td>{c.service_number || "—"}</td>
-                    <td>{c.assigned_employee_id || "—"}</td>
-                    <td>{c.language}</td>
-                    <td className="desc-cell">{c.complaint_text}</td>
-                    <td>{c.feeder_id || "—"} / {c.transformer_id || "—"}</td>
-                    <td><strong>{c.status}</strong><span className="sub-text">{c.priority}</span></td>
-                  </tr>
-                ))}
+                {complaints.slice(0, 80).map((c) => {
+                  const isOpen = expandedAdminGuideId === c.complaint_id;
+                  return (
+                    <React.Fragment key={c.complaint_id}>
+                      <tr className={isOpen ? "vp-guide-row-open" : ""}>
+                        <td className="id-cell">{c.complaint_id}</td>
+                        <td>{c.service_number || "—"}</td>
+                        <td>
+                          <select
+                            className="inline-select"
+                            aria-label={`Assign staff for ${c.complaint_id}`}
+                            value={c.assigned_employee_id || ""}
+                            onChange={async (e) => {
+                              const nextEmp = e.target.value;
+                              try {
+                                await MainApiService.updateComplaintStatus(c.complaint_id, {
+                                  status: c.status,
+                                  assigned_employee_id: nextEmp,
+                                });
+                                setComplaints((prev) =>
+                                  prev.map((row) =>
+                                    row.complaint_id === c.complaint_id
+                                      ? { ...row, assigned_employee_id: nextEmp || null }
+                                      : row
+                                  )
+                                );
+                                loadStaffAndTasks();
+                                onToast?.(
+                                  nextEmp
+                                    ? `${c.complaint_id} assigned to ${nextEmp}.`
+                                    : `${c.complaint_id} unassigned.`,
+                                  "success"
+                                );
+                              } catch (err) {
+                                onToast?.(err.message || "Assignment failed.", "error");
+                              }
+                            }}
+                          >
+                            <option value="">Unassigned</option>
+                            {employees.map((emp) => (
+                              <option key={emp.employee_id} value={emp.employee_id}>
+                                {emp.employee_id} ({emp.substation_id})
+                              </option>
+                            ))}
+                          </select>
+                        </td>
+                        <td>{c.language}</td>
+                        <td className="desc-cell">
+                          {c.complaint_text}
+                          <div style={{ marginTop: 8 }}>
+                            <button
+                              type="button"
+                              className={`vp-guide-toggle${isOpen ? " open" : ""}`}
+                              aria-expanded={isOpen}
+                              onClick={() =>
+                                setExpandedAdminGuideId((prev) =>
+                                  prev === c.complaint_id ? null : c.complaint_id
+                                )
+                              }
+                            >
+                              <span>{isOpen ? "▾" : "▸"}</span>
+                              <span>RAG Recommended Guidelines</span>
+                            </button>
+                          </div>
+                        </td>
+                        <td>{c.feeder_id || "—"} / {c.transformer_id || "—"}</td>
+                        <td><strong>{c.status}</strong><span className="sub-text">{c.priority}</span></td>
+                      </tr>
+                      {isOpen && (
+                        <tr className="vp-guide-expanded-row">
+                          <td colSpan={7}>
+                            <ComplaintGuidelinesPanel
+                              complaintId={c.complaint_id}
+                              onToast={onToast}
+                            />
+                          </td>
+                        </tr>
+                      )}
+                    </React.Fragment>
+                  );
+                })}
               </tbody>
             </table>
           </div>

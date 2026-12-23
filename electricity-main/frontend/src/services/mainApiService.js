@@ -31,6 +31,17 @@ export const MainApiService = {
       method: "PATCH",
       body: JSON.stringify(payload),
     }),
+  getComplaintGuidelines: (complaintId) =>
+    apiRequest(`${EP.complaints}/${encodeURIComponent(complaintId)}/guidelines`),
+  refreshComplaintGuidelines: (complaintId) =>
+    apiRequest(`${EP.complaints}/${encodeURIComponent(complaintId)}/guidelines/refresh`, {
+      method: "POST",
+    }),
+  addComplaintObservation: (complaintId, observation) =>
+    apiRequest(`${EP.complaints}/${encodeURIComponent(complaintId)}/observations`, {
+      method: "POST",
+      body: JSON.stringify({ observation }),
+    }),
   clusterComplaints: (feederId) =>
     apiRequest(
       `${EP.complaintsCluster}${feederId ? `?feeder_id=${encodeURIComponent(feederId)}` : ""}`,

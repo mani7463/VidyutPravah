@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-import "leaflet.markercluster";
+import { MarkerClusterGroup } from "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import { MapPinIcon } from "../Icons";
 
@@ -194,7 +194,7 @@ export function GridMap({
     L.control.scale({ metric: true, imperial: false, position: "bottomleft" }).addTo(map);
 
     const topologyLayer = L.layerGroup().addTo(map);
-    const consumersCluster = L.markerClusterGroup({
+    const consumersCluster = new MarkerClusterGroup({
       chunkedLoading: true,
       maxClusterRadius: 42,
       spiderfyOnMaxZoom: true,
